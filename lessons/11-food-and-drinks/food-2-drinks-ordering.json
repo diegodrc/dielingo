@@ -1,0 +1,735 @@
+{
+  "title": "Drinks and ordering",
+  "description": "Coffee, tea and cola, cups of things, and ordering at a restaurant.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "咖啡",
+        "pinyin": "kāfēi",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "☕",
+            "label": "coffee"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🍵",
+            "label": "tea"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "💧",
+            "label": "water"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🥤",
+            "label": "cola"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "可乐",
+        "pinyin": "kělè",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🥤",
+            "label": "cola"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🍾",
+            "label": "champagne"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "☕",
+            "label": "coffee"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🍵",
+            "label": "tea"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "coffee"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "咖啡",
+            "pinyin": "kāfēi"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "tea"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "茶",
+            "pinyin": "chá"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "water"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "水",
+            "pinyin": "shuǐ"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "cola"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "可乐",
+            "pinyin": "kělè"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which radical do 喝 (to drink) and 吃 (to eat) share?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "口 (mouth)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "氵 (water)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "女 (woman)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "可乐"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "可乐"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "咖啡"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "香槟"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "冰淇淋"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "可乐",
+      "pinyin": "kě lè",
+      "meaning": "cola"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type what you hear in pinyin",
+      "prompt": {
+        "kind": "audio",
+        "speak": "咖啡",
+        "slow": true
+      },
+      "answer": "kāfēi"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "喝",
+            "pinyin": "hē",
+            "hint": "to drink"
+          },
+          {
+            "hanzi": "什么？",
+            "pinyin": "shénme",
+            "hint": "what"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "喝",
+                "pinyin": "hē",
+                "hint": "to drink"
+              },
+              {
+                "hanzi": "茶。",
+                "pinyin": "chá",
+                "hint": "tea"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "茶。",
+                "pinyin": "chá",
+                "hint": "tea"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I don't drink coffee"
+      },
+      "answer": [
+        "我",
+        "不",
+        "喝",
+        "咖啡"
+      ],
+      "distractors": [
+        "吃",
+        "茶"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "不": "bù",
+        "喝": "hē",
+        "咖啡": "kāfēi",
+        "吃": "chī",
+        "茶": "chá"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I want a cup of coffee"
+      },
+      "answer": [
+        "我",
+        "要",
+        "一杯",
+        "咖啡"
+      ],
+      "distractors": [
+        "喝",
+        "茶"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "要": "yào",
+        "一杯": "yì bēi",
+        "咖啡": "kāfēi",
+        "喝": "hē",
+        "茶": "chá"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence: “A cup of coffee, please”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "来",
+            "pinyin": "lái",
+            "hint": "to come"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yì",
+            "hint": "one"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "咖啡。",
+            "pinyin": "kāfēi",
+            "hint": "coffee"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "杯",
+            "pinyin": "bēi"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "个",
+            "pinyin": "ge"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "口",
+            "pinyin": "kǒu"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "服务员",
+        "pinyin": "fúwùyuán",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "waiter, waitress"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "menu"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "to order food"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "coffee"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "waiter, waitress"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "服务员",
+            "pinyin": "fúwùyuán"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "to order food"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "点菜",
+            "pinyin": "diǎn cài"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "menu"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "菜单",
+            "pinyin": "càidān"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "ice cream"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "冰淇淋",
+            "pinyin": "bīngqílín"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the chat",
+      "prompt": {
+        "kind": "chat",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "avatar": "🧑",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "服务员，",
+                  "pinyin": "fúwùyuán",
+                  "hint": "waiter, waitress"
+                },
+                {
+                  "hanzi": "点菜。",
+                  "pinyin": "diǎn cài",
+                  "hint": "to order food"
+                }
+              ]
+            }
+          },
+          {
+            "speaker": "Waiter",
+            "avatar": "🧑‍🍳",
+            "side": "right",
+            "blank": true
+          },
+          {
+            "speaker": "Customer",
+            "avatar": "🧑",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "我",
+                  "pinyin": "wǒ",
+                  "hint": "I, me"
+                },
+                {
+                  "hanzi": "要",
+                  "pinyin": "yào",
+                  "hint": "to want"
+                },
+                {
+                  "hanzi": "烤鸭。",
+                  "pinyin": "kǎoyā",
+                  "hint": "roast duck"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "您",
+                "pinyin": "nín",
+                "hint": "you (polite)"
+              },
+              {
+                "hanzi": "要",
+                "pinyin": "yào",
+                "hint": "to want"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "要",
+                "pinyin": "yào",
+                "hint": "to want"
+              },
+              {
+                "hanzi": "烤鸭。",
+                "pinyin": "kǎoyā",
+                "hint": "roast duck"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "客气。",
+                "pinyin": "kèqi",
+                "hint": "polite"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào",
+            "hint": "to want"
+          },
+          {
+            "hanzi": "咖啡，",
+            "pinyin": "kāfēi",
+            "hint": "coffee"
+          },
+          {
+            "hanzi": "还",
+            "pinyin": "hái",
+            "hint": "also, in addition"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào",
+            "hint": "to want"
+          },
+          {
+            "hanzi": "点心。",
+            "pinyin": "diǎnxin",
+            "hint": "snacks, dim sum"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "I",
+        "want",
+        "coffee",
+        "and",
+        "also",
+        "a",
+        "snack"
+      ],
+      "distractors": [
+        "tea",
+        "drink",
+        "too"
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "你喝茶吗？",
+        "slow": true
+      },
+      "answer": [
+        "你",
+        "喝",
+        "茶",
+        "吗"
+      ],
+      "distractors": [
+        "吃",
+        "呢"
+      ],
+      "pinyin": {
+        "你": "nǐ",
+        "喝": "hē",
+        "茶": "chá",
+        "吗": "ma",
+        "吃": "chī",
+        "呢": "ne"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Put the conversation in order",
+      "prompt": {
+        "kind": "text",
+        "text": "Ordering at a restaurant"
+      },
+      "layout": "lines",
+      "answer": [
+        "服务员，点菜。",
+        "您要什么？",
+        "我要烤鸭。"
+      ]
+    }
+  ]
+}

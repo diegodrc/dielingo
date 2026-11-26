@@ -1,0 +1,508 @@
+{
+  "title": "Tone changes and the neutral tone",
+  "description": "The neutral tone, two 3rd tones together, and how 不 and 一 change.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "A neutral-tone syllable is…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Short and weak, written with no tone mark"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Always said in the 1st tone"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Written with a dot above it"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Match the characters to their pinyin",
+      "tapToSpeak": false,
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "爸爸"
+          },
+          "right": {
+            "kind": "text",
+            "text": "bàba"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "妈妈"
+          },
+          "right": {
+            "kind": "text",
+            "text": "māma"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "朋友"
+          },
+          "right": {
+            "kind": "text",
+            "text": "péngyou"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "名字"
+          },
+          "right": {
+            "kind": "text",
+            "text": "míngzi"
+          }
+        }
+      ]
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "爸爸",
+      "pinyin": "bà ba",
+      "meaning": "dad"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "谢谢",
+      "pinyin": "xiè xie",
+      "meaning": "thank you"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "3rd tone + 3rd tone",
+      "prompt": {
+        "kind": "text",
+        "text": "你好 is written nǐ hǎo. How do you say it?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "ní hǎo"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "nǐ hǎo, two 3rd tones"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "nì hǎo"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say 水果 (fruit)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "shuíguǒ"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "shuǐguò"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "shuìguǒ"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "When does 3 + 3 change?",
+      "prompt": {
+        "kind": "text",
+        "text": "Which one keeps its written tones?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "老师好 lǎoshī hǎo"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "很好 hěn hǎo"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "可以 kěyǐ"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "When the first 3rd tone changes, how do you write it?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "With the original mark: nǐ hǎo"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "With the new mark: ní hǎo"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "With no mark: ni hǎo"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "不 is normally bù. Before which tone does it become bú?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "A 4th tone"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "A 1st tone"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A 3rd tone"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which one is said with bú?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "不是 (is not)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "不忙 (not busy)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "不好 (not good)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "不是",
+      "pinyin": "bú shì",
+      "meaning": "is not"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "不忙",
+      "pinyin": "bù máng",
+      "meaning": "not busy"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "不客气",
+      "pinyin": "bú kè qi",
+      "meaning": "you're welcome"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say 一 in 一个?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "yí (before a 4th tone)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "yì"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "yī"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say 一 in 一杯 (a cup)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "yì (before a 1st, 2nd or 3rd tone)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "yí"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "yī"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "When is 一 said yī?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Alone, when counting, and in dates"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Before a 4th tone"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Before a 1st tone"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "a cup of"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "一杯",
+            "pinyin": "yì bēi"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "a bottle of"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "一瓶",
+            "pinyin": "yì píng"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "a copy of (a book)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "一本",
+            "pinyin": "yì běn"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "once (one time through)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "一遍",
+            "pinyin": "yí biàn"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which pinyin do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "一下"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "yíxià"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "yìxià"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "yīxià"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "对不起"
+      },
+      "answer": "duìbuqǐ"
+    }
+  ]
+}

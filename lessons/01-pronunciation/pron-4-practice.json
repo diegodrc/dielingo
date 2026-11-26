@@ -1,0 +1,563 @@
+{
+  "title": "Pronunciation practice",
+  "description": "Read and hear real words, add the tones yourself, and try a tongue twister.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Which pinyin do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "好吃"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "hǎochī"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "hàochī"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "hǎochí"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which pinyin do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "大家"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "dàjiā"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "dǎjiā"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "tàjiā"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "老师",
+      "pinyin": "lǎo shī",
+      "meaning": "teacher"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "教室",
+      "pinyin": "jiào shì",
+      "meaning": "classroom"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "医院",
+      "pinyin": "yī yuàn",
+      "meaning": "hospital"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "操场",
+      "pinyin": "cāo chǎng",
+      "meaning": "playground"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "classroom"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "教室",
+            "pinyin": "jiàoshì"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "hospital"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "医院",
+            "pinyin": "yīyuàn"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "playground"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "操场",
+            "pinyin": "cāochǎng"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "auditorium"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "礼堂",
+            "pinyin": "lǐtáng"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Match the characters to their pinyin",
+      "tapToSpeak": false,
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "法国"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Fǎguó"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "俄国"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Éguó"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "英语"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Yīngyǔ"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "日语"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Rìyǔ"
+          }
+        }
+      ]
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Add the tones: qingwen",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "请问"
+      },
+      "answer": "qǐngwèn"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Add the tones: hen mang",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "很忙"
+      },
+      "answer": "hěn máng"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Add the tones: wo bu tai mang",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "我不太忙"
+      },
+      "answer": "wǒ bú tài máng"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type what you hear in pinyin",
+      "prompt": {
+        "kind": "audio",
+        "speak": "老师",
+        "slow": true
+      },
+      "answer": "lǎoshī"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "How do you say this?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "十"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "audio",
+            "speak": "十"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "audio",
+            "speak": "是"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "audio",
+            "speak": "狮"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "十"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "十"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "狮"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "是"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我不太忙。",
+        "slow": true
+      },
+      "answer": [
+        "我",
+        "不",
+        "太",
+        "忙"
+      ],
+      "distractors": [
+        "很",
+        "你"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "不": "bú",
+        "太": "tài",
+        "忙": "máng",
+        "很": "hěn",
+        "你": "nǐ"
+      }
+    },
+    {
+      "type": "story",
+      "instruction": "Read and listen",
+      "title": "The poet who loved lions",
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "大家",
+                "pinyin": "dàjiā",
+                "hint": "everyone"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          },
+          "speaker": "Teacher",
+          "avatar": "👩‍🏫",
+          "translation": "Hello, everyone!"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "一个",
+                "pinyin": "yí ge",
+                "hint": "one, a"
+              },
+              {
+                "hanzi": "绕口令。",
+                "pinyin": "ràokǒulìng",
+                "hint": "tongue twister"
+              }
+            ]
+          },
+          "speaker": "Teacher",
+          "avatar": "👩‍🏫",
+          "translation": "This is a tongue twister."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "石室",
+                "pinyin": "shí shì",
+                "hint": "stone room"
+              },
+              {
+                "hanzi": "诗士",
+                "pinyin": "shī shì",
+                "hint": "poet"
+              },
+              {
+                "hanzi": "施氏，",
+                "pinyin": "Shī Shì",
+                "hint": "Mr. Shi"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "The poet Mr. Shi, in a stone room,"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "嗜",
+                "pinyin": "shì",
+                "hint": "to love, to be fond of"
+              },
+              {
+                "hanzi": "狮，",
+                "pinyin": "shī",
+                "hint": "lion"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "loved lions,"
+        },
+        {
+          "kind": "question",
+          "prompt": "What did Mr. Shi love?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Lions"
+            },
+            {
+              "id": "o2",
+              "text": "Poems"
+            },
+            {
+              "id": "o3",
+              "text": "Tea"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "誓",
+                "pinyin": "shì",
+                "hint": "to swear"
+              },
+              {
+                "hanzi": "食",
+                "pinyin": "shí",
+                "hint": "to eat"
+              },
+              {
+                "hanzi": "十",
+                "pinyin": "shí",
+                "hint": "ten"
+              },
+              {
+                "hanzi": "狮。",
+                "pinyin": "shī",
+                "hint": "lion"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "and swore to eat ten lions."
+        },
+        {
+          "kind": "question",
+          "prompt": "How many lions did he swear to eat?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Ten"
+            },
+            {
+              "id": "o2",
+              "text": "Four"
+            },
+            {
+              "id": "o3",
+              "text": "Seven"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "太",
+                "pinyin": "tài",
+                "hint": "too, extremely"
+              },
+              {
+                "hanzi": "难",
+                "pinyin": "nán",
+                "hint": "hard, difficult"
+              },
+              {
+                "hanzi": "了！",
+                "pinyin": "le",
+                "hint": "(change: now)"
+              }
+            ]
+          },
+          "speaker": "Student",
+          "avatar": "🧑",
+          "translation": "It’s too hard!"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "再",
+                "pinyin": "zài",
+                "hint": "again"
+              },
+              {
+                "hanzi": "说",
+                "pinyin": "shuō",
+                "hint": "to say, to speak"
+              },
+              {
+                "hanzi": "一遍。",
+                "pinyin": "yí biàn",
+                "hint": "once (one time through)"
+              }
+            ]
+          },
+          "speaker": "Teacher",
+          "avatar": "👩‍🏫",
+          "translation": "Please say it again."
+        }
+      ]
+    }
+  ]
+}

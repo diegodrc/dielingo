@@ -1,0 +1,748 @@
+{
+  "title": "The Mid-Autumn Festival",
+  "description": "Mooncakes, the full moon, family reunions, legends and a famous poem.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "月饼",
+        "pinyin": "yuèbǐng",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🥮",
+            "label": "mooncake"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🥟",
+            "label": "dumplings"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🏮",
+            "label": "lantern"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🌕",
+            "label": "full moon"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "中秋节",
+        "pinyin": "Zhōngqiū jié",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Mid-Autumn Festival"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Spring Festival"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Chinese New Year"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "Lantern Festival"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "When is 中秋节?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "农历八月十五, the 15th day of the 8th lunar month"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "农历一月一, the 1st day of the 1st lunar month"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "January 1"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "中秋节 is 中 + 秋 + 节. What do they mean?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Middle + autumn + festival"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Middle + moon + cake"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "China + autumn + day"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Why do families get together at Mid-Autumn?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "圆 (round, full) sounds like 团圆 (reunion)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "It is the start of summer"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "The schools close"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Mid-Autumn customs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "mooncake"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "月饼",
+            "pinyin": "yuèbǐng"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "to admire the moon"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "赏月",
+            "pinyin": "shǎng yuè"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "family reunion"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "团圆",
+            "pinyin": "tuányuán"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "lantern"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "灯笼",
+            "pinyin": "dēnglong"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "月饼"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "月饼"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "月亮"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "团圆"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "赏月"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "中秋",
+            "pinyin": "Zhōngqiū",
+            "hint": "Mid-Autumn"
+          },
+          {
+            "hanzi": "快乐！",
+            "pinyin": "kuàilè",
+            "hint": "happy"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "中秋",
+                "pinyin": "Zhōngqiū",
+                "hint": "Mid-Autumn"
+              },
+              {
+                "hanzi": "快乐！",
+                "pinyin": "kuàilè",
+                "hint": "happy"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "客气。",
+                "pinyin": "kèqi",
+                "hint": "polite"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "月饼",
+      "pinyin": "yuè bǐng",
+      "meaning": "mooncake"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "中秋节"
+      },
+      "answer": "Zhōngqiū jié"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "We all eat mooncakes"
+      },
+      "answer": [
+        "我们",
+        "都",
+        "吃",
+        "月饼"
+      ],
+      "distractors": [
+        "也",
+        "喝"
+      ],
+      "pinyin": {
+        "我们": "wǒmen",
+        "都": "dōu",
+        "吃": "chī",
+        "月饼": "yuèbǐng",
+        "也": "yě",
+        "喝": "hē"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "嫦娥奔月 is the story of…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Chang’e flying to the moon"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "The Jade Rabbit making medicine"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Wu Gang chopping a tree"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "In 玉兔捣药, what does the Jade Rabbit do?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "It makes medicine"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "It chops a tree"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "It eats mooncakes"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Mooncake fillings",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "salted egg yolk"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "蛋黄",
+            "pinyin": "dànhuáng"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "mixed nuts and seeds"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "五仁",
+            "pinyin": "wǔrén"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "red bean paste"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "豆沙",
+            "pinyin": "dòushā"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "lotus seed paste"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "莲蓉",
+            "pinyin": "liánróng"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Why eat crab 螃蟹 (pángxiè) at the festival?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "蟹 xiè sounds like 谢 (thanks)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Crabs are round like the moon"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "It is the cheapest food"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Why is osmanthus 桂花 (guìhuā) lucky?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "桂 guì sounds like 贵 (noble, precious)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "It smells like mooncakes"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "It grows on the moon"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "story",
+      "instruction": "Read and listen",
+      "title": "A Mid-Autumn poem",
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "苏轼",
+                "pinyin": "Sū Shì",
+                "hint": "(name) Su Shi, a Song dynasty poet"
+              },
+              {
+                "hanzi": "的",
+                "pinyin": "de",
+                "hint": "('s, of)"
+              },
+              {
+                "hanzi": "诗。",
+                "pinyin": "shī",
+                "hint": "poem"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "This is a poem by Su Shi (Song dynasty)."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "但愿",
+                "pinyin": "dànyuàn",
+                "hint": "I only wish"
+              },
+              {
+                "hanzi": "人",
+                "pinyin": "rén",
+                "hint": "person"
+              },
+              {
+                "hanzi": "长久，",
+                "pinyin": "chángjiǔ",
+                "hint": "long-lasting"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "I only wish that we may live long,"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "千里",
+                "pinyin": "qiānlǐ",
+                "hint": "a thousand li (far apart)"
+              },
+              {
+                "hanzi": "共",
+                "pinyin": "gòng",
+                "hint": "together, to share"
+              },
+              {
+                "hanzi": "婵娟。",
+                "pinyin": "chánjuān",
+                "hint": "the beauty of the moon"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "and share the beauty of the moon, a thousand li apart."
+        },
+        {
+          "kind": "question",
+          "prompt": "What does the poet wish for?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "That people live long and share the moon, even far apart"
+            },
+            {
+              "id": "o2",
+              "text": "That the moon gets bigger"
+            },
+            {
+              "id": "o3",
+              "text": "That it stops raining"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "中秋节，",
+                "pinyin": "Zhōngqiū jié",
+                "hint": "Mid-Autumn Festival"
+              },
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "都",
+                "pinyin": "dōu",
+                "hint": "all, both"
+              },
+              {
+                "hanzi": "看",
+                "pinyin": "kàn",
+                "hint": "to look"
+              },
+              {
+                "hanzi": "月亮。",
+                "pinyin": "yuèliang",
+                "hint": "the moon"
+              }
+            ]
+          },
+          "speaker": "Xiaoyun",
+          "avatar": "👧",
+          "translation": "At Mid-Autumn, we all look at the moon."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "中秋",
+                "pinyin": "Zhōngqiū",
+                "hint": "Mid-Autumn"
+              },
+              {
+                "hanzi": "快乐！",
+                "pinyin": "kuàilè",
+                "hint": "happy"
+              }
+            ]
+          },
+          "speaker": "Lin Na",
+          "avatar": "👩",
+          "translation": "Happy Mid-Autumn Festival!"
+        },
+        {
+          "kind": "question",
+          "prompt": "What do people do at Mid-Autumn?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Look at the moon"
+            },
+            {
+              "id": "o2",
+              "text": "Look at the sun"
+            }
+          ],
+          "answer": "o1"
+        }
+      ]
+    }
+  ]
+}

@@ -21,6 +21,21 @@ export interface LessonEntry extends LessonFile {
   /** File name without extension; uploads are prefixed with "upload-". */
   id: string;
   source: 'folder' | 'upload';
+  /** Id of the folder the lesson is in; none for lessons outside any folder. */
+  folder?: string;
+}
+
+/**
+ * A group of lessons. Built-in folders are the subfolders of /lessons (named by
+ * an optional folder.json); the learner can also create folders in the browser.
+ */
+export interface FolderEntry {
+  id: string;
+  title: string;
+  description?: string;
+  /** One emoji shown on the folder card. */
+  icon?: string;
+  source: 'folder' | 'user';
 }
 
 /** Thrown by `parseLesson` with one message per problem found in the file. */
@@ -362,27 +377,86 @@ export function slugify(name: string): string {
 
 // ---- Lessons in the /lessons folder ----------------------------------------
 
-const files = import.meta.glob<unknown>('/lessons/*.json', { eager: true, import: 'default' });
+//
+// /lessons/<folder>/<lesson>.json, plus an optional /lessons/<folder>/folder.json
+// holding { "title", "description"?, "icon"? }. Lesson ids are the file names,
+// so file names must be unique across folders.
+
+const files = import.meta.glob<unknown>('/lessons/**/*.json', { eager: true, import: 'default' });
 
 /** Files in /lessons that could not be loaded, with the reasons. */
 export const folderProblems: { file: string; problems: string[] }[] = [];
 
-export const folderLessons: LessonEntry[] = Object.keys(files)
-  .sort()
-  .flatMap((path) => {
-    const file = path.split('/').pop()!;
-    try {
-      return [{ id: slugify(file), source: 'folder' as const, ...parseLesson(files[path]) }];
-    } catch (error) {
-      folderProblems.push({ file, problems: (error as LessonFormatError).problems ?? [String(error)] });
-      return [];
-    }
-  });
+/** "01-pronunciation" → "Pronunciation", for a folder without a folder.json. */
+function folderTitle(dir: string): string {
+  const words = dir.replace(/^\d+[-_ ]*/, '').replace(/[-_]+/g, ' ').trim() || dir;
+  return words.charAt(0).toUpperCase() + words.slice(1);
+}
+
+export function parseFolder(data: unknown, dir: string): FolderEntry {
+  if (!isObject(data)) throw new LessonFormatError(['folder.json must contain a JSON object.']);
+  const problems: string[] = [];
+  if (!isText(data.title)) problems.push('folder.json is missing "title".');
+  if (data.description !== undefined && typeof data.description !== 'string') {
+    problems.push('"description" must be text.');
+  }
+  if (data.icon !== undefined && typeof data.icon !== 'string') problems.push('"icon" must be text.');
+  if (problems.length > 0) throw new LessonFormatError(problems);
+  return {
+    id: slugify(dir),
+    title: data.title as string,
+    ...(isText(data.description) ? { description: data.description } : {}),
+    ...(isText(data.icon) ? { icon: data.icon } : {}),
+    source: 'folder',
+  };
+}
+
+const paths = Object.keys(files)
+  .map((path) => path.replace(/^\/lessons\//, ''))
+  .sort();
+
+export const folderLessons: LessonEntry[] = [];
+for (const path of paths) {
+  const parts = path.split('/');
+  const file = parts[parts.length - 1];
+  if (file === 'folder.json') continue;
+  if (parts.length > 2) {
+    folderProblems.push({ file: path, problems: ['Folders inside folders are not supported.'] });
+    continue;
+  }
+  const id = slugify(file);
+  if (folderLessons.some((lesson) => lesson.id === id)) {
+    folderProblems.push({ file: path, problems: [`Another lesson file is also named "${file}".`] });
+    continue;
+  }
+  try {
+    const folder = parts.length === 2 ? { folder: slugify(parts[0]) } : {};
+    folderLessons.push({ id, source: 'folder', ...folder, ...parseLesson(files[`/lessons/${path}`]) });
+  } catch (error) {
+    folderProblems.push({ file: path, problems: (error as LessonFormatError).problems ?? [String(error)] });
+  }
+}
+
+/** Every subfolder of /lessons, in name order. */
+export const builtInFolders: FolderEntry[] = [
+  ...new Set(paths.filter((p) => p.includes('/')).map((p) => p.split('/')[0])),
+].map((dir) => {
+  const fallback: FolderEntry = { id: slugify(dir), title: folderTitle(dir), source: 'folder' };
+  const meta = files[`/lessons/${dir}/folder.json`];
+  if (meta === undefined) return fallback;
+  try {
+    return parseFolder(meta, dir);
+  } catch (error) {
+    folderProblems.push({ file: `${dir}/folder.json`, problems: (error as LessonFormatError).problems });
+    return fallback;
+  }
+});
 
 // ---- Browser storage: uploaded lessons and progress -------------------------
 
 const UPLOADS_KEY = 'dielingo.uploads.v1';
 const PROGRESS_KEY = 'dielingo.progress.v1';
+const FOLDERS_KEY = 'dielingo.folders.v1';
 
 function read(key: string): unknown {
   try {
@@ -409,7 +483,8 @@ export function loadUploads(): LessonEntry[] {
   return stored.flatMap((item) => {
     try {
       if (!isObject(item) || !isText(item.id)) return [];
-      return [{ id: item.id, source: 'upload' as const, ...parseLesson(item) }];
+      const folder = isText(item.folder) ? { folder: item.folder } : {};
+      return [{ id: item.id, source: 'upload' as const, ...folder, ...parseLesson(item) }];
     } catch {
       return [];
     }
@@ -418,6 +493,24 @@ export function loadUploads(): LessonEntry[] {
 
 export function saveUploads(uploads: LessonEntry[]): boolean {
   return write(UPLOADS_KEY, uploads);
+}
+
+/** Folders the learner created in this browser. */
+export function loadUserFolders(): FolderEntry[] {
+  const stored = read(FOLDERS_KEY);
+  if (!Array.isArray(stored)) return [];
+  return stored.flatMap((item) =>
+    isObject(item) && isText(item.id) && isText(item.title)
+      ? [{ id: item.id, title: item.title, source: 'user' as const }]
+      : [],
+  );
+}
+
+export function saveUserFolders(folders: FolderEntry[]): boolean {
+  return write(
+    FOLDERS_KEY,
+    folders.map(({ id, title }) => ({ id, title })),
+  );
 }
 
 export interface LessonProgress {

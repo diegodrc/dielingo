@@ -1,0 +1,778 @@
+{
+  "title": "Measure words, 的 and useful verbs",
+  "description": "Measure words, 的 for “’s”, and the verbs come, go, arrive, enter, sit and want.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Chinese puts what between a number and a noun?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "A measure word: 一个人"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Nothing: 一人"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "的: 一的人"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "(general measure word)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "个",
+            "pinyin": "ge"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "(measure word for flat things); Zhang (surname)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "张",
+            "pinyin": "zhāng"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "cup (measure word)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "杯",
+            "pinyin": "bēi"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "(measure word for animals)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "只",
+            "pinyin": "zhī"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which measure word goes with 照片 (photo)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "张 (flat things)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "杯 (cups)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "只 (animals)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which measure word fits",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "一",
+            "pinyin": "yì",
+            "hint": "one"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "书",
+            "pinyin": "shū",
+            "hint": "book"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "本",
+            "pinyin": "běn"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "张",
+            "pinyin": "zhāng"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "杯",
+            "pinyin": "bēi"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which measure word fits",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "一",
+            "pinyin": "yì",
+            "hint": "one"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "水",
+            "pinyin": "shuǐ",
+            "hint": "water"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "瓶",
+            "pinyin": "píng"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "本",
+            "pinyin": "běn"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "口",
+            "pinyin": "kǒu"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which measure word fits: “three people in a family”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "三",
+            "pinyin": "sān",
+            "hint": "three"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "人",
+            "pinyin": "rén",
+            "hint": "person"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "口",
+            "pinyin": "kǒu"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "张",
+            "pinyin": "zhāng"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "只",
+            "pinyin": "zhī"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which measure word fits",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "一",
+            "pinyin": "yì",
+            "hint": "one"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "小狗",
+            "pinyin": "xiǎo gǒu",
+            "hint": "puppy, little dog"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "只",
+            "pinyin": "zhī"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "杯",
+            "pinyin": "bēi"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "本",
+            "pinyin": "běn"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I have a good friend"
+      },
+      "answer": [
+        "我",
+        "有",
+        "一个",
+        "好",
+        "朋友"
+      ],
+      "distractors": [
+        "张",
+        "的"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "有": "yǒu",
+        "一个": "yí ge",
+        "好": "hǎo",
+        "朋友": "péngyou",
+        "张": "zhāng",
+        "的": "de"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Where does the word before 的 go?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Before the noun: 我的工作"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "After the noun: 工作我的"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "With close family after a pronoun, 的 is often dropped. Which is that?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "我妈妈 (my mom)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "马大为老师 (Ma Dawei’s teacher)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "照片我的 (my photo)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "这",
+            "pinyin": "zhè",
+            "hint": "this"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "林娜",
+            "pinyin": "Lín Nà",
+            "hint": "(name) Lin Na"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de",
+            "hint": "('s, of)"
+          },
+          {
+            "hanzi": "朋友。",
+            "pinyin": "péngyou",
+            "hint": "friend"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "This",
+        "is",
+        "Lin",
+        "Na's",
+        "friend"
+      ],
+      "distractors": [
+        "teacher",
+        "That",
+        "my"
+      ]
+    },
+    {
+      "type": "fillBlanks",
+      "instruction": "Fill in the blanks",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào",
+            "hint": "to want"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yì",
+            "hint": "one"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "茶",
+            "pinyin": "chá",
+            "hint": "tea"
+          },
+          {
+            "hanzi": "和",
+            "pinyin": "hé",
+            "hint": "and"
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng",
+            "hint": "two (before measure words)"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "书。",
+            "pinyin": "shū",
+            "hint": "book"
+          }
+        ]
+      },
+      "answers": [
+        "杯",
+        "本"
+      ],
+      "distractors": [
+        "张",
+        "只"
+      ],
+      "pinyin": {
+        "杯": "bēi",
+        "本": "běn",
+        "张": "zhāng",
+        "只": "zhī"
+      },
+      "prompt": {
+        "kind": "text",
+        "text": "I want a cup of tea and two books."
+      }
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "to come"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "来",
+            "pinyin": "lái"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "to go"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "去",
+            "pinyin": "qù"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "to arrive"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "到",
+            "pinyin": "dào"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "to come in, to enter"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "进",
+            "pinyin": "jìn"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "to sit"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "坐",
+            "pinyin": "zuò"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "to be at, to be in"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "在",
+            "pinyin": "zài"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "to look"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "看",
+            "pinyin": "kàn"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "to want"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "要",
+            "pinyin": "yào"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence: “He just arrived in Beijing”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "刚",
+            "pinyin": "gāng",
+            "hint": "just (a moment ago)"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "北京。",
+            "pinyin": "Běijīng",
+            "hint": "Beijing"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "到",
+            "pinyin": "dào"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "进",
+            "pinyin": "jìn"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "坐",
+            "pinyin": "zuò"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "今天",
+            "pinyin": "jīntiān",
+            "hint": "today"
+          },
+          {
+            "hanzi": "刚",
+            "pinyin": "gāng",
+            "hint": "just (a moment ago)"
+          },
+          {
+            "hanzi": "到",
+            "pinyin": "dào",
+            "hint": "to arrive"
+          },
+          {
+            "hanzi": "北京。",
+            "pinyin": "Běijīng",
+            "hint": "Beijing"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "I",
+        "just",
+        "arrived",
+        "in",
+        "Beijing",
+        "today"
+      ],
+      "distractors": [
+        "go",
+        "yesterday",
+        "to"
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我去图书馆。",
+        "slow": true
+      },
+      "answer": [
+        "我",
+        "去",
+        "图书馆"
+      ],
+      "distractors": [
+        "来",
+        "在"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "去": "qù",
+        "图书馆": "túshūguǎn",
+        "来": "lái",
+        "在": "zài"
+      }
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "地图",
+      "pinyin": "dì tú",
+      "meaning": "map"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "量词"
+      },
+      "answer": "liàngcí"
+    }
+  ]
+}

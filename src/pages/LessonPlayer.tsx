@@ -4,10 +4,12 @@ import styles from './pages.module.css';
 
 interface LessonPlayerProps {
   lesson: LessonEntry | undefined;
+  /** Where quitting or finishing the lesson goes: its folder, or the home page. */
+  backHref: string;
   onComplete: (id: string, accuracy: number) => void;
 }
 
-export function LessonPlayer({ lesson, onComplete }: LessonPlayerProps) {
+export function LessonPlayer({ lesson, backHref, onComplete }: LessonPlayerProps) {
   if (!lesson) {
     return (
       <div className={styles.notFound}>
@@ -21,7 +23,7 @@ export function LessonPlayer({ lesson, onComplete }: LessonPlayerProps) {
   return (
     <div className={styles.player}>
       <div className={styles.playerBar}>
-        <a href="#/" className={styles.quit} aria-label="Quit lesson" title="Quit lesson">
+        <a href={backHref} className={styles.quit} aria-label="Quit lesson" title="Quit lesson">
           ✕
         </a>
         <span>{lesson.title}</span>
@@ -32,7 +34,7 @@ export function LessonPlayer({ lesson, onComplete }: LessonPlayerProps) {
           exercises={lesson.exercises}
           onComplete={(result) => onComplete(lesson.id, result.accuracy)}
           onExit={() => {
-            window.location.hash = '#/';
+            window.location.hash = backHref;
           }}
         />
       </div>

@@ -1,0 +1,868 @@
+{
+  "title": "Pronouns, 是, 吗 and 呢",
+  "description": "I, you, he and she, the verb 是, yes/no questions and asking back.",
+  "exercises": [
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "I, me"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "you"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "he, him"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "他",
+            "pinyin": "tā"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "she, her"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "她",
+            "pinyin": "tā"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "we, us"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "you (plural)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "你们",
+            "pinyin": "nǐmen"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "they"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "他们",
+            "pinyin": "tāmen"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "it"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "它",
+            "pinyin": "tā"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "他, 她 and 它 all sound…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The same: tā"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Different: tā, tá, tà"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "The same: nǐ"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you make a pronoun plural?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Add 们: 我们, 你们, 他们"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Add 的: 我的, 你的"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Say it twice: 我我"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "您",
+        "pinyin": "nín",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "you (polite)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "we"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "they"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "he"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "是 links a subject to…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "A noun: 我是学生"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "An adjective: 我是忙"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A question word only"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which sentence is correct?",
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "忙。",
+                "pinyin": "máng",
+                "hint": "busy"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "忙。",
+                "pinyin": "máng",
+                "hint": "busy"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "She is also a teacher"
+      },
+      "answer": [
+        "她",
+        "也",
+        "是",
+        "老师"
+      ],
+      "distractors": [
+        "很",
+        "不"
+      ],
+      "pinyin": {
+        "她": "tā",
+        "也": "yě",
+        "是": "shì",
+        "老师": "lǎoshī",
+        "很": "hěn",
+        "不": "bù"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "那",
+            "pinyin": "nà",
+            "hint": "that"
+          },
+          {
+            "hanzi": "不",
+            "pinyin": "bú",
+            "hint": "not"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "饺子。",
+            "pinyin": "jiǎozi",
+            "hint": "dumplings"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "That",
+        "is",
+        "not",
+        "a",
+        "dumpling"
+      ],
+      "distractors": [
+        "This",
+        "are",
+        "noodles"
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Build the sentence from the pinyin",
+      "prompt": {
+        "kind": "text",
+        "text": "Wǒmen dōu shì Tǔ'ěrqírén."
+      },
+      "answer": [
+        "我们",
+        "都",
+        "是",
+        "土耳其人"
+      ],
+      "distractors": [
+        "不",
+        "吗"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you turn a statement into a yes/no question?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Put 吗 at the end"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Put 吗 at the start"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Say it louder"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct translation",
+      "prompt": {
+        "kind": "text",
+        "text": "Are you a teacher?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "老师",
+                "pinyin": "lǎoshī"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "老师。",
+                "pinyin": "lǎoshī"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "学生",
+                "pinyin": "xuésheng"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī",
+            "hint": "teacher"
+          },
+          {
+            "hanzi": "吗？",
+            "pinyin": "ma",
+            "hint": "(yes/no question)"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "是，",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "学生。",
+                "pinyin": "xuésheng",
+                "hint": "student"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "忙。",
+                "pinyin": "máng",
+                "hint": "busy"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "忙",
+            "pinyin": "máng",
+            "hint": "busy"
+          },
+          {
+            "hanzi": "吗？",
+            "pinyin": "ma",
+            "hint": "(yes/no question)"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "忙。",
+                "pinyin": "máng",
+                "hint": "busy"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "忙。",
+                "pinyin": "máng",
+                "hint": "busy"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "忙",
+            "pinyin": "máng",
+            "hint": "busy"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "？"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "吗",
+            "pinyin": "ma"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "呢",
+            "pinyin": "ne"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "是",
+            "pinyin": "shì"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "叫",
+            "pinyin": "jiào",
+            "hint": "to be called"
+          },
+          {
+            "hanzi": "林娜。",
+            "pinyin": "Lín Nà",
+            "hint": "(name) Lin Na"
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "？"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "呢",
+            "pinyin": "ne"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "吗",
+            "pinyin": "ma"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "是",
+            "pinyin": "shì"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "fillBlanks",
+      "instruction": "Fill in the blanks",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "学生。",
+            "pinyin": "xuésheng",
+            "hint": "student"
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "？"
+          }
+        ]
+      },
+      "answers": [
+        "不",
+        "呢"
+      ],
+      "distractors": [
+        "很",
+        "吗"
+      ],
+      "pinyin": {
+        "不": "bù",
+        "呢": "ne",
+        "很": "hěn",
+        "吗": "ma"
+      },
+      "prompt": {
+        "kind": "text",
+        "text": "He is not a student. And you?"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我是中国人。你呢？",
+        "slow": true
+      },
+      "answer": [
+        "我",
+        "是",
+        "中国人",
+        "你",
+        "呢"
+      ],
+      "distractors": [
+        "吗",
+        "她"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "是": "shì",
+        "中国人": "Zhōngguórén",
+        "你": "nǐ",
+        "呢": "ne",
+        "吗": "ma",
+        "她": "tā"
+      }
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "我们",
+      "pinyin": "wǒ men",
+      "meaning": "we, us"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "他们"
+      },
+      "answer": "tāmen"
+    }
+  ]
+}

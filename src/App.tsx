@@ -30,10 +30,13 @@ export function App() {
     isFirstVisit() && !window.location.hash.startsWith('#/lesson/') ? 0 : null,
   );
 
-  // Routes: #/ (lessons) · #/lesson/<id> (play) · #/types[/<code>] (exercise catalogue)
-  const lessonId = hash.startsWith('#/lesson/')
-    ? decodeURIComponent(hash.slice('#/lesson/'.length))
-    : undefined;
+  // Routes: #/ (folders) · #/folder/<id> (its lessons) · #/lesson/<id> (play)
+  // · #/types[/<code>] (exercise catalogue)
+  const routeId = (prefix: string) =>
+    hash.startsWith(prefix) ? decodeURIComponent(hash.slice(prefix.length)) : undefined;
+  const lessonId = routeId('#/lesson/');
+  const folderId = routeId('#/folder/');
+  const lesson = library.lessons.find((l) => l.id === lessonId);
   const onLesson = lessonId !== undefined;
   const onTypes = hash.startsWith('#/types');
   const exampleCode = hash.startsWith('#/types/') ? hash.slice('#/types/'.length) : undefined;
@@ -87,13 +90,19 @@ export function App() {
       <main className={styles.main}>
         {onLesson ? (
           <LessonPlayer
-            lesson={library.lessons.find((l) => l.id === lessonId)}
+            lesson={lesson}
+            backHref={lesson?.folder ? `#/folder/${lesson.folder}` : '#/'}
             onComplete={library.recordCompletion}
           />
         ) : onTypes ? (
           <Gallery selectedCode={exampleCode} />
         ) : (
-          <Lessons library={library} onCreateWithAi={() => setTutorialStep(2)} />
+          <Lessons
+            key={folderId ?? ''}
+            library={library}
+            folderId={folderId}
+            onCreateWithAi={() => setTutorialStep(2)}
+          />
         )}
       </main>
 

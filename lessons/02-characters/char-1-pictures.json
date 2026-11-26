@@ -1,0 +1,684 @@
+{
+  "title": "Pictures that became characters",
+  "description": "Pictographs like 日, 山 and 鱼, and the history of Chinese script.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Many characters started as…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Pictures of things (pictographs)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Letters of an alphabet"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Numbers"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "日",
+        "pinyin": "rì",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "☀️",
+            "label": "sun"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "👁️",
+            "label": "eye"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🌳",
+            "label": "tree"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "⛰️",
+            "label": "mountain"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "山",
+        "pinyin": "shān",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "⛰️",
+            "label": "mountain"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🐟",
+            "label": "fish"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🚪",
+            "label": "door"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "☀️",
+            "label": "sun"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "鱼",
+        "pinyin": "yú",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🐟",
+            "label": "fish"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🐎",
+            "label": "horse"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🔪",
+            "label": "knife"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "👄",
+            "label": "mouth"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "门",
+        "pinyin": "mén",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🚪",
+            "label": "door"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🌳",
+            "label": "tree"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "👤",
+            "label": "person"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🔪",
+            "label": "knife"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "sun; day"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "日",
+            "pinyin": "rì"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "eye"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "目",
+            "pinyin": "mù"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "tree, wood"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "木",
+            "pinyin": "mù"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "mountain"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "山",
+            "pinyin": "shān"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "horse"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "马",
+            "pinyin": "mǎ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "knife"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "刀",
+            "pinyin": "dāo"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "fish"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "鱼",
+            "pinyin": "yú"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "door"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "门",
+            "pinyin": "mén"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "person"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "人",
+            "pinyin": "rén"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "mouth; (measure word for family members)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "口",
+            "pinyin": "kǒu"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "woman"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "女",
+            "pinyin": "nǚ"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "child, son"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "子",
+            "pinyin": "zǐ"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "女",
+        "pinyin": "nǚ",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "woman"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "child, son"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "person"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "mouth"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "木 and 目 both sound mù. What do they mean?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "木 tree, 目 eye"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "木 eye, 目 tree"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Both mean sun"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "门"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "门"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "人"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "马"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "山"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "山",
+      "pinyin": "shān",
+      "meaning": "mountain",
+      "guide": "full"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "门",
+      "pinyin": "mén",
+      "meaning": "door",
+      "guide": "full"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which is the oldest Chinese script?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "甲骨文 oracle bone script"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "楷书 regular script"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "简体字 simplified characters"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which of these came last?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "楷书 regular script"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "小篆 small seal script"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "金文 bronze script"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "oracle bone script"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "甲骨文",
+            "pinyin": "jiǎgǔwén"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "bronze script"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "金文",
+            "pinyin": "jīnwén"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "small seal script"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "小篆",
+            "pinyin": "xiǎozhuàn"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "regular script"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "楷书",
+            "pinyin": "kǎishū"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "馬 and 马 both mean horse. Which one is simplified (简体字)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "马"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "馬"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordSearch",
+      "instruction": "Find the words",
+      "grid": [
+        "日山甲口",
+        "简木骨汉",
+        "体目文字",
+        "字楷书木"
+      ],
+      "words": [
+        {
+          "word": "汉字",
+          "pinyin": "hànzì",
+          "meaning": "Chinese characters"
+        },
+        {
+          "word": "甲骨文",
+          "pinyin": "jiǎgǔwén",
+          "meaning": "oracle bone script"
+        },
+        {
+          "word": "简体字",
+          "pinyin": "jiǎntǐzì",
+          "meaning": "simplified characters"
+        },
+        {
+          "word": "楷书",
+          "pinyin": "kǎishū",
+          "meaning": "regular script"
+        }
+      ]
+    }
+  ]
+}

@@ -440,6 +440,220 @@
   cursor: pointer;
 }
 
+/* ---- Folders ---- */
+
+.sectionHeading {
+  margin: 8px 0 -4px;
+  font-size: 1.2rem;
+  font-weight: 900;
+}
+
+.folderGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 14px;
+}
+
+.folderCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 16px;
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.folderCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--blue);
+}
+
+.folderCard:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.folderIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: var(--blue-bg);
+  font-size: 1.6rem;
+}
+
+.folderText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.folderText strong {
+  font-size: 1.05rem;
+  font-weight: 900;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.folderMeta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.folderBar {
+  display: block;
+  height: 8px;
+  margin-top: 2px;
+  border-radius: 4px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.folderBar span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--primary);
+}
+
+.folderNew {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 88px;
+  padding: 16px;
+  border: 2px dashed var(--border-strong);
+  border-radius: 20px;
+  background: none;
+  color: var(--blue-dark);
+  font: inherit;
+  font-weight: 900;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.folderNew:hover {
+  background: var(--blue-bg);
+  border-color: var(--blue);
+}
+
+.folderForm {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 14px;
+  border: 2px solid var(--blue);
+  border-radius: 20px;
+  background: var(--surface);
+}
+
+.folderHeader .folderForm {
+  max-width: 420px;
+  padding: 0;
+  border: 0;
+}
+
+.folderInput {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid var(--border-strong);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.folderInput:focus {
+  outline: none;
+  border-color: var(--blue);
+}
+
+.folderFormActions {
+  display: flex;
+  gap: 8px;
+}
+
+.folderFormActions > * {
+  flex: 1;
+}
+
+.folderHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.back {
+  align-self: flex-start;
+  color: var(--blue-dark);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.folderTitle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1 1 340px;
+  min-width: 0;
+}
+
+.folderTitle p {
+  margin: 2px 0 0;
+  color: var(--muted);
+}
+
+.folderTitle h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 900;
+  overflow-wrap: anywhere;
+}
+
+.moveField {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.moveField select {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
 /* ---- Lesson player ---- */
 
 .player {

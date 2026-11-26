@@ -46,8 +46,8 @@ Once I approve, reply with:
 1. One ```` ```json ```` code block containing the **complete** lesson and nothing else: no
    comments, no trailing commas, no `...` placeholders.
 2. A suggested file name, such as `ordering-food.json`.
-3. This reminder: *"Save this as a .json file, then in Dielingo open Lessons → Upload lesson
-   and choose the file."*
+3. This reminder: *"Save this as a .json file, then in Dielingo open Lessons (or the folder
+   you want it in) → Upload lesson and choose the file."*
 
 Before you send it, check it against "Checklist" at the end of this document. If I later
 report an error message from the app, fix the file and send the complete JSON again.

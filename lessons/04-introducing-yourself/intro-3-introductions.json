@@ -1,0 +1,985 @@
+{
+  "title": "Introducing yourself and others",
+  "description": "Introduce a friend, give a self-introduction, and write your name in Chinese.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "朋友",
+        "pinyin": "péngyou",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "friend"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "teacher"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "student"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "name"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "这",
+            "pinyin": "zhè",
+            "hint": "this"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "马大为。",
+            "pinyin": "Mǎ Dàwéi",
+            "hint": "(name) Ma Dawei"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "This",
+        "is",
+        "Ma",
+        "Dawei"
+      ],
+      "distractors": [
+        "That",
+        "He",
+        "friend"
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "He is my friend"
+      },
+      "answer": [
+        "他",
+        "是",
+        "我",
+        "朋友"
+      ],
+      "distractors": [
+        "她",
+        "的"
+      ],
+      "pinyin": {
+        "他": "tā",
+        "是": "shì",
+        "我": "wǒ",
+        "朋友": "péngyou",
+        "她": "tā",
+        "的": "de"
+      },
+      "acceptedAnswers": [
+        [
+          "他",
+          "是",
+          "我",
+          "的",
+          "朋友"
+        ]
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "她",
+            "pinyin": "tā",
+            "hint": "she, her"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "朋友。",
+            "pinyin": "péngyou",
+            "hint": "friend"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "的",
+            "pinyin": "de"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "吗",
+            "pinyin": "ma"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "呢",
+            "pinyin": "ne"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "Chinese (person)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "中国人",
+            "pinyin": "Zhōngguórén"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "Brazilian (person)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "巴西人",
+            "pinyin": "Bāxīrén"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "American (person)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "美国人",
+            "pinyin": "Měiguórén"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "British (person)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "英国人",
+            "pinyin": "Yīngguórén"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which textbook character is from Canada?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "丁力波 Dīng Lìbō"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "王小云 Wáng Xiǎoyún"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "林娜 Lín Nà"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct translation",
+      "prompt": {
+        "kind": "text",
+        "text": "This is Lin Na, she is British."
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "林娜，",
+                "pinyin": "Lín Nà"
+              },
+              {
+                "hanzi": "她",
+                "pinyin": "tā"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "英国人。",
+                "pinyin": "Yīngguórén"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "林娜，",
+                "pinyin": "Lín Nà"
+              },
+              {
+                "hanzi": "她",
+                "pinyin": "tā"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "美国人。",
+                "pinyin": "Měiguórén"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "那",
+                "pinyin": "nà"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "林娜，",
+                "pinyin": "Lín Nà"
+              },
+              {
+                "hanzi": "她",
+                "pinyin": "tā"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              },
+              {
+                "hanzi": "英国人。",
+                "pinyin": "Yīngguórén"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Names in Chinese",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "Diego"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "迭戈",
+            "pinyin": "Diégē"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "Maria"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "玛丽亚",
+            "pinyin": "Mǎlìyà"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "João"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "若昂",
+            "pinyin": "Ruò'áng"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "Rafael"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "拉斐尔",
+            "pinyin": "Lāfēi'ěr"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which name do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "迭戈"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "迭戈"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "玛丽亚"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "菲利普"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "朱莉娅"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "迭戈"
+      },
+      "answer": "Diégē"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Foreign names in Chinese are chosen…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "For how they sound"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "For what they mean"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "At random"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "fillBlanks",
+      "instruction": "Fill in the blanks",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "叫",
+            "pinyin": "jiào",
+            "hint": "to be called"
+          },
+          {
+            "hanzi": "迭戈。",
+            "pinyin": "Diégē",
+            "hint": "(name) Diego"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "巴西，",
+            "pinyin": "Bāxī",
+            "hint": "Brazil"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "answers": [
+        "来自",
+        "巴西人"
+      ],
+      "distractors": [
+        "中国人",
+        "叫"
+      ],
+      "pinyin": {
+        "来自": "láizì",
+        "巴西人": "Bāxīrén",
+        "中国人": "Zhōngguórén",
+        "叫": "jiào"
+      },
+      "prompt": {
+        "kind": "text",
+        "text": "My name is Diego. I come from Brazil, I am Brazilian."
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "You are 25 this year. How do you say it?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "今年",
+                "pinyin": "jīnnián",
+                "hint": "this year"
+              },
+              {
+                "hanzi": "二十五",
+                "pinyin": "èrshíwǔ",
+                "hint": "twenty-five"
+              },
+              {
+                "hanzi": "岁。",
+                "pinyin": "suì",
+                "hint": "years old"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "今年",
+                "pinyin": "jīnnián",
+                "hint": "this year"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "二十五",
+                "pinyin": "èrshíwǔ",
+                "hint": "twenty-five"
+              },
+              {
+                "hanzi": "岁。",
+                "pinyin": "suì",
+                "hint": "years old"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我喜欢吃饺子。",
+        "slow": true
+      },
+      "answer": [
+        "我",
+        "喜欢",
+        "吃",
+        "饺子"
+      ],
+      "distractors": [
+        "喝",
+        "茶"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "喜欢": "xǐhuan",
+        "吃": "chī",
+        "饺子": "jiǎozi",
+        "喝": "hē",
+        "茶": "chá"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Put the conversation in order",
+      "prompt": {
+        "kind": "text",
+        "text": "A self-introduction"
+      },
+      "layout": "lines",
+      "answer": [
+        "你好！",
+        "我叫迭戈。",
+        "我来自巴西。",
+        "认识你们很高兴！"
+      ]
+    },
+    {
+      "type": "story",
+      "instruction": "Read and listen",
+      "title": "Diego introduces himself",
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你好！",
+                "pinyin": "nǐ hǎo",
+                "hint": "hello"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "迭戈。",
+                "pinyin": "Diégē",
+                "hint": "(name) Diego"
+              }
+            ]
+          },
+          "speaker": "Diego",
+          "avatar": "🧑",
+          "translation": "Hello! My name is Diego."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "来自",
+                "pinyin": "láizì",
+                "hint": "to come from"
+              },
+              {
+                "hanzi": "巴西，",
+                "pinyin": "Bāxī",
+                "hint": "Brazil"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "巴西人。",
+                "pinyin": "Bāxīrén",
+                "hint": "Brazilian (person)"
+              }
+            ]
+          },
+          "speaker": "Diego",
+          "avatar": "🧑",
+          "translation": "I come from Brazil, I’m Brazilian."
+        },
+        {
+          "kind": "question",
+          "prompt": "Where is Diego from?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Brazil"
+            },
+            {
+              "id": "o2",
+              "text": "China"
+            },
+            {
+              "id": "o3",
+              "text": "The USA"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "今年",
+                "pinyin": "jīnnián",
+                "hint": "this year"
+              },
+              {
+                "hanzi": "二十五",
+                "pinyin": "èrshíwǔ",
+                "hint": "twenty-five"
+              },
+              {
+                "hanzi": "岁。",
+                "pinyin": "suì",
+                "hint": "years old"
+              }
+            ]
+          },
+          "speaker": "Diego",
+          "avatar": "🧑",
+          "translation": "I’m 25 this year."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "喜欢",
+                "pinyin": "xǐhuan",
+                "hint": "to like"
+              },
+              {
+                "hanzi": "吃",
+                "pinyin": "chī",
+                "hint": "to eat"
+              },
+              {
+                "hanzi": "饺子。",
+                "pinyin": "jiǎozi",
+                "hint": "dumplings"
+              }
+            ]
+          },
+          "speaker": "Diego",
+          "avatar": "🧑",
+          "translation": "I like eating dumplings."
+        },
+        {
+          "kind": "question",
+          "prompt": "What does Diego like to eat?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Dumplings"
+            },
+            {
+              "id": "o2",
+              "text": "Noodles"
+            },
+            {
+              "id": "o3",
+              "text": "Buns"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "朋友",
+                "pinyin": "péngyou",
+                "hint": "friend"
+              },
+              {
+                "hanzi": "玛丽亚。",
+                "pinyin": "Mǎlìyà",
+                "hint": "(name) Maria"
+              }
+            ]
+          },
+          "speaker": "Diego",
+          "avatar": "🧑",
+          "translation": "This is my friend Maria."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "她",
+                "pinyin": "tā",
+                "hint": "she, her"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "巴西人。",
+                "pinyin": "Bāxīrén",
+                "hint": "Brazilian (person)"
+              }
+            ]
+          },
+          "speaker": "Diego",
+          "avatar": "🧑",
+          "translation": "She is Brazilian too."
+        },
+        {
+          "kind": "question",
+          "prompt": "Who is Maria?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Diego’s Brazilian friend"
+            },
+            {
+              "id": "o2",
+              "text": "Diego’s Chinese teacher"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi",
+                "hint": "to know (a person)"
+              },
+              {
+                "hanzi": "你们",
+                "pinyin": "nǐmen",
+                "hint": "you (plural)"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "高兴！",
+                "pinyin": "gāoxìng",
+                "hint": "happy"
+              }
+            ]
+          },
+          "speaker": "Diego",
+          "avatar": "🧑",
+          "translation": "Nice to meet you all!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { isPinyinPrompt } from './content';
 import {
+  builtInFolders,
   folderLessons,
+  parseFolder,
   folderProblems,
   LessonFormatError,
   lessonToJson,
@@ -84,14 +86,31 @@ describe('slugify', () => {
 describe('lessons folder', () => {
   it('loads every file in /lessons without problems', () => {
     expect(folderProblems).toEqual([]);
-    // Listed in file-name order, starting with the starter lessons.
-    expect(folderLessons.map((l) => l.id).slice(0, 4)).toEqual([
-      '01-first-words',
-      '02-sounds-and-tones',
-      '03-first-sentences',
-      '04-fruit-with-pictures',
-    ]);
+    // Listed in folder order, then file-name order.
+    expect(folderLessons[0].id).toBe('pron-1-pinyin-and-tones');
     expect(new Set(folderLessons.map((l) => l.id)).size).toBe(folderLessons.length);
+  });
+
+  it('puts every lesson in a folder with a title and an icon', () => {
+    const ids = builtInFolders.map((f) => f.id);
+    expect(ids[0]).toBe('01-pronunciation');
+    expect(ids).toContain('npcr-1');
+    for (const folder of builtInFolders) {
+      expect(folder.title, folder.id).not.toMatch(/^\d/);
+      expect(folder.icon, folder.id).toBeTruthy();
+      expect(folderLessons.some((l) => l.folder === folder.id), folder.id).toBe(true);
+    }
+    expect(folderLessons.every((l) => l.folder && ids.includes(l.folder))).toBe(true);
+  });
+
+  it('checks folder.json', () => {
+    expect(parseFolder({ title: 'Food', icon: '🥟' }, '11-food')).toEqual({
+      id: '11-food',
+      title: 'Food',
+      icon: '🥟',
+      source: 'folder',
+    });
+    expect(() => parseFolder({ icon: 3 }, 'x')).toThrow(LessonFormatError);
   });
 
   it('has no tile pinyin in pinyin → characters exercises', () => {

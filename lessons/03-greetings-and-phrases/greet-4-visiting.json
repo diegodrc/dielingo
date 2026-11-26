@@ -1,0 +1,996 @@
+{
+  "title": "Visiting a friend",
+  "description": "Ask if someone is in, be a good host, and meet some noisy animals.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "在",
+        "pinyin": "zài",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "to be at, to be in"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "to sit"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "to come in"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "to drink"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "请问，",
+            "pinyin": "qǐngwèn",
+            "hint": "excuse me, may I ask"
+          },
+          {
+            "hanzi": "陈老师",
+            "pinyin": "Chén lǎoshī",
+            "hint": "Teacher Chen"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài",
+            "hint": "to be at, to be in"
+          },
+          {
+            "hanzi": "吗？",
+            "pinyin": "ma",
+            "hint": "(yes/no question)"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "在。",
+                "pinyin": "zài",
+                "hint": "to be at, to be in"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "好。",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "Excuse me, is Teacher Wang in?"
+      },
+      "answer": [
+        "请问",
+        "王老师",
+        "在",
+        "吗"
+      ],
+      "distractors": [
+        "呢",
+        "进"
+      ],
+      "pinyin": {
+        "请问": "qǐngwèn",
+        "王老师": "Wáng lǎoshī",
+        "在": "zài",
+        "吗": "ma",
+        "呢": "ne",
+        "进": "jìn"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "可以",
+        "pinyin": "kěyǐ",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "can, may"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "to come in"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "beautiful"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "really"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct translation",
+      "prompt": {
+        "kind": "text",
+        "text": "May I come in?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "可以",
+                "pinyin": "kěyǐ"
+              },
+              {
+                "hanzi": "进来",
+                "pinyin": "jìnlái"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng"
+              },
+              {
+                "hanzi": "进。",
+                "pinyin": "jìn"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "可以",
+                "pinyin": "kěyǐ"
+              },
+              {
+                "hanzi": "喝",
+                "pinyin": "hē"
+              },
+              {
+                "hanzi": "茶",
+                "pinyin": "chá"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the chat",
+      "prompt": {
+        "kind": "chat",
+        "lines": [
+          {
+            "speaker": "Guest",
+            "avatar": "👩",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "可以",
+                  "pinyin": "kěyǐ",
+                  "hint": "can, may"
+                },
+                {
+                  "hanzi": "进来",
+                  "pinyin": "jìnlái",
+                  "hint": "to come in"
+                },
+                {
+                  "hanzi": "吗？",
+                  "pinyin": "ma",
+                  "hint": "(yes/no question)"
+                }
+              ]
+            }
+          },
+          {
+            "speaker": "Host",
+            "avatar": "🧑",
+            "side": "right",
+            "blank": true
+          },
+          {
+            "speaker": "Guest",
+            "avatar": "👩",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "谢谢。",
+                  "pinyin": "xièxie",
+                  "hint": "thank you"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "进。",
+                "pinyin": "jìn",
+                "hint": "to come in, to enter"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "客气。",
+                "pinyin": "kèqi",
+                "hint": "polite"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "再见。",
+                "pinyin": "zàijiàn",
+                "hint": "goodbye"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你们",
+            "pinyin": "nǐmen",
+            "hint": "you (plural)"
+          },
+          {
+            "hanzi": "家",
+            "pinyin": "jiā",
+            "hint": "home, family"
+          },
+          {
+            "hanzi": "真",
+            "pinyin": "zhēn",
+            "hint": "really"
+          },
+          {
+            "hanzi": "漂亮！",
+            "pinyin": "piàoliang",
+            "hint": "beautiful"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "Your",
+        "home",
+        "is",
+        "really",
+        "beautiful"
+      ],
+      "distractors": [
+        "My",
+        "very",
+        "tea"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen",
+            "hint": "we, us"
+          },
+          {
+            "hanzi": "家",
+            "pinyin": "jiā",
+            "hint": "home, family"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "茶",
+            "pinyin": "chá",
+            "hint": "tea"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "咖啡。",
+            "pinyin": "kāfēi",
+            "hint": "coffee"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "和",
+            "pinyin": "hé"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "也",
+            "pinyin": "yě"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "都",
+            "pinyin": "dōu"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "lamb"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "小羊",
+            "pinyin": "xiǎo yáng"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "puppy, little dog"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "小狗",
+            "pinyin": "xiǎo gǒu"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "kitten"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "小猫",
+            "pinyin": "xiǎo māo"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "fawn"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "小鹿",
+            "pinyin": "xiǎo lù"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which animal makes this sound?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "喵喵",
+        "pinyin": "miāomiāo",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🐱",
+            "label": "kitten"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🐶",
+            "label": "puppy"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🐑",
+            "label": "lamb"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🐮",
+            "label": "calf"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which animal makes this sound?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "汪汪",
+        "pinyin": "wāngwāng",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🐶",
+            "label": "puppy"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🐱",
+            "label": "kitten"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🐝",
+            "label": "bee"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🦌",
+            "label": "fawn"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "小猫",
+            "pinyin": "xiǎo māo",
+            "hint": "kitten"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn",
+            "hint": "very"
+          },
+          {
+            "hanzi": "困。",
+            "pinyin": "kùn",
+            "hint": "sleepy"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "The",
+        "kitten",
+        "is",
+        "very",
+        "sleepy"
+      ],
+      "distractors": [
+        "busy",
+        "puppy",
+        "happy"
+      ]
+    },
+    {
+      "type": "fillBlanks",
+      "instruction": "Fill in the blanks",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "小狗，",
+            "pinyin": "xiǎo gǒu",
+            "hint": "puppy, little dog"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn",
+            "hint": "very"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "answers": [
+        "也",
+        "高兴"
+      ],
+      "distractors": [
+        "呢",
+        "吗"
+      ],
+      "pinyin": {
+        "也": "yě",
+        "高兴": "gāoxìng",
+        "呢": "ne",
+        "吗": "ma"
+      },
+      "prompt": {
+        "kind": "text",
+        "text": "I am a puppy. I am happy too."
+      }
+    },
+    {
+      "type": "story",
+      "instruction": "Read and listen",
+      "title": "At Lu Yuping’s home",
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你们",
+                "pinyin": "nǐmen",
+                "hint": "you (plural)"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "进！",
+                "pinyin": "jìn",
+                "hint": "to come in, to enter"
+              }
+            ]
+          },
+          "speaker": "Lu Yuping",
+          "avatar": "👨",
+          "translation": "Hello! Come in!"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "您",
+                "pinyin": "nín",
+                "hint": "you (polite)"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "你们",
+                "pinyin": "nǐmen",
+                "hint": "you (plural)"
+              },
+              {
+                "hanzi": "家",
+                "pinyin": "jiā",
+                "hint": "home, family"
+              },
+              {
+                "hanzi": "真",
+                "pinyin": "zhēn",
+                "hint": "really"
+              },
+              {
+                "hanzi": "漂亮！",
+                "pinyin": "piàoliang",
+                "hint": "beautiful"
+              }
+            ]
+          },
+          "speaker": "Lin Na",
+          "avatar": "👩",
+          "translation": "Hello! Your home is really beautiful!"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谢谢。",
+                "pinyin": "xièxie",
+                "hint": "thank you"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "坐。",
+                "pinyin": "zuò",
+                "hint": "to sit"
+              }
+            ]
+          },
+          "speaker": "Lu Yuping",
+          "avatar": "👨",
+          "translation": "Thank you. Please sit down."
+        },
+        {
+          "kind": "question",
+          "prompt": "What does Lin Na say about the home?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "It is really beautiful"
+            },
+            {
+              "id": "o2",
+              "text": "It is very big"
+            },
+            {
+              "id": "o3",
+              "text": "It is very small"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你们",
+                "pinyin": "nǐmen",
+                "hint": "you (plural)"
+              },
+              {
+                "hanzi": "喝",
+                "pinyin": "hē",
+                "hint": "to drink"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              },
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "家",
+                "pinyin": "jiā",
+                "hint": "home, family"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "茶",
+                "pinyin": "chá",
+                "hint": "tea"
+              },
+              {
+                "hanzi": "和",
+                "pinyin": "hé",
+                "hint": "and"
+              },
+              {
+                "hanzi": "咖啡。",
+                "pinyin": "kāfēi",
+                "hint": "coffee"
+              }
+            ]
+          },
+          "speaker": "Lu Yuping",
+          "avatar": "👨",
+          "translation": "What would you like to drink? We have tea and coffee."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "喝",
+                "pinyin": "hē",
+                "hint": "to drink"
+              },
+              {
+                "hanzi": "咖啡。",
+                "pinyin": "kāfēi",
+                "hint": "coffee"
+              }
+            ]
+          },
+          "speaker": "Song Hua",
+          "avatar": "🧑",
+          "translation": "I’ll have coffee."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "要",
+                "pinyin": "yào",
+                "hint": "to want"
+              },
+              {
+                "hanzi": "茶。",
+                "pinyin": "chá",
+                "hint": "tea"
+              }
+            ]
+          },
+          "speaker": "Lin Na",
+          "avatar": "👩",
+          "translation": "I’d like tea."
+        },
+        {
+          "kind": "question",
+          "prompt": "What does Song Hua drink?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Coffee"
+            },
+            {
+              "id": "o2",
+              "text": "Tea"
+            },
+            {
+              "id": "o3",
+              "text": "Water"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "question",
+          "prompt": "What does Lin Na want?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Tea"
+            },
+            {
+              "id": "o2",
+              "text": "Coffee"
+            }
+          ],
+          "answer": "o1"
+        }
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Put the conversation in order",
+      "prompt": {
+        "kind": "text",
+        "text": "A guest arrives at a friend’s home."
+      },
+      "layout": "lines",
+      "answer": [
+        "可以进来吗？",
+        "请进。",
+        "请喝茶。",
+        "谢谢。"
+      ]
+    }
+  ]
+}

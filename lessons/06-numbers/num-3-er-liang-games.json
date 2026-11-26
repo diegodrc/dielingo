@@ -1,0 +1,562 @@
+{
+  "title": "二 or 两? Number games",
+  "description": "When to say 二 and when 两, plus two number games from class.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Two older sisters",
+      "prompt": {
+        "kind": "text",
+        "text": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "两个姐姐"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "二个姐姐"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say “second” (2nd)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "第二 dì’èr"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "第两 dì liǎng"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say 12?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "十二"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "十两"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say 200?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "两百 (or 二百)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "二十"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "两十"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Before a measure word like 个 or 张, “two” is…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "两"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "二"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence: “I have two photos”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "张",
+            "pinyin": "zhāng",
+            "hint": "(measure word for flat things); Zhang (surname)"
+          },
+          {
+            "hanzi": "照片。",
+            "pinyin": "zhàopiàn",
+            "hint": "photo"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "两",
+            "pinyin": "liǎng"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "二",
+            "pinyin": "èr"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "第二",
+            "pinyin": "dì'èr"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I have two older sisters"
+      },
+      "answer": [
+        "我",
+        "有",
+        "两个",
+        "姐姐"
+      ],
+      "distractors": [
+        "二",
+        "个"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "有": "yǒu",
+        "两个": "liǎng ge",
+        "姐姐": "jiějie",
+        "二": "èr",
+        "个": "ge"
+      }
+    },
+    {
+      "type": "fillBlanks",
+      "instruction": "Fill in the blanks",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "ge",
+            "hint": "(general measure word)"
+          },
+          {
+            "hanzi": "姐姐，",
+            "pinyin": "jiějie",
+            "hint": "older sister"
+          },
+          {
+            "hanzi": "还",
+            "pinyin": "hái",
+            "hint": "also, in addition"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "张",
+            "pinyin": "zhāng",
+            "hint": "(measure word for flat things); Zhang (surname)"
+          },
+          {
+            "hanzi": "照片。",
+            "pinyin": "zhàopiàn",
+            "hint": "photo"
+          }
+        ]
+      },
+      "answers": [
+        "两",
+        "两"
+      ],
+      "distractors": [
+        "二",
+        "第二"
+      ],
+      "pinyin": {
+        "两": "liǎng",
+        "二": "èr",
+        "第二": "dì'èr"
+      },
+      "prompt": {
+        "kind": "text",
+        "text": "I have two older sisters, and also two photos."
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which number do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "两"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "两"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "零"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "六"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "九"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "两个"
+      },
+      "answer": "liǎng ge",
+      "acceptedAnswers": [
+        "liǎng gè"
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "to guess"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "猜",
+            "pinyin": "cāi"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "to count"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "数",
+            "pinyin": "shǔ"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "number"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "数字",
+            "pinyin": "shùzì"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "bomb"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "炸弹",
+            "pinyin": "zhàdàn"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "In 数七 (the “7” game), what do you do on 7, 14, 21…?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Clap instead of saying the number"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Say 七 twice"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Sit down"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "In round 2 of 数七, you also clap on…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Numbers with a 7 in them, like 17 and 27"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Even numbers"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Numbers bigger than 70"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "In 数字炸弹 (Number Bomb), what happens to whoever says the secret number?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "They “explode”!"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "They win a prize"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "They count to 100"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "猜",
+            "pinyin": "cāi",
+            "hint": "to guess"
+          },
+          {
+            "hanzi": "一个",
+            "pinyin": "yí ge",
+            "hint": "one, a"
+          },
+          {
+            "hanzi": "数字！",
+            "pinyin": "shùzì",
+            "hint": "number"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "Guess",
+        "a",
+        "number"
+      ],
+      "distractors": [
+        "say",
+        "photo",
+        "two"
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "你说一个数字。",
+        "slow": true
+      },
+      "answer": [
+        "你",
+        "说",
+        "一个",
+        "数字"
+      ],
+      "distractors": [
+        "两",
+        "猜"
+      ],
+      "pinyin": {
+        "你": "nǐ",
+        "说": "shuō",
+        "一个": "yí ge",
+        "数字": "shùzì",
+        "两": "liǎng",
+        "猜": "cāi"
+      }
+    }
+  ]
+}

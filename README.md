@@ -10,7 +10,8 @@ npm test
 npm run build
 ```
 
-- **Lessons** (`#/`): every lesson, with upload, download, and your completion history.
+- **Lessons** (`#/`): the lesson folders, with upload, download, and your completion history.
+  Each folder has its own page (`#/folder/<id>`).
 - **Exercise types** (`#/types`): catalogue of the 24 examples, each with its config object.
 
 ## Lessons
@@ -38,12 +39,30 @@ A lesson is one `.json` file:
 
 `exercises` takes the same objects described below. There are two ways to add a lesson:
 
-- **Put the file in `lessons/`.** It ships with the site for everyone. Lessons are listed in
-  file-name order, so prefix them (`01-…`, `02-…`). The dev server picks up new files by
-  itself; a deployed site needs a rebuild.
+- **Put the file in a folder of `lessons/`.** It ships with the site for everyone. Folders
+  and the lessons in them are listed in name order, so prefix them (`01-…`, `02-…`). File
+  names are the lesson ids, so they must be unique across folders. The dev server picks up
+  new files by itself; a deployed site needs a rebuild.
 - **Upload it on the Lessons page** (button or drag and drop). It is saved in that browser's
   localStorage only. Uploading a file with the same name replaces the earlier one. Uploaded
   lessons can be deleted from the page.
+
+### Folders
+
+Each subfolder of `lessons/` is a folder in the app. An optional `folder.json` names it:
+
+```json
+{ "title": "Food and drinks", "description": "One sentence.", "icon": "🥟" }
+```
+
+Without it, the title comes from the folder's name (`06-numbers` → "Numbers"). The built-in
+folders follow the class notes (pronunciation, characters, greetings… course review), plus
+`npcr-1` with the *New Practical Chinese Reader 1* workbook lessons.
+
+Learners can also make their own folders with **＋ New folder**, rename and delete them
+(their lessons stay, outside any folder), upload straight into the folder that is open, and
+move an uploaded lesson with its **Folder** menu. These folders live in the browser, like
+uploads.
 
 Files are validated when loaded; an invalid one is rejected with a list of what is wrong
 (for example `Exercise 3: "answer" must be the id of one of the options`). The quickest way
@@ -135,9 +154,9 @@ The examples in `src/examples/` show a config for every exercise type; copy the 
   Speech → add Chinese (Simplified)).
 - **Pictures** are `image` content with either an `emoji` or a `src`. `src` can be a full
   `https://` link to an image file, or a path to a file in `public/` (for example
-  `images/fruits/apple.svg`, which is `public/images/fruits/apple.svg`). Lessons uploaded in
-  the browser should use full links. `lessons/04-fruit-with-pictures.json` is a worked example
-  with pictures as options, as a prompt and in a match.
+  `images/food/baozi.svg`, which is `public/images/food/baozi.svg`). Lessons uploaded in
+  the browser should use full links. `lessons/11-food-and-drinks/food-1-chinese-food.json`
+  uses a picture file as an option; `public/images/fruits/` has more pictures to reuse.
 - **Tap to hear**: tapping Chinese text (a prompt character, a word in a sentence, a match
   card, an option, a word tile) reads it aloud. This is switched off automatically in
   exercises with audio-only content, where the sound is the answer. Set `tapToSpeak: false`
@@ -155,7 +174,7 @@ The examples in `src/examples/` show a config for every exercise type; copy the 
 ## Layout
 
 ```
-lessons/        one .json file per lesson
+lessons/        one folder per topic, one .json file per lesson (+ folder.json)
 docs/           create-lesson-prompt.md (the prompt for AI assistants)
 src/
   lib/          types, content helpers (zh), grading, shuffle, speech, settings,

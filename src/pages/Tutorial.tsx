@@ -120,8 +120,8 @@ const steps: Step[] = [
     body: (
       <ol className={styles.numbered}>
         <li>
-          On the <strong>Lessons</strong> page, press <strong>Start</strong> on a lesson.{' '}
-          <em>First words</em> is the place to begin.
+          On the <strong>Lessons</strong> page, open a folder and press <strong>Start</strong> on
+          a lesson. <em>Pronunciation</em> is the place to begin.
         </li>
         <li>
           Answer each exercise and press <strong>Check</strong>. Anything you get wrong comes back
@@ -158,7 +158,8 @@ const steps: Step[] = [
             Save the JSON it gives you as a file ending in <code>.json</code>.
           </li>
           <li>
-            Back here, press <strong>Upload lesson</strong> and choose the file.
+            Back here, press <strong>Upload lesson</strong> and choose the file. Open a folder
+            first to upload straight into it, or make your own with <strong>＋ New folder</strong>.
           </li>
         </ol>
       </>

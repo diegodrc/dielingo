@@ -1,0 +1,562 @@
+{
+  "title": "Radicals and character stories",
+  "description": "The parts that hint at meaning, and little stories to remember characters.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "A radical (偏旁) is…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "A part of a character that hints at its meaning"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "A tone mark"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A kind of stroke"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Match the radical to its meaning",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "woman"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "女",
+            "pinyin": "nǚ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "mouth"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "口",
+            "pinyin": "kǒu"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "water"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "氵",
+            "pinyin": "sāndiǎnshuǐ"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "dog, animal"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "犭",
+            "pinyin": "fǎnquǎnpáng"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Match the radical to its meaning",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "person"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "亻",
+            "pinyin": "dānrénpáng"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "food"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "饣",
+            "pinyin": "shízìpáng"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "speech"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "讠",
+            "pinyin": "yánzìpáng"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "roof, house"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "宀",
+            "pinyin": "bǎogàitóu"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "吃, 喝 and 叫 all have the radical…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "口 (mouth)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "女 (woman)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "氵 (water)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which character has the speech radical 讠?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "谢 (to thank)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "妈 (mom)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "狗 (dog)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "妈",
+      "pinyin": "mā",
+      "meaning": "mom",
+      "parts": [
+        "女",
+        "马"
+      ],
+      "distractors": [
+        "口",
+        "子"
+      ]
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "吗",
+      "pinyin": "ma",
+      "meaning": "(yes/no question)",
+      "parts": [
+        "口",
+        "马"
+      ],
+      "distractors": [
+        "女",
+        "木"
+      ]
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "好",
+      "pinyin": "hǎo",
+      "meaning": "good, well",
+      "parts": [
+        "女",
+        "子"
+      ],
+      "distractors": [
+        "口",
+        "马"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "好 is 女 (woman) + 子 (child). Why does it mean “good”?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "A mother with her baby is a good thing"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Women are taller than children"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "It is the sound of a laugh"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "家",
+      "pinyin": "jiā",
+      "meaning": "home, family",
+      "parts": [
+        "宀",
+        "豕"
+      ],
+      "distractors": [
+        "口",
+        "木"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "家 is a roof 宀 with a pig 豕 under it. What does it mean?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "home"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "farm"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "roof"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Which parts make this character?",
+      "character": "您",
+      "pinyin": "nín",
+      "meaning": "you (polite)",
+      "parts": [
+        "你",
+        "心"
+      ],
+      "distractors": [
+        "女",
+        "口"
+      ],
+      "showCharacter": true
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "美",
+      "pinyin": "měi",
+      "meaning": "beautiful",
+      "parts": [
+        "羊",
+        "大"
+      ],
+      "distractors": [
+        "木",
+        "小"
+      ]
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "岁",
+      "pinyin": "suì",
+      "meaning": "years old",
+      "parts": [
+        "山",
+        "夕"
+      ],
+      "distractors": [
+        "日",
+        "口"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "国 is 囗 (a border) with 玉 (jade) inside. What does it mean?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "country"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "jade"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "border"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "People and trees",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "person"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "人",
+            "pinyin": "rén"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "from; to follow"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "从",
+            "pinyin": "cóng"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "crowd"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "众",
+            "pinyin": "zhòng"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "forest"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "森",
+            "pinyin": "sēn"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "人, 入 and 八 look alike. Which one means “to enter”?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "入"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "人"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "八"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "今 was something kept in the mouth. Today it means…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "now"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "year"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "together"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordSearch",
+      "instruction": "Find the words",
+      "grid": [
+        "女吗妈好",
+        "你口妈妹",
+        "姐好妹好",
+        "吗姐女吗"
+      ],
+      "words": [
+        {
+          "word": "妈妈",
+          "pinyin": "māma",
+          "meaning": "mom"
+        },
+        {
+          "word": "姐姐",
+          "pinyin": "jiějie",
+          "meaning": "older sister"
+        },
+        {
+          "word": "妹妹",
+          "pinyin": "mèimei",
+          "meaning": "younger sister"
+        },
+        {
+          "word": "你好",
+          "pinyin": "nǐ hǎo",
+          "meaning": "hello"
+        }
+      ]
+    }
+  ]
+}

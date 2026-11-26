@@ -1,0 +1,807 @@
+{
+  "title": "Zodiac signs and profiles",
+  "description": "Ask someone’s zodiac animal, and describe a person’s age, nationality and job.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "属",
+        "pinyin": "shǔ",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "to be born in the year of"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "to know"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "to be called"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "to be"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "属",
+            "pinyin": "shǔ",
+            "hint": "to be born in the year of"
+          },
+          {
+            "hanzi": "什么？",
+            "pinyin": "shénme",
+            "hint": "what"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "属",
+                "pinyin": "shǔ",
+                "hint": "to be born in the year of"
+              },
+              {
+                "hanzi": "马。",
+                "pinyin": "mǎ",
+                "hint": "horse"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "马。",
+                "pinyin": "mǎ",
+                "hint": "horse"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Why ask 你属什么？"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "It is a polite, indirect way to guess someone’s age"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "It asks where someone is from"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "It asks for someone’s job"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Two people with the same animal are how many years apart?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "12, 24, 36…"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "10, 20, 30…"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "5, 10, 15…"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I was born in the year of the dragon"
+      },
+      "answer": [
+        "我",
+        "属",
+        "龙"
+      ],
+      "distractors": [
+        "马",
+        "是"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "属": "shǔ",
+        "龙": "lóng",
+        "马": "mǎ",
+        "是": "shì"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence: “Me too: I was born in the year of the horse”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "属",
+            "pinyin": "shǔ",
+            "hint": "to be born in the year of"
+          },
+          {
+            "hanzi": "马。",
+            "pinyin": "mǎ",
+            "hint": "horse"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "也",
+            "pinyin": "yě"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "都",
+            "pinyin": "dōu"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "和",
+            "pinyin": "hé"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "businessperson"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "商人",
+            "pinyin": "shāngrén"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "singer"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "歌手",
+            "pinyin": "gēshǒu"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "football player"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "足球运动员",
+            "pinyin": "zúqiú yùndòngyuán"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "teacher"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "歌手",
+        "pinyin": "gēshǒu",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🎤",
+            "label": "singer"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "⚽",
+            "label": "football player"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "💼",
+            "label": "businessperson"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🧑‍🏫",
+            "label": "teacher"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "商人"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "商人"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "歌手"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "老师"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "学生"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "商人。",
+            "pinyin": "shāngrén",
+            "hint": "businessperson"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "He",
+        "is",
+        "a",
+        "businessman"
+      ],
+      "distractors": [
+        "She",
+        "singer",
+        "teacher"
+      ]
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "商人",
+      "pinyin": "shāng rén",
+      "meaning": "businessperson"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "歌手"
+      },
+      "answer": "gēshǒu"
+    },
+    {
+      "type": "fillBlanks",
+      "instruction": "Fill in the blanks",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "叫",
+            "pinyin": "jiào",
+            "hint": "to be called"
+          },
+          {
+            "hanzi": "马云，",
+            "pinyin": "Mǎ Yún",
+            "hint": "(name) Jack Ma"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "。"
+          },
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "今年",
+            "pinyin": "jīnnián",
+            "hint": "this year"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "岁。",
+            "pinyin": "suì",
+            "hint": "years old"
+          }
+        ]
+      },
+      "answers": [
+        "中国人",
+        "六十二"
+      ],
+      "distractors": [
+        "英国人",
+        "三十八"
+      ],
+      "pinyin": {
+        "中国人": "Zhōngguórén",
+        "六十二": "liùshí'èr",
+        "英国人": "Yīngguórén",
+        "三十八": "sānshíbā"
+      },
+      "prompt": {
+        "kind": "text",
+        "text": "His name is Jack Ma, he is Chinese. He is 62 this year."
+      }
+    },
+    {
+      "type": "story",
+      "instruction": "Read and listen",
+      "title": "Two people",
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "他",
+                "pinyin": "tā",
+                "hint": "he, him"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "马云，",
+                "pinyin": "Mǎ Yún",
+                "hint": "(name) Jack Ma"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "中国人。",
+                "pinyin": "Zhōngguórén",
+                "hint": "Chinese (person)"
+              }
+            ]
+          },
+          "avatar": "🧑",
+          "translation": "His name is Jack Ma, he is Chinese."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "他",
+                "pinyin": "tā",
+                "hint": "he, him"
+              },
+              {
+                "hanzi": "今年",
+                "pinyin": "jīnnián",
+                "hint": "this year"
+              },
+              {
+                "hanzi": "六十二",
+                "pinyin": "liùshí'èr",
+                "hint": "sixty-two"
+              },
+              {
+                "hanzi": "岁。",
+                "pinyin": "suì",
+                "hint": "years old"
+              },
+              {
+                "hanzi": "他",
+                "pinyin": "tā",
+                "hint": "he, him"
+              },
+              {
+                "hanzi": "属",
+                "pinyin": "shǔ",
+                "hint": "to be born in the year of"
+              },
+              {
+                "hanzi": "龙。",
+                "pinyin": "lóng",
+                "hint": "dragon"
+              }
+            ]
+          },
+          "avatar": "🧑",
+          "translation": "He is 62 this year. He was born in the year of the dragon."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "他",
+                "pinyin": "tā",
+                "hint": "he, him"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "商人。",
+                "pinyin": "shāngrén",
+                "hint": "businessperson"
+              }
+            ]
+          },
+          "avatar": "🧑",
+          "translation": "He is a businessman."
+        },
+        {
+          "kind": "question",
+          "prompt": "What does Jack Ma do?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "He is a businessman"
+            },
+            {
+              "id": "o2",
+              "text": "He is a singer"
+            },
+            {
+              "id": "o3",
+              "text": "He is a football player"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "她",
+                "pinyin": "tā",
+                "hint": "she, her"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "阿黛尔，",
+                "pinyin": "Ādài'ěr",
+                "hint": "(name) Adele"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "英国人。",
+                "pinyin": "Yīngguórén",
+                "hint": "British (person)"
+              }
+            ]
+          },
+          "avatar": "👩",
+          "translation": "Her name is Adele, she is British."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "她",
+                "pinyin": "tā",
+                "hint": "she, her"
+              },
+              {
+                "hanzi": "今年",
+                "pinyin": "jīnnián",
+                "hint": "this year"
+              },
+              {
+                "hanzi": "三十八",
+                "pinyin": "sānshíbā",
+                "hint": "thirty-eight"
+              },
+              {
+                "hanzi": "岁，",
+                "pinyin": "suì",
+                "hint": "years old"
+              },
+              {
+                "hanzi": "她",
+                "pinyin": "tā",
+                "hint": "she, her"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "属",
+                "pinyin": "shǔ",
+                "hint": "to be born in the year of"
+              },
+              {
+                "hanzi": "龙。",
+                "pinyin": "lóng",
+                "hint": "dragon"
+              }
+            ]
+          },
+          "avatar": "👩",
+          "translation": "She is 38 this year, also a dragon."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "她",
+                "pinyin": "tā",
+                "hint": "she, her"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "歌手。",
+                "pinyin": "gēshǒu",
+                "hint": "singer"
+              }
+            ]
+          },
+          "avatar": "👩",
+          "translation": "She is a singer."
+        },
+        {
+          "kind": "question",
+          "prompt": "Which animal is Adele?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Dragon"
+            },
+            {
+              "id": "o2",
+              "text": "Horse"
+            },
+            {
+              "id": "o3",
+              "text": "Tiger"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "question",
+          "prompt": "How old is Adele?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "38"
+            },
+            {
+              "id": "o2",
+              "text": "62"
+            },
+            {
+              "id": "o3",
+              "text": "26"
+            }
+          ],
+          "answer": "o1"
+        }
+      ]
+    }
+  ]
+}

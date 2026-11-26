@@ -1,0 +1,743 @@
+{
+  "title": "也, 都, 还 and 和",
+  "description": "Also, all and both, in addition, and “and” between nouns.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Where does 也 (also) go?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "After the subject, before the verb"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "At the start of the sentence"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "At the end of the sentence"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which sentence is correct?",
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "好。",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "好。",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I'm not busy either"
+      },
+      "answer": [
+        "我",
+        "也",
+        "不",
+        "忙"
+      ],
+      "distractors": [
+        "都",
+        "很"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "也": "yě",
+        "不": "bù",
+        "忙": "máng",
+        "都": "dōu",
+        "很": "hěn"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence: “His surname is also Ma”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "姓",
+            "pinyin": "xìng",
+            "hint": "surname; to be surnamed"
+          },
+          {
+            "hanzi": "马。",
+            "pinyin": "mǎ",
+            "hint": "horse"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "也",
+            "pinyin": "yě"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "和",
+            "pinyin": "hé"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "都",
+            "pinyin": "dōu"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Where does 都 (all, both) go?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "After a plural subject, before the verb"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Before the subject"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Between two nouns"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "They all study Chinese"
+      },
+      "answer": [
+        "他们",
+        "都",
+        "学习",
+        "汉语"
+      ],
+      "distractors": [
+        "也",
+        "和"
+      ],
+      "pinyin": {
+        "他们": "tāmen",
+        "都": "dōu",
+        "学习": "xuéxí",
+        "汉语": "Hànyǔ",
+        "也": "yě",
+        "和": "hé"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "她们",
+            "pinyin": "tāmen",
+            "hint": "they (female)"
+          },
+          {
+            "hanzi": "都",
+            "pinyin": "dōu",
+            "hint": "all, both"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "美国人。",
+            "pinyin": "Měiguórén",
+            "hint": "American (person)"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "They",
+        "are",
+        "all",
+        "American"
+      ],
+      "distractors": [
+        "also",
+        "British",
+        "is"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct translation",
+      "prompt": {
+        "kind": "text",
+        "text": "Buns and dumplings are both delicious"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "包子",
+                "pinyin": "bāozi"
+              },
+              {
+                "hanzi": "和",
+                "pinyin": "hé"
+              },
+              {
+                "hanzi": "饺子",
+                "pinyin": "jiǎozi"
+              },
+              {
+                "hanzi": "都",
+                "pinyin": "dōu"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn"
+              },
+              {
+                "hanzi": "好吃。",
+                "pinyin": "hǎochī"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "包子",
+                "pinyin": "bāozi"
+              },
+              {
+                "hanzi": "和",
+                "pinyin": "hé"
+              },
+              {
+                "hanzi": "饺子",
+                "pinyin": "jiǎozi"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn"
+              },
+              {
+                "hanzi": "好吃。",
+                "pinyin": "hǎochī"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "包子",
+                "pinyin": "bāozi"
+              },
+              {
+                "hanzi": "和",
+                "pinyin": "hé"
+              },
+              {
+                "hanzi": "饺子",
+                "pinyin": "jiǎozi"
+              },
+              {
+                "hanzi": "都",
+                "pinyin": "dōu"
+              },
+              {
+                "hanzi": "不",
+                "pinyin": "bù"
+              },
+              {
+                "hanzi": "好吃。",
+                "pinyin": "hǎochī"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "还 adds…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "One more thing (also, in addition)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "A question"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A negative"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I study Chinese and also English"
+      },
+      "answer": [
+        "我",
+        "学习",
+        "汉语",
+        "还",
+        "学习",
+        "英语"
+      ],
+      "distractors": [
+        "和",
+        "都"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "学习": "xuéxí",
+        "汉语": "Hànyǔ",
+        "还": "hái",
+        "英语": "Yīngyǔ",
+        "和": "hé",
+        "都": "dōu"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "一个",
+            "pinyin": "yí ge",
+            "hint": "one, a"
+          },
+          {
+            "hanzi": "哥哥，",
+            "pinyin": "gēge",
+            "hint": "older brother"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "两个",
+            "pinyin": "liǎng ge",
+            "hint": "two"
+          },
+          {
+            "hanzi": "弟弟。",
+            "pinyin": "dìdi",
+            "hint": "younger brother"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "还",
+            "pinyin": "hái"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "和",
+            "pinyin": "hé"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "都",
+            "pinyin": "dōu"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我要咖啡，还要点心。",
+        "slow": true
+      },
+      "answer": [
+        "我",
+        "要",
+        "咖啡",
+        "还",
+        "要",
+        "点心"
+      ],
+      "distractors": [
+        "也",
+        "和"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "要": "yào",
+        "咖啡": "kāfēi",
+        "还": "hái",
+        "点心": "diǎnxin",
+        "也": "yě",
+        "和": "hé"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "和 (and) can join…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Nouns and pronouns only"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Two sentences"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Two adjectives"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which one uses 和 correctly?",
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "陈老师",
+                "pinyin": "Chén lǎoshī",
+                "hint": "Teacher Chen"
+              },
+              {
+                "hanzi": "和",
+                "pinyin": "hé",
+                "hint": "and"
+              },
+              {
+                "hanzi": "王老师",
+                "pinyin": "Wáng lǎoshī",
+                "hint": "Teacher Wang"
+              },
+              {
+                "hanzi": "最近",
+                "pinyin": "zuìjìn",
+                "hint": "lately"
+              },
+              {
+                "hanzi": "怎么样？",
+                "pinyin": "zěnmeyàng",
+                "hint": "how is it, how about"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "好",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "和",
+                "pinyin": "hé",
+                "hint": "and"
+              },
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "太",
+                "pinyin": "tài",
+                "hint": "too, extremely"
+              },
+              {
+                "hanzi": "忙。",
+                "pinyin": "máng",
+                "hint": "busy"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "fillBlanks",
+      "instruction": "Fill in the blanks",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "妈妈",
+            "pinyin": "māma",
+            "hint": "mom"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "妈妈",
+            "pinyin": "māma",
+            "hint": "mom"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "老师。",
+            "pinyin": "lǎoshī",
+            "hint": "teacher"
+          }
+        ]
+      },
+      "answers": [
+        "和",
+        "都"
+      ],
+      "distractors": [
+        "还",
+        "的"
+      ],
+      "pinyin": {
+        "和": "hé",
+        "都": "dōu",
+        "还": "hái",
+        "的": "de"
+      },
+      "prompt": {
+        "kind": "text",
+        "text": "My mom and your mom are both teachers."
+      }
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "都"
+      },
+      "answer": "dōu"
+    }
+  ]
+}

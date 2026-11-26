@@ -1,0 +1,891 @@
+{
+  "title": "Question words, 这 and 那",
+  "description": "What, who, whose, which, where, how many, how old, and this and that.",
+  "exercises": [
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "what"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "who"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "谁",
+            "pinyin": "shéi"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "where"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "哪儿",
+            "pinyin": "nǎr"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "how many"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "几",
+            "pinyin": "jǐ"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "which"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "哪",
+            "pinyin": "nǎ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "how old"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "多大",
+            "pinyin": "duō dà"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "how is it, how about"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "怎么样",
+            "pinyin": "zěnmeyàng"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "how"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "怎么",
+            "pinyin": "zěnme"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Where does a question word go?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Where the answer goes"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Always at the start"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Always at the end, with 吗"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which question is correct?",
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "吃",
+                "pinyin": "chī",
+                "hint": "to eat"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "吃",
+                "pinyin": "chī",
+                "hint": "to eat"
+              },
+              {
+                "hanzi": "什么",
+                "pinyin": "shénme",
+                "hint": "what"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "？"
+          },
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "贝利。",
+            "pinyin": "Bèilì",
+            "hint": "(name) Pelé"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "谁",
+            "pinyin": "shéi"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "哪儿",
+            "pinyin": "nǎr"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "这",
+            "pinyin": "zhè",
+            "hint": "this"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de",
+            "hint": "('s, of)"
+          },
+          {
+            "hanzi": "咖啡？",
+            "pinyin": "kāfēi",
+            "hint": "coffee"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "谁",
+            "pinyin": "shéi"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "几",
+            "pinyin": "jǐ"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "哪",
+            "pinyin": "nǎ"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "洗手间",
+            "pinyin": "xǐshǒujiān",
+            "hint": "restroom"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài",
+            "hint": "to be at, to be in"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "？"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "哪儿",
+            "pinyin": "nǎr"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "谁",
+            "pinyin": "shéi"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "马大为学习汉语。 Ask what he studies."
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "马大为",
+                "pinyin": "Mǎ Dàwéi",
+                "hint": "(name) Ma Dawei"
+              },
+              {
+                "hanzi": "学习",
+                "pinyin": "xuéxí",
+                "hint": "to study"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谁",
+                "pinyin": "shéi",
+                "hint": "who"
+              },
+              {
+                "hanzi": "学习",
+                "pinyin": "xuéxí",
+                "hint": "to study"
+              },
+              {
+                "hanzi": "汉语？",
+                "pinyin": "Hànyǔ",
+                "hint": "Chinese (language)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "马大为",
+                "pinyin": "Mǎ Dàwéi",
+                "hint": "(name) Ma Dawei"
+              },
+              {
+                "hanzi": "学习",
+                "pinyin": "xuéxí",
+                "hint": "to study"
+              },
+              {
+                "hanzi": "汉语",
+                "pinyin": "Hànyǔ",
+                "hint": "Chinese (language)"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "马大为学习汉语。 Ask who studies Chinese."
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谁",
+                "pinyin": "shéi",
+                "hint": "who"
+              },
+              {
+                "hanzi": "学习",
+                "pinyin": "xuéxí",
+                "hint": "to study"
+              },
+              {
+                "hanzi": "汉语？",
+                "pinyin": "Hànyǔ",
+                "hint": "Chinese (language)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "马大为",
+                "pinyin": "Mǎ Dàwéi",
+                "hint": "(name) Ma Dawei"
+              },
+              {
+                "hanzi": "学习",
+                "pinyin": "xuéxí",
+                "hint": "to study"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "马大为",
+                "pinyin": "Mǎ Dàwéi",
+                "hint": "(name) Ma Dawei"
+              },
+              {
+                "hanzi": "学习",
+                "pinyin": "xuéxí",
+                "hint": "to study"
+              },
+              {
+                "hanzi": "汉语",
+                "pinyin": "Hànyǔ",
+                "hint": "Chinese (language)"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "那",
+        "pinyin": "nà",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "that"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "this"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "which"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "who"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "这",
+            "pinyin": "zhè",
+            "hint": "this"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "什么？",
+            "pinyin": "shénme",
+            "hint": "what"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "点心。",
+                "pinyin": "diǎnxin",
+                "hint": "snacks, dim sum"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "陈老师。",
+                "pinyin": "Chén lǎoshī",
+                "hint": "Teacher Chen"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "那",
+            "pinyin": "nà",
+            "hint": "that"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "谁？",
+            "pinyin": "shéi",
+            "hint": "who"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "那",
+                "pinyin": "nà",
+                "hint": "that"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "郑老师。",
+                "pinyin": "Zhèng lǎoshī",
+                "hint": "Teacher Zheng"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "那",
+                "pinyin": "nà",
+                "hint": "that"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "点心。",
+                "pinyin": "diǎnxin",
+                "hint": "snacks, dim sum"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "What is that?"
+      },
+      "answer": [
+        "那",
+        "是",
+        "什么"
+      ],
+      "distractors": [
+        "这",
+        "谁"
+      ],
+      "pinyin": {
+        "那": "nà",
+        "是": "shì",
+        "什么": "shénme",
+        "这": "zhè",
+        "谁": "shéi"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "这",
+            "pinyin": "zhè",
+            "hint": "this"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "谁",
+            "pinyin": "shéi",
+            "hint": "who"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de",
+            "hint": "('s, of)"
+          },
+          {
+            "hanzi": "咖啡？",
+            "pinyin": "kāfēi",
+            "hint": "coffee"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "Whose",
+        "coffee",
+        "is",
+        "this"
+      ],
+      "distractors": [
+        "who",
+        "that",
+        "tea"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "这个人 means…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "This person"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "That person"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Which person"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "他是哪国人？",
+        "slow": true
+      },
+      "answer": [
+        "他",
+        "是",
+        "哪",
+        "国",
+        "人"
+      ],
+      "distractors": [
+        "那",
+        "谁"
+      ],
+      "pinyin": {
+        "他": "tā",
+        "是": "shì",
+        "哪": "nǎ",
+        "国": "guó",
+        "人": "rén",
+        "那": "nà",
+        "谁": "shéi"
+      }
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "怎么样",
+      "pinyin": "zěn me yàng",
+      "meaning": "how is it, how about"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "什么"
+      },
+      "answer": "shénme"
+    }
+  ]
+}

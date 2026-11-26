@@ -1,0 +1,583 @@
+{
+  "title": "Hello and goodbye",
+  "description": "Say hello, good morning, good night and goodbye, politely or casually.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "👋",
+            "label": "hello"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🌙",
+            "label": "good night"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🙏",
+            "label": "thank you"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🚶",
+            "label": "goodbye"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "您好",
+        "pinyin": "nín hǎo",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "hello (polite)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "good morning"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "good night"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "goodbye"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "hello"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "hello (polite)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "您好",
+            "pinyin": "nín hǎo"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "hello, everyone"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "你们好",
+            "pinyin": "nǐmen hǎo"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "hello, teacher"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "老师好",
+            "pinyin": "lǎoshī hǎo"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "晚安",
+        "pinyin": "wǎn'ān",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🌙",
+            "label": "good night"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🌅",
+            "label": "good morning"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "👋",
+            "label": "hello"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🍵",
+            "label": "tea"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "早上好",
+        "pinyin": "zǎoshang hǎo",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🌅",
+            "label": "good morning"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🌙",
+            "label": "good night"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🤝",
+            "label": "to shake hands"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🙇",
+            "label": "to bow"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Why is 您 a polite “you”?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "It is 你 with 心 (heart) under it"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "It is said louder"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "It is only used for children"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "您",
+      "pinyin": "nín",
+      "meaning": "you (polite)",
+      "parts": [
+        "你",
+        "心"
+      ],
+      "distractors": [
+        "女",
+        "口"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "你们好 means “hello, everyone”. What does 们 add?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The plural"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Politeness"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A question"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Greeting body language",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "to smile"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "微笑",
+            "pinyin": "wēixiào"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "to nod"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "点头",
+            "pinyin": "diǎntóu"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "to shake hands"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "握手",
+            "pinyin": "wòshǒu"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "to bow"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "鞠躬",
+            "pinyin": "jūgōng"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "招手",
+        "pinyin": "zhāoshǒu",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "👋",
+            "label": "to wave"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🤝",
+            "label": "to shake hands"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🙇",
+            "label": "to bow"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🙂",
+            "label": "to smile"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "再见"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "再见"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "晚安"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "你好"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "拜拜"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "再见",
+      "pinyin": "zài jiàn",
+      "meaning": "goodbye"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "晚安"
+      },
+      "answer": "wǎn'ān"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "Goodbye, teacher!"
+      },
+      "answer": [
+        "老师",
+        "再见"
+      ],
+      "distractors": [
+        "你好",
+        "晚安"
+      ],
+      "pinyin": {
+        "老师": "lǎoshī",
+        "再见": "zàijiàn",
+        "你好": "nǐ hǎo",
+        "晚安": "wǎn'ān"
+      }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "The teacher comes in. What do the students say?",
+      "prompt": {
+        "kind": "chat",
+        "lines": [
+          {
+            "speaker": "Teacher",
+            "avatar": "👩‍🏫",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "你们",
+                  "pinyin": "nǐmen",
+                  "hint": "you (plural)"
+                },
+                {
+                  "hanzi": "好！",
+                  "pinyin": "hǎo",
+                  "hint": "good, well"
+                }
+              ]
+            }
+          },
+          {
+            "speaker": "Students",
+            "avatar": "🧑‍🤝‍🧑",
+            "side": "right",
+            "blank": true
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "老师好！",
+                "pinyin": "lǎoshī hǎo",
+                "hint": "hello, teacher"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "晚安！",
+                "pinyin": "wǎn'ān",
+                "hint": "good night"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不客气！",
+                "pinyin": "bú kèqi",
+                "hint": "you're welcome"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Put the conversation in order",
+      "prompt": {
+        "kind": "text",
+        "text": "Class starts in the morning and ends later."
+      },
+      "layout": "lines",
+      "answer": [
+        "老师，早上好！",
+        "你们好！",
+        "老师，再见！",
+        "再见！"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "title": "很, 太, 真, and 不 or 没",
+  "description": "Very, too, really, and the two ways to say “not”, including 有 and 没有.",
+  "exercises": [
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "very"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "很",
+            "pinyin": "hěn"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "not very"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "不太",
+            "pinyin": "bú tài"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "too, extremely"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "太",
+            "pinyin": "tài"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "really"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "真",
+            "pinyin": "zhēn"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "太好了！ means…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Great!"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Too bad!"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Not very good"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "In a simple sentence, an adjective usually needs…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "很: 我很忙"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "是: 我是忙"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "吗: 我忙吗"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "Really delicious!"
+      },
+      "answer": [
+        "真",
+        "好吃"
+      ],
+      "distractors": [
+        "不",
+        "吗"
+      ],
+      "pinyin": {
+        "真": "zhēn",
+        "好吃": "hǎochī",
+        "不": "bù",
+        "吗": "ma"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn",
+            "hint": "very"
+          },
+          {
+            "hanzi": "高兴。",
+            "pinyin": "gāoxìng",
+            "hint": "happy"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "I",
+        "am",
+        "very",
+        "happy"
+      ],
+      "distractors": [
+        "busy",
+        "not",
+        "you"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which word says “not” for 有 (to have)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "没: 没有"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "不: 不有"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which sentence is correct?",
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "没有",
+                "pinyin": "méiyǒu",
+                "hint": "not have"
+              },
+              {
+                "hanzi": "哥哥。",
+                "pinyin": "gēge",
+                "hint": "older brother"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "不",
+                "pinyin": "bù",
+                "hint": "not"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "哥哥。",
+                "pinyin": "gēge",
+                "hint": "older brother"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "我不上学 and 我没上学: which one means “I didn’t go to school”?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "我没上学"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "我不上学"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence: “I'm not happy”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "高兴。",
+            "pinyin": "gāoxìng",
+            "hint": "happy"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不",
+            "pinyin": "bù"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "没",
+            "pinyin": "méi"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "吗",
+            "pinyin": "ma"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "姐姐",
+            "pinyin": "jiějie",
+            "hint": "older sister"
+          },
+          {
+            "hanzi": "吗？",
+            "pinyin": "ma",
+            "hint": "(yes/no question)"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "没有，",
+                "pinyin": "méiyǒu",
+                "hint": "not have"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "哥哥。",
+                "pinyin": "gēge",
+                "hint": "older brother"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bù",
+                "hint": "not"
+              },
+              {
+                "hanzi": "有。",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "Do you have an older sister?"
+      },
+      "answer": [
+        "你",
+        "有",
+        "姐姐",
+        "吗"
+      ],
+      "distractors": [
+        "没",
+        "呢"
+      ],
+      "pinyin": {
+        "你": "nǐ",
+        "有": "yǒu",
+        "姐姐": "jiějie",
+        "吗": "ma",
+        "没": "méi",
+        "呢": "ne"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen",
+            "hint": "we, us"
+          },
+          {
+            "hanzi": "家",
+            "pinyin": "jiā",
+            "hint": "home, family"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "小狗。",
+            "pinyin": "xiǎo gǒu",
+            "hint": "puppy, little dog"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "There",
+        "is",
+        "a",
+        "dog",
+        "in",
+        "our",
+        "home"
+      ],
+      "distractors": [
+        "cat",
+        "my",
+        "has"
+      ]
+    },
+    {
+      "type": "fillBlanks",
+      "instruction": "Fill in the blanks",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你们",
+            "pinyin": "nǐmen",
+            "hint": "you (plural)"
+          },
+          {
+            "hanzi": "家",
+            "pinyin": "jiā",
+            "hint": "home, family"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "茶",
+            "pinyin": "chá",
+            "hint": "tea"
+          },
+          {
+            "hanzi": "吗？",
+            "pinyin": "ma",
+            "hint": "(yes/no question)"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "，"
+          },
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen",
+            "hint": "we, us"
+          },
+          {
+            "hanzi": "家",
+            "pinyin": "jiā",
+            "hint": "home, family"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hint": "to have; there is"
+          },
+          {
+            "hanzi": "咖啡。",
+            "pinyin": "kāfēi",
+            "hint": "coffee"
+          }
+        ]
+      },
+      "answers": [
+        "有",
+        "没有"
+      ],
+      "distractors": [
+        "是",
+        "不"
+      ],
+      "pinyin": {
+        "有": "yǒu",
+        "没有": "méiyǒu",
+        "是": "shì",
+        "不": "bù"
+      },
+      "prompt": {
+        "kind": "text",
+        "text": "Do you have tea at home? — No, we have coffee."
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Tap what you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我没有哥哥，也没有姐姐。",
+        "slow": true
+      },
+      "answer": [
+        "我",
+        "没有",
+        "哥哥",
+        "也",
+        "没有",
+        "姐姐"
+      ],
+      "distractors": [
+        "不",
+        "都"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "没有": "méiyǒu",
+        "哥哥": "gēge",
+        "也": "yě",
+        "姐姐": "jiějie",
+        "不": "bù",
+        "都": "dōu"
+      }
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "还有",
+      "pinyin": "hái yǒu",
+      "meaning": "also have"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "没有"
+      },
+      "answer": "méiyǒu"
+    }
+  ]
+}

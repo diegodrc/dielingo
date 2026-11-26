@@ -1,0 +1,558 @@
+{
+  "title": "Days, months, dates and years",
+  "description": "The days of the week, the months, and how to write a full date.",
+  "exercises": [
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "Monday"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "星期一",
+            "pinyin": "xīngqīyī"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "Tuesday"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "星期二",
+            "pinyin": "xīngqī'èr"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "Wednesday"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "星期三",
+            "pinyin": "xīngqīsān"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "Thursday"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "星期四",
+            "pinyin": "xīngqīsì"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "Friday"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "星期五",
+            "pinyin": "xīngqīwǔ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "Saturday"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "星期六",
+            "pinyin": "xīngqīliù"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "Sunday"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "星期天",
+            "pinyin": "xīngqītiān"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "weekend"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "周末",
+            "pinyin": "zhōumò"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Sunday is 星期天 or…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "星期日"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "星期七"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "星期八"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "周末",
+        "pinyin": "zhōumò",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "weekend"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Monday"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "week"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "Sunday"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "January"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "一月",
+            "pinyin": "yīyuè"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "May"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "五月",
+            "pinyin": "wǔyuè"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "September"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "九月",
+            "pinyin": "jiǔyuè"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "December"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "十二月",
+            "pinyin": "shí'èryuè"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say October?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "十月"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "一十月"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "月十"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "星期三"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期三"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期四"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期一"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期六"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "In which order do you write a date?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Year → month → day"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Day → month → year"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Month → day → year"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you write 2026/9/23?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "二零二六年九月二十三日"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "九月二十三日二零二六年"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "二千零二十六年九月二十三日"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Years are read digit by digit",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you read the year 1980?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "一九八零年"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "一千九百八十年"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "十九八十年"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "In speech, people often use 号 instead of…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "日 (day of the month)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "月 (month)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "年 (year)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "星期",
+      "pinyin": "xīng qī",
+      "meaning": "week"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "周末"
+      },
+      "answer": "zhōumò"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write what you hear in English",
+      "prompt": {
+        "kind": "audio",
+        "speak": "今天星期五。",
+        "slow": true
+      },
+      "answer": [
+        "Today",
+        "is",
+        "Friday"
+      ],
+      "distractors": [
+        "Monday",
+        "Sunday",
+        "was"
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "Today is August 15"
+      },
+      "answer": [
+        "今天",
+        "八月",
+        "十五",
+        "号"
+      ],
+      "distractors": [
+        "九月",
+        "日"
+      ],
+      "pinyin": {
+        "今天": "jīntiān",
+        "八月": "bāyuè",
+        "十五": "shíwǔ",
+        "号": "hào",
+        "九月": "jiǔyuè",
+        "日": "rì"
+      },
+      "acceptedAnswers": [
+        [
+          "今天",
+          "八月",
+          "十五",
+          "日"
+        ]
+      ]
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "月",
+      "pinyin": "yuè",
+      "meaning": "moon; month",
+      "guide": "full"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "年",
+      "pinyin": "nián",
+      "meaning": "year",
+      "guide": "full"
+    },
+    {
+      "type": "wordSearch",
+      "instruction": "Find the words",
+      "grid": [
+        "年号星日",
+        "一月期天",
+        "周月今日",
+        "号末年二"
+      ],
+      "words": [
+        {
+          "word": "星期",
+          "pinyin": "xīngqī",
+          "meaning": "week"
+        },
+        {
+          "word": "周末",
+          "pinyin": "zhōumò",
+          "meaning": "weekend"
+        },
+        {
+          "word": "今天",
+          "pinyin": "jīntiān",
+          "meaning": "today"
+        },
+        {
+          "word": "一月",
+          "pinyin": "yīyuè",
+          "meaning": "January"
+        }
+      ]
+    }
+  ]
+}

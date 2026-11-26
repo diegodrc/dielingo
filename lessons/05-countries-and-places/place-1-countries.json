@@ -1,0 +1,670 @@
+{
+  "title": "Countries and nationalities",
+  "description": "Name countries, say your nationality, and the meanings behind country names.",
+  "exercises": [
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "China"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "Brazil"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "巴西",
+            "pinyin": "Bāxī"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "the USA"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "美国",
+            "pinyin": "Měiguó"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "the UK"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "英国",
+            "pinyin": "Yīngguó"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "France"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "法国",
+            "pinyin": "Fǎguó"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "Germany"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "德国",
+            "pinyin": "Déguó"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "Japan"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "日本",
+            "pinyin": "Rìběn"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "South Korea"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "韩国",
+            "pinyin": "Hánguó"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "Italy"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "意大利",
+            "pinyin": "Yìdàlì"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "Spain"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "西班牙",
+            "pinyin": "Xībānyá"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "Portugal"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "葡萄牙",
+            "pinyin": "Pútáoyá"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "Canada"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "加拿大",
+            "pinyin": "Jiānádà"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "澳大利亚",
+        "pinyin": "Àodàlìyà",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Australia"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Austria"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Italy"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "Spain"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "巴西"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "巴西"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "美国"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "英国"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "法国"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "中国",
+      "pinyin": "Zhōng guó",
+      "meaning": "China"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "巴西",
+      "pinyin": "Bā xī",
+      "meaning": "Brazil"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "中国 is 中 + 国. What does it mean?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Middle country"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Big country"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Beautiful country"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "美国 means “beautiful country”. What is 美 made of?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "羊 (sheep) + 大 (big)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "女 (woman) + 子 (child)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "口 (mouth) + 马 (horse)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "What is 南美洲?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "South America"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "North America"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "South Korea"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say a nationality?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Country + 人: 巴西人"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "人 + country: 人巴西"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Country + 国: 巴西国"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "哪",
+            "pinyin": "nǎ",
+            "hint": "which"
+          },
+          {
+            "hanzi": "国",
+            "pinyin": "guó",
+            "hint": "country"
+          },
+          {
+            "hanzi": "人？",
+            "pinyin": "rén",
+            "hint": "person"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "巴西人。",
+                "pinyin": "Bāxīrén",
+                "hint": "Brazilian (person)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "林娜。",
+                "pinyin": "Lín Nà",
+                "hint": "(name) Lin Na"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence: “I'm Japanese”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "hint": "I, me"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "日本",
+            "pinyin": "Rìběn",
+            "hint": "Japan"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "人",
+            "pinyin": "rén"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "国",
+            "pinyin": "guó"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "吗",
+            "pinyin": "ma"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I'm not American"
+      },
+      "answer": [
+        "我",
+        "不",
+        "是",
+        "美国人"
+      ],
+      "distractors": [
+        "也",
+        "很"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "不": "bú",
+        "是": "shì",
+        "美国人": "Měiguórén",
+        "也": "yě",
+        "很": "hěn"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hint": "to be"
+          },
+          {
+            "hanzi": "哪",
+            "pinyin": "nǎ",
+            "hint": "which"
+          },
+          {
+            "hanzi": "国",
+            "pinyin": "guó",
+            "hint": "country"
+          },
+          {
+            "hanzi": "人？",
+            "pinyin": "rén",
+            "hint": "person"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "What",
+        "is",
+        "his",
+        "nationality"
+      ],
+      "distractors": [
+        "her",
+        "name",
+        "your"
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Build the sentence from the pinyin",
+      "prompt": {
+        "kind": "text",
+        "text": "Nǐ shì nǎ guó rén?"
+      },
+      "answer": [
+        "你",
+        "是",
+        "哪",
+        "国",
+        "人"
+      ],
+      "distractors": [
+        "那",
+        "中"
+      ]
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "日本"
+      },
+      "answer": "Rìběn"
+    },
+    {
+      "type": "wordSearch",
+      "instruction": "Find the words",
+      "grid": [
+        "家国中大",
+        "日不国国",
+        "巴本美人",
+        "国西英国"
+      ],
+      "words": [
+        {
+          "word": "中国",
+          "pinyin": "Zhōngguó",
+          "meaning": "China"
+        },
+        {
+          "word": "巴西",
+          "pinyin": "Bāxī",
+          "meaning": "Brazil"
+        },
+        {
+          "word": "美国",
+          "pinyin": "Měiguó",
+          "meaning": "the USA"
+        },
+        {
+          "word": "日本",
+          "pinyin": "Rìběn",
+          "meaning": "Japan"
+        },
+        {
+          "word": "英国",
+          "pinyin": "Yīngguó",
+          "meaning": "the UK"
+        }
+      ]
+    }
+  ]
+}

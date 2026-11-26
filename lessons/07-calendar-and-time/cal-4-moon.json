@@ -1,0 +1,640 @@
+{
+  "title": "The moon and the lunar calendar",
+  "description": "The phases of the moon and China’s traditional calendar.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "满月",
+        "pinyin": "mǎnyuè",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🌕",
+            "label": "full moon"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🌑",
+            "label": "new moon"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🌓",
+            "label": "first quarter moon"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🌘",
+            "label": "waning crescent"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "新月",
+        "pinyin": "xīnyuè",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🌑",
+            "label": "new moon"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🌕",
+            "label": "full moon"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🌗",
+            "label": "last quarter moon"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🌒",
+            "label": "waxing crescent"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "new moon"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "新月",
+            "pinyin": "xīnyuè"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "full moon"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "满月",
+            "pinyin": "mǎnyuè"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "first quarter moon"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "上弦月",
+            "pinyin": "shàngxiányuè"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "last quarter moon"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "下弦月",
+            "pinyin": "xiàxiányuè"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "盈 yíng and 亏 kuī: which one means the moon looks bigger?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "盈 (waxing)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "亏 (waning)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "农历",
+        "pinyin": "nónglì",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "lunar calendar"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "moon phase"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "full moon"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "autumn"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "On which day of a lunar month is the moon full?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The 15th"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "The 1st"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "The 30th"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "When is the Mid-Autumn Festival?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "农历八月十五, the 15th day of the 8th lunar month"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "January 1"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "农历一月一, the 1st day of the 1st lunar month"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "In the lunar calendar, which months are autumn?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "7, 8 and 9"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "1, 2 and 3"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "10, 11 and 12"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "满月"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "满月"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "新月"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "月亮"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "农历"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "月亮",
+      "pinyin": "yuè liang",
+      "meaning": "the moon"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "满月"
+      },
+      "answer": "mǎnyuè"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "Today is a full moon"
+      },
+      "answer": [
+        "今天",
+        "是",
+        "满月"
+      ],
+      "distractors": [
+        "新月",
+        "不"
+      ],
+      "pinyin": {
+        "今天": "jīntiān",
+        "是": "shì",
+        "满月": "mǎnyuè",
+        "新月": "xīnyuè",
+        "不": "bù"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "月亮",
+            "pinyin": "yuèliang",
+            "hint": "the moon"
+          },
+          {
+            "hanzi": "真",
+            "pinyin": "zhēn",
+            "hint": "really"
+          },
+          {
+            "hanzi": "漂亮！",
+            "pinyin": "piàoliang",
+            "hint": "beautiful"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "The",
+        "moon",
+        "is",
+        "really",
+        "beautiful"
+      ],
+      "distractors": [
+        "very",
+        "sun",
+        "small"
+      ]
+    },
+    {
+      "type": "story",
+      "instruction": "Read and listen",
+      "title": "The moon tonight",
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "今天",
+                "pinyin": "jīntiān",
+                "hint": "today"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "农历",
+                "pinyin": "nónglì",
+                "hint": "lunar calendar"
+              },
+              {
+                "hanzi": "八月",
+                "pinyin": "bāyuè",
+                "hint": "August"
+              },
+              {
+                "hanzi": "十五。",
+                "pinyin": "shíwǔ",
+                "hint": "fifteen"
+              }
+            ]
+          },
+          "speaker": "Xiaoyun",
+          "avatar": "👧",
+          "translation": "Today is the 15th of the 8th lunar month."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "今天",
+                "pinyin": "jīntiān",
+                "hint": "today"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "中秋节",
+                "pinyin": "Zhōngqiū jié",
+                "hint": "Mid-Autumn Festival"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "speaker": "Lin Na",
+          "avatar": "👩",
+          "translation": "Is today the Mid-Autumn Festival?"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "是。",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "看，",
+                "pinyin": "kàn",
+                "hint": "to look"
+              },
+              {
+                "hanzi": "今天",
+                "pinyin": "jīntiān",
+                "hint": "today"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "满月！",
+                "pinyin": "mǎnyuè",
+                "hint": "full moon"
+              }
+            ]
+          },
+          "speaker": "Xiaoyun",
+          "avatar": "👧",
+          "translation": "Yes. Look, it’s a full moon today!"
+        },
+        {
+          "kind": "question",
+          "prompt": "What day is it in the lunar calendar?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "The 15th of the 8th month"
+            },
+            {
+              "id": "o2",
+              "text": "The 1st of the 1st month"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "月亮",
+                "pinyin": "yuèliang",
+                "hint": "the moon"
+              },
+              {
+                "hanzi": "真",
+                "pinyin": "zhēn",
+                "hint": "really"
+              },
+              {
+                "hanzi": "漂亮！",
+                "pinyin": "piàoliang",
+                "hint": "beautiful"
+              }
+            ]
+          },
+          "speaker": "Lin Na",
+          "avatar": "👩",
+          "translation": "The moon is really beautiful!"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "中秋节",
+                "pinyin": "Zhōngqiū jié",
+                "hint": "Mid-Autumn Festival"
+              },
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "都",
+                "pinyin": "dōu",
+                "hint": "all, both"
+              },
+              {
+                "hanzi": "吃",
+                "pinyin": "chī",
+                "hint": "to eat"
+              },
+              {
+                "hanzi": "月饼。",
+                "pinyin": "yuèbǐng",
+                "hint": "mooncake"
+              }
+            ]
+          },
+          "speaker": "Xiaoyun",
+          "avatar": "👧",
+          "translation": "At Mid-Autumn we all eat mooncakes."
+        },
+        {
+          "kind": "question",
+          "prompt": "What do they eat at Mid-Autumn?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Mooncakes"
+            },
+            {
+              "id": "o2",
+              "text": "Dumplings"
+            },
+            {
+              "id": "o3",
+              "text": "Noodles"
+            }
+          ],
+          "answer": "o1"
+        }
+      ]
+    }
+  ]
+}

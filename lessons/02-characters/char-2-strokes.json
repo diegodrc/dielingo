@@ -1,0 +1,523 @@
+{
+  "title": "Strokes and stroke order",
+  "description": "The basic strokes, the rules for their order, and characters to write.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "What is a 笔画 (bǐhuà)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "A stroke"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "A radical"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A tone"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "horizontal stroke (left → right)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "横",
+            "pinyin": "héng"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "vertical stroke (top → bottom)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "竖",
+            "pinyin": "shù"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "left-falling stroke"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "撇",
+            "pinyin": "piě"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "right-falling stroke"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "捺",
+            "pinyin": "nà"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you write 丶 (diǎn)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "A short dot, down to the right"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "A long line, left to right"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A hook at the end of a line"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which character contains the 8 basic strokes?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "永 yǒng (eternal)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "一 yī (one)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "十 shí (ten)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "永",
+      "pinyin": "yǒng",
+      "meaning": "eternal",
+      "guide": "full"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Horizontal before vertical",
+      "prompt": {
+        "kind": "text",
+        "text": "What comes first in 十?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The horizontal stroke 一"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "The vertical stroke 丨"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "十",
+      "pinyin": "shí",
+      "meaning": "ten",
+      "guide": "full"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "What comes first in 八?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The left-falling stroke 丿"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "The right-falling stroke ㇏"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "八",
+      "pinyin": "bā",
+      "meaning": "eight",
+      "guide": "full"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you write 小?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Middle first, then left, then right"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Left, right, then the middle"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Right, middle, then left"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "小",
+      "pinyin": "xiǎo",
+      "meaning": "small",
+      "guide": "full"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you write 国?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Outside, then inside, then close the bottom"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Inside first, then outside"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Bottom first, then top"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you write 好?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Left to right: 女 then 子"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Right to left: 子 then 女"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "one"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "一",
+            "pinyin": "yī"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "two"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "二",
+            "pinyin": "èr"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "three"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "三",
+            "pinyin": "sān"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "four"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "四",
+            "pinyin": "sì"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "five"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "six"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "六",
+            "pinyin": "liù"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "seven"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "七",
+            "pinyin": "qī"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "eight"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "八",
+            "pinyin": "bā"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How many strokes does 四 (four) have?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "5"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "4"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "3"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which of these has only 2 strokes?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "七 (seven)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "五 (five)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "三 (three)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "中",
+      "pinyin": "zhōng",
+      "meaning": "middle",
+      "guide": "full"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "上",
+      "pinyin": "shàng",
+      "meaning": "above, up",
+      "guide": "full"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Write the character",
+      "character": "五",
+      "pinyin": "wǔ",
+      "meaning": "five",
+      "guide": "faint"
+    }
+  ]
+}

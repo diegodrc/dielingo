@@ -1,0 +1,682 @@
+{
+  "title": "Pinyin and the four tones",
+  "description": "How pinyin works, the four tones, and where the tone mark goes.",
+  "exercises": [
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "What is pinyin (拼音)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The alphabet that shows how Chinese is pronounced"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "A kind of Chinese character"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "The name of a Chinese city"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Every pinyin syllable has three parts. Which list is right?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Initial + final + tone (声母 + 韵母 + 声调)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Character + stroke + radical"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Vowel + accent + dot"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "initial (start of a syllable)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "声母",
+            "pinyin": "shēngmǔ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "final (end of a syllable)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "韵母",
+            "pinyin": "yùnmǔ"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "tone"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "声调",
+            "pinyin": "shēngdiào"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "pinyin"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "拼音",
+            "pinyin": "pīnyīn"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How is 你 (nǐ) built?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "n + i + 3rd tone"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "ni + 1st tone"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "m + i + 3rd tone"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🐎",
+            "label": "horse"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "👩",
+            "label": "mom"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🌾",
+            "label": "hemp"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "😠",
+            "label": "to scold"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "One sound, four tones, four meanings",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "mom"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "妈",
+            "pinyin": "mā"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "hemp"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "麻",
+            "pinyin": "má"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "horse"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "马",
+            "pinyin": "mǎ"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "to scold"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "骂",
+            "pinyin": "mà"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which tone is high and flat?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "1st tone: ā"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "2nd tone: á"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "3rd tone: ǎ"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "4th tone: à"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which tone falls and then rises?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "3rd tone: ǎ"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "2nd tone: á"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "4th tone: à"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "1st tone: ā"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which tone falls sharply, like a command?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "4th tone: à"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "2nd tone: á"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "1st tone: ā"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "How do you say this?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "妈"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "audio",
+            "speak": "妈"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "audio",
+            "speak": "麻"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "audio",
+            "speak": "马"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "audio",
+            "speak": "骂"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "How do you say this?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "马"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "audio",
+            "speak": "马"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "audio",
+            "speak": "妈"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "audio",
+            "speak": "麻"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "audio",
+            "speak": "骂"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which pinyin do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "骂"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "mà"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "mā"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "má"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "mǎ"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which pinyin do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "麻"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "má"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "mā"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "mǎ"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "mà"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "With two vowels, the mark goes on the “biggest” one (a > o > e)",
+      "prompt": {
+        "kind": "text",
+        "text": "Where does the tone mark go in “lai” (to come, 2nd tone)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "lái"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "laí"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Where does the tone mark go in “piao” (ticket, 4th tone)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "piào"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "pìao"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "piaò"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "In iu and ui, the mark goes on the last vowel",
+      "prompt": {
+        "kind": "text",
+        "text": "Where does the tone mark go in “liu” (six, 4th tone)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "liù"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "lìu"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Match the characters to their pinyin",
+      "tapToSpeak": false,
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "妈"
+          },
+          "right": {
+            "kind": "text",
+            "text": "mā"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "麻"
+          },
+          "right": {
+            "kind": "text",
+            "text": "má"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "马"
+          },
+          "right": {
+            "kind": "text",
+            "text": "mǎ"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "骂"
+          },
+          "right": {
+            "kind": "text",
+            "text": "mà"
+          }
+        }
+      ]
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaning": "hello"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type what you hear in pinyin",
+      "prompt": {
+        "kind": "audio",
+        "speak": "马",
+        "slow": true
+      },
+      "answer": "mǎ"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "你好"
+      },
+      "answer": "nǐ hǎo"
+    }
+  ]
+}

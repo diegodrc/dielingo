@@ -1,0 +1,644 @@
+{
+  "title": "Directions, taxis and the Forbidden City",
+  "description": "North, south, east and west, taking a taxi, and Beijing’s imperial palace.",
+  "exercises": [
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "east"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "东",
+            "pinyin": "dōng"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "south"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "南",
+            "pinyin": "nán"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "west"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "西",
+            "pinyin": "xī"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "north"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "北",
+            "pinyin": "běi"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "下",
+        "pinyin": "xià",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "below, down"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "up"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "middle"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "north"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "北京 means…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "North capital"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "South capital"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "East of the mountains"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "山东 (Shandong) means…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "East of the mountains"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "North of the river"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Middle of the country"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "东"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "东"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "南"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "西"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "北"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "方向",
+      "pinyin": "fāng xiàng",
+      "meaning": "direction"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "北",
+      "pinyin": "běi",
+      "meaning": "north",
+      "guide": "full"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "东",
+      "pinyin": "dōng",
+      "meaning": "east",
+      "guide": "full"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "上车",
+        "pinyin": "shàng chē",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "to get in (a car)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "to get out of a car"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "to go"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "to sit"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "您",
+            "pinyin": "nín",
+            "hint": "you (polite)"
+          },
+          {
+            "hanzi": "好，",
+            "pinyin": "hǎo",
+            "hint": "good, well"
+          },
+          {
+            "hanzi": "去",
+            "pinyin": "qù",
+            "hint": "to go"
+          },
+          {
+            "hanzi": "哪儿？",
+            "pinyin": "nǎr",
+            "hint": "where"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "去",
+                "pinyin": "qù",
+                "hint": "to go"
+              },
+              {
+                "hanzi": "故宫。",
+                "pinyin": "Gùgōng",
+                "hint": "the Forbidden City"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "好。",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the chat",
+      "prompt": {
+        "kind": "chat",
+        "lines": [
+          {
+            "speaker": "Driver",
+            "avatar": "🚕",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "您",
+                  "pinyin": "nín",
+                  "hint": "you (polite)"
+                },
+                {
+                  "hanzi": "好，",
+                  "pinyin": "hǎo",
+                  "hint": "good, well"
+                },
+                {
+                  "hanzi": "去",
+                  "pinyin": "qù",
+                  "hint": "to go"
+                },
+                {
+                  "hanzi": "哪儿？",
+                  "pinyin": "nǎr",
+                  "hint": "where"
+                }
+              ]
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "avatar": "🧑",
+            "side": "right",
+            "blank": true
+          },
+          {
+            "speaker": "Driver",
+            "avatar": "🚕",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "请",
+                  "pinyin": "qǐng",
+                  "hint": "please"
+                },
+                {
+                  "hanzi": "上车。",
+                  "pinyin": "shàng chē",
+                  "hint": "to get in (a car)"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "去",
+                "pinyin": "qù",
+                "hint": "to go"
+              },
+              {
+                "hanzi": "故宫。",
+                "pinyin": "Gùgōng",
+                "hint": "the Forbidden City"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "不",
+                "pinyin": "bù",
+                "hint": "not"
+              },
+              {
+                "hanzi": "知道。",
+                "pinyin": "zhīdào",
+                "hint": "to know (a fact)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谢谢，",
+                "pinyin": "xièxie",
+                "hint": "thank you"
+              },
+              {
+                "hanzi": "再见。",
+                "pinyin": "zàijiàn",
+                "hint": "goodbye"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I'm going to the library"
+      },
+      "answer": [
+        "我",
+        "去",
+        "图书馆"
+      ],
+      "distractors": [
+        "来",
+        "在"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "去": "qù",
+        "图书馆": "túshūguǎn",
+        "来": "lái",
+        "在": "zài"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng",
+            "hint": "please"
+          },
+          {
+            "hanzi": "下车。",
+            "pinyin": "xià chē",
+            "hint": "to get out (of a car)"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "Please",
+        "get",
+        "out",
+        "of",
+        "the",
+        "car"
+      ],
+      "distractors": [
+        "in",
+        "go",
+        "taxi"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Another name for 故宫 is…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "紫禁城 Zǐjìnchéng"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "长城 Chángchéng"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "北京 Běijīng"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Who lived in the Forbidden City?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The Ming and Qing emperors"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Tang dynasty poets"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "University students"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "What is the Forbidden City today?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The Palace Museum"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "A school"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A train station"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "故宫"
+      },
+      "answer": "Gùgōng"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Put the conversation in order",
+      "prompt": {
+        "kind": "text",
+        "text": "Taking a taxi to the Forbidden City"
+      },
+      "layout": "lines",
+      "answer": [
+        "您好，去哪儿？",
+        "去故宫。",
+        "请上车。"
+      ]
+    }
+  ]
+}

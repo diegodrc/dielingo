@@ -1,0 +1,704 @@
+{
+  "title": "Numbers 0 to 99",
+  "description": "Count to ten, build any number up to 99, and read a poem made of numbers.",
+  "exercises": [
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "one"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "一",
+            "pinyin": "yī"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "two"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "二",
+            "pinyin": "èr"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "three"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "三",
+            "pinyin": "sān"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "four"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "四",
+            "pinyin": "sì"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "five"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "six"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "六",
+            "pinyin": "liù"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "seven"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "七",
+            "pinyin": "qī"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "eight"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "八",
+            "pinyin": "bā"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Match the characters to their pinyin",
+      "tapToSpeak": false,
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "九"
+          },
+          "right": {
+            "kind": "text",
+            "text": "jiǔ"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "十"
+          },
+          "right": {
+            "kind": "text",
+            "text": "shí"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "零"
+          },
+          "right": {
+            "kind": "text",
+            "text": "líng"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "六"
+          },
+          "right": {
+            "kind": "text",
+            "text": "liù"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "二",
+        "pinyin": "èr",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "✌️",
+            "label": "two"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "☝️",
+            "label": "one"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "✋",
+            "label": "five"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "👍",
+            "label": "good"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which number do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "四"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "四"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "十"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "七"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "一"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which number do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "十四"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "十四"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "四十"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "十"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "四"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you make 11 to 19?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "十 + number: 十一, 十二…"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Number + 十: 一十, 二十…"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Number + 一: 一一, 二一…"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you write 15?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "十五"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "五十"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "一五"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you write 84?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "八十四"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "八四十"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "四十八"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "七十五",
+        "pinyin": "qīshíwǔ",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "75"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "57"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "15"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "What is 三十二?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "32"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "23"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "302"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "二十",
+      "pinyin": "èr shí",
+      "meaning": "twenty"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "九十九"
+      },
+      "answer": "jiǔshíjiǔ"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type what you hear in pinyin",
+      "prompt": {
+        "kind": "audio",
+        "speak": "四十四",
+        "slow": true
+      },
+      "answer": "sìshísì"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "三",
+      "pinyin": "sān",
+      "meaning": "three",
+      "guide": "full"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "九",
+      "pinyin": "jiǔ",
+      "meaning": "nine",
+      "guide": "full"
+    },
+    {
+      "type": "story",
+      "instruction": "Read and listen",
+      "title": "A poem made of numbers",
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "邵雍",
+                "pinyin": "Shào Yōng",
+                "hint": "(name) Shao Yong, a Song dynasty poet"
+              },
+              {
+                "hanzi": "的",
+                "pinyin": "de",
+                "hint": "('s, of)"
+              },
+              {
+                "hanzi": "诗。",
+                "pinyin": "shī",
+                "hint": "poem"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "This is a poem by Shao Yong (Song dynasty)."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "一",
+                "pinyin": "yí",
+                "hint": "one"
+              },
+              {
+                "hanzi": "去",
+                "pinyin": "qù",
+                "hint": "to go"
+              },
+              {
+                "hanzi": "二",
+                "pinyin": "èr",
+                "hint": "two"
+              },
+              {
+                "hanzi": "三",
+                "pinyin": "sān",
+                "hint": "three"
+              },
+              {
+                "hanzi": "里，",
+                "pinyin": "lǐ",
+                "hint": "li (about half a kilometre)"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "Walk one, two, three li,"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "烟村",
+                "pinyin": "yāncūn",
+                "hint": "misty village"
+              },
+              {
+                "hanzi": "四",
+                "pinyin": "sì",
+                "hint": "four"
+              },
+              {
+                "hanzi": "五",
+                "pinyin": "wǔ",
+                "hint": "five"
+              },
+              {
+                "hanzi": "家。",
+                "pinyin": "jiā",
+                "hint": "home, family"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "four or five homes in the misty village,"
+        },
+        {
+          "kind": "question",
+          "prompt": "How many homes are in the village?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Four or five"
+            },
+            {
+              "id": "o2",
+              "text": "Two or three"
+            },
+            {
+              "id": "o3",
+              "text": "Ten"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "亭台",
+                "pinyin": "tíngtái",
+                "hint": "pavilions"
+              },
+              {
+                "hanzi": "六",
+                "pinyin": "liù",
+                "hint": "six"
+              },
+              {
+                "hanzi": "七",
+                "pinyin": "qī",
+                "hint": "seven"
+              },
+              {
+                "hanzi": "座，",
+                "pinyin": "zuò",
+                "hint": "(measure word for buildings)"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "six or seven pavilions,"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "八",
+                "pinyin": "bā",
+                "hint": "eight"
+              },
+              {
+                "hanzi": "九",
+                "pinyin": "jiǔ",
+                "hint": "nine"
+              },
+              {
+                "hanzi": "十",
+                "pinyin": "shí",
+                "hint": "ten"
+              },
+              {
+                "hanzi": "枝",
+                "pinyin": "zhī",
+                "hint": "(measure word for flowers)"
+              },
+              {
+                "hanzi": "花。",
+                "pinyin": "huā",
+                "hint": "flower"
+              }
+            ]
+          },
+          "avatar": "📜",
+          "translation": "eight, nine, ten flowers."
+        },
+        {
+          "kind": "question",
+          "prompt": "Which numbers go with the flowers?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "8, 9, 10"
+            },
+            {
+              "id": "o2",
+              "text": "6, 7"
+            },
+            {
+              "id": "o3",
+              "text": "1, 2, 3"
+            }
+          ],
+          "answer": "o1"
+        }
+      ]
+    }
+  ]
+}

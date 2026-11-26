@@ -1,0 +1,901 @@
+{
+  "title": "Nice to meet you",
+  "description": "Say nice to meet you, and follow two first meetings from the textbook.",
+  "exercises": [
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "to know (a person)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "认识",
+            "pinyin": "rènshi"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "happy"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "高兴",
+            "pinyin": "gāoxìng"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "to study"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "学习",
+            "pinyin": "xuéxí"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "Chinese (language)"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What does this mean?",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "高兴",
+        "pinyin": "gāoxìng",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "happy"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "busy"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "tired"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "text",
+            "text": "beautiful"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct translation",
+      "prompt": {
+        "kind": "text",
+        "text": "Nice to meet you"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn"
+              },
+              {
+                "hanzi": "高兴。",
+                "pinyin": "gāoxìng"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn"
+              },
+              {
+                "hanzi": "忙。",
+                "pinyin": "máng"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi"
+              },
+              {
+                "hanzi": "他",
+                "pinyin": "tā"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn"
+              },
+              {
+                "hanzi": "高兴。",
+                "pinyin": "gāoxìng"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the best reply",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "认识",
+            "pinyin": "rènshi",
+            "hint": "to know (a person)"
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hint": "you"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn",
+            "hint": "very"
+          },
+          {
+            "hanzi": "高兴。",
+            "pinyin": "gāoxìng",
+            "hint": "happy"
+          }
+        ],
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi",
+                "hint": "to know (a person)"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "高兴。",
+                "pinyin": "gāoxìng",
+                "hint": "happy"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "客气。",
+                "pinyin": "kèqi",
+                "hint": "polite"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "Nice to meet you too"
+      },
+      "answer": [
+        "认识",
+        "你",
+        "我",
+        "也",
+        "很",
+        "高兴"
+      ],
+      "distractors": [
+        "都",
+        "是"
+      ],
+      "pinyin": {
+        "认识": "rènshi",
+        "你": "nǐ",
+        "我": "wǒ",
+        "也": "yě",
+        "很": "hěn",
+        "高兴": "gāoxìng",
+        "都": "dōu",
+        "是": "shì"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Build the sentence from the pinyin",
+      "prompt": {
+        "kind": "text",
+        "text": "Hěn gāoxìng rènshi nǐ."
+      },
+      "answer": [
+        "很",
+        "高兴",
+        "认识",
+        "你"
+      ],
+      "distractors": [
+        "您",
+        "也"
+      ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Complete the sentence: “Nice to meet you (polite)”",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "认识",
+            "pinyin": "rènshi",
+            "hint": "to know (a person)"
+          },
+          {
+            "hanzi": "",
+            "blank": true
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn",
+            "hint": "very"
+          },
+          {
+            "hanzi": "高兴。",
+            "pinyin": "gāoxìng",
+            "hint": "happy"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "您",
+            "pinyin": "nín"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "吗",
+            "pinyin": "ma"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "呢",
+            "pinyin": "ne"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "What do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "认识"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "认识"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "高兴"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "学习"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "汉语"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "认识",
+      "pinyin": "rèn shi",
+      "meaning": "to know (a person)"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "高兴",
+      "pinyin": "gāo xìng",
+      "meaning": "happy"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "北京"
+      },
+      "answer": "Běijīng"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in English",
+      "prompt": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hint": "he, him"
+          },
+          {
+            "hanzi": "刚",
+            "pinyin": "gāng",
+            "hint": "just (a moment ago)"
+          },
+          {
+            "hanzi": "到",
+            "pinyin": "dào",
+            "hint": "to arrive"
+          },
+          {
+            "hanzi": "北京。",
+            "pinyin": "Běijīng",
+            "hint": "Beijing"
+          }
+        ],
+        "speak": true
+      },
+      "answer": [
+        "He",
+        "just",
+        "arrived",
+        "in",
+        "Beijing"
+      ],
+      "distractors": [
+        "She",
+        "from",
+        "China"
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write what you hear in English",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我也学习汉语。",
+        "slow": true
+      },
+      "answer": [
+        "I",
+        "also",
+        "study",
+        "Chinese"
+      ],
+      "distractors": [
+        "English",
+        "you",
+        "too"
+      ],
+      "acceptedAnswers": [
+        [
+          "I",
+          "study",
+          "Chinese",
+          "too"
+        ]
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Put the conversation in order",
+      "prompt": {
+        "kind": "text",
+        "text": "Ma Dawei meets Song Hua for the first time."
+      },
+      "layout": "lines",
+      "answer": [
+        "我叫马大为。你叫什么名字？",
+        "我姓宋，叫宋华。",
+        "认识你很高兴。",
+        "认识你我也很高兴。"
+      ]
+    },
+    {
+      "type": "story",
+      "instruction": "Read and listen",
+      "title": "Meeting the teacher",
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "老师，",
+                "pinyin": "lǎoshī",
+                "hint": "teacher"
+              },
+              {
+                "hanzi": "早上好！",
+                "pinyin": "zǎoshang hǎo",
+                "hint": "good morning"
+              }
+            ]
+          },
+          "speaker": "Libo",
+          "avatar": "👦",
+          "translation": "Good morning, teacher!"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你们",
+                "pinyin": "nǐmen",
+                "hint": "you (plural)"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          },
+          "speaker": "Teacher Chen",
+          "avatar": "👩‍🏫",
+          "translation": "Hello, both of you!"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "马大为，",
+                "pinyin": "Mǎ Dàwéi",
+                "hint": "(name) Ma Dawei"
+              },
+              {
+                "hanzi": "他",
+                "pinyin": "tā",
+                "hint": "he, him"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "朋友，",
+                "pinyin": "péngyou",
+                "hint": "friend"
+              },
+              {
+                "hanzi": "刚",
+                "pinyin": "gāng",
+                "hint": "just (a moment ago)"
+              },
+              {
+                "hanzi": "到",
+                "pinyin": "dào",
+                "hint": "to arrive"
+              },
+              {
+                "hanzi": "北京。",
+                "pinyin": "Běijīng",
+                "hint": "Beijing"
+              }
+            ]
+          },
+          "speaker": "Libo",
+          "avatar": "👦",
+          "translation": "This is Ma Dawei, he’s my friend, he just arrived in Beijing."
+        },
+        {
+          "kind": "question",
+          "prompt": "Who is Ma Dawei?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Libo’s friend"
+            },
+            {
+              "id": "o2",
+              "text": "Libo’s teacher"
+            },
+            {
+              "id": "o3",
+              "text": "Libo’s brother"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "您",
+                "pinyin": "nín",
+                "hint": "you (polite)"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "老师，",
+                "pinyin": "lǎoshī",
+                "hint": "teacher"
+              },
+              {
+                "hanzi": "您",
+                "pinyin": "nín",
+                "hint": "you (polite)"
+              },
+              {
+                "hanzi": "贵姓？",
+                "pinyin": "guìxìng",
+                "hint": "(polite) surname"
+              }
+            ]
+          },
+          "speaker": "Dawei",
+          "avatar": "🧑",
+          "translation": "Hello! Teacher, what is your surname?"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "姓",
+                "pinyin": "xìng",
+                "hint": "surname; to be surnamed"
+              },
+              {
+                "hanzi": "陈。",
+                "pinyin": "Chén",
+                "hint": "Chen (surname)"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "哪",
+                "pinyin": "nǎ",
+                "hint": "which"
+              },
+              {
+                "hanzi": "国",
+                "pinyin": "guó",
+                "hint": "country"
+              },
+              {
+                "hanzi": "人？",
+                "pinyin": "rén",
+                "hint": "person"
+              }
+            ]
+          },
+          "speaker": "Teacher Chen",
+          "avatar": "👩‍🏫",
+          "translation": "My surname is Chen. Where are you from?"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "美国人。",
+                "pinyin": "Měiguórén",
+                "hint": "American (person)"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "学习",
+                "pinyin": "xuéxí",
+                "hint": "to study"
+              },
+              {
+                "hanzi": "汉语。",
+                "pinyin": "Hànyǔ",
+                "hint": "Chinese (language)"
+              }
+            ]
+          },
+          "speaker": "Dawei",
+          "avatar": "🧑",
+          "translation": "I’m American. I study Chinese too."
+        },
+        {
+          "kind": "question",
+          "prompt": "Where is Dawei from?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "The USA"
+            },
+            {
+              "id": "o2",
+              "text": "China"
+            },
+            {
+              "id": "o3",
+              "text": "The UK"
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "陈老师，",
+                "pinyin": "Chén lǎoshī",
+                "hint": "Teacher Chen"
+              },
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi",
+                "hint": "to know (a person)"
+              },
+              {
+                "hanzi": "您",
+                "pinyin": "nín",
+                "hint": "you (polite)"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "高兴。",
+                "pinyin": "gāoxìng",
+                "hint": "happy"
+              }
+            ]
+          },
+          "speaker": "Dawei",
+          "avatar": "🧑",
+          "translation": "Teacher Chen, nice to meet you."
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi",
+                "hint": "to know (a person)"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "高兴。",
+                "pinyin": "gāoxìng",
+                "hint": "happy"
+              }
+            ]
+          },
+          "speaker": "Teacher Chen",
+          "avatar": "👩‍🏫",
+          "translation": "Nice to meet you too."
+        },
+        {
+          "kind": "question",
+          "prompt": "What is the teacher’s surname?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Chen"
+            },
+            {
+              "id": "o2",
+              "text": "Ma"
+            },
+            {
+              "id": "o3",
+              "text": "Ding"
+            }
+          ],
+          "answer": "o1"
+        }
+      ]
+    }
+  ]
+}
