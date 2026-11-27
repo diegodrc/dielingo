@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { cx } from './lib/cx';
 import { useSettings } from './lib/settings';
 import { useVoiceStatus } from './lib/speech';
 import { useLessonLibrary } from './lib/useLessonLibrary';
+import { useUpdateAvailable } from './lib/version';
 import { Gallery } from './pages/Gallery';
 import { LessonPlayer } from './pages/LessonPlayer';
 import { Lessons } from './pages/Lessons';
@@ -46,6 +47,16 @@ export function App() {
     update({ autoPlay: onLesson });
   }, [onLesson, update]);
 
+  // A newer build is live. Outside a lesson, moving to another page loads it
+  // quietly; in a lesson the banner waits, so no progress is lost.
+  const updateAvailable = useUpdateAvailable();
+  const hashWhenFound = useRef<string | null>(null);
+  useEffect(() => {
+    if (!updateAvailable) return;
+    if (hashWhenFound.current === null) hashWhenFound.current = hash;
+    else if (hash !== hashWhenFound.current && !onLesson) window.location.reload();
+  }, [updateAvailable, hash, onLesson]);
+
   return (
     <div className={styles.app}>
       <header className={styles.header}>
@@ -78,6 +89,15 @@ export function App() {
           Pinyin
         </label>
       </header>
+
+      {updateAvailable && (
+        <div className={styles.update} role="status">
+          <span>A new version of Dielingo is available.</span>
+          <button type="button" className={styles.updateButton} onClick={() => window.location.reload()}>
+            Refresh
+          </button>
+        </div>
+      )}
 
       {(voice === 'missing' || voice === 'unsupported') && (
         <p className={styles.warning} role="alert">
