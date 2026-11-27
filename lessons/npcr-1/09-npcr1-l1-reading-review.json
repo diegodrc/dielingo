@@ -164,6 +164,38 @@
       ]
     },
     {
+      "type": "multipleChoice",
+      "instruction": "Read the ID card. What is her family name?",
+      "prompt": {
+        "kind": "text",
+        "text": "姓名 Name: 李华 · 性别 Sex: 女 F"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "Lǐ (李)"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "Huá (华)"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "Nǚ (女)"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
       "type": "story",
       "instruction": "Read and listen",
       "title": "How is everyone?",
@@ -405,38 +437,6 @@
     },
     {
       "type": "multipleChoice",
-      "instruction": "Read the ID card. What is her family name?",
-      "prompt": {
-        "kind": "text",
-        "text": "姓名 Name: 李华 · 性别 Sex: 女 F"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Lǐ (李)"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Huá (华)"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Nǚ (女)"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
       "instruction": "Read the passport. What is his full name, in Chinese order?",
       "prompt": {
         "kind": "text",
@@ -503,6 +503,72 @@
       ]
     },
     {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "怎么样",
+            "pinyin": "zěnmeyàng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "how is it, how about"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "最近",
+            "pinyin": "zuìjìn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "lately"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "认识",
+            "pinyin": "rènshi"
+          },
+          "right": {
+            "kind": "text",
+            "text": "to know (a person)"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "请问",
+            "pinyin": "qǐngwèn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "excuse me, may I ask"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          "right": {
+            "kind": "text",
+            "text": "thank you"
+          }
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in English",
       "prompt": {
@@ -549,6 +615,13 @@
       ]
     },
     {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "最近",
+      "pinyin": "zuì jìn",
+      "meaning": "recently"
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in English",
       "prompt": {
@@ -592,13 +665,6 @@
       ]
     },
     {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "最近",
-      "pinyin": "zuì jìn",
-      "meaning": "recently"
-    },
-    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -625,6 +691,16 @@
       }
     },
     {
+      "type": "typePinyin",
+      "instruction": "Type what you hear in pinyin",
+      "prompt": {
+        "kind": "audio",
+        "speak": "你叫什么名字",
+        "slow": true
+      },
+      "answer": "nǐ jiào shénme míngzi"
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -649,6 +725,25 @@
         "他": "tā",
         "名字": "míngzi"
       }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Build the sentence from the pinyin",
+      "prompt": {
+        "kind": "text",
+        "text": "Tā xìng Sòng, jiào Sòng Huá."
+      },
+      "answer": [
+        "他",
+        "姓",
+        "宋",
+        "叫",
+        "宋华"
+      ],
+      "distractors": [
+        "你",
+        "我"
+      ]
     },
     {
       "type": "wordBank",
@@ -681,32 +776,105 @@
       }
     },
     {
-      "type": "typePinyin",
-      "instruction": "Type what you hear in pinyin",
-      "prompt": {
-        "kind": "audio",
-        "speak": "你叫什么名字",
-        "slow": true
-      },
-      "answer": "nǐ jiào shénme míngzi"
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Build the sentence from the pinyin",
-      "prompt": {
-        "kind": "text",
-        "text": "Tā xìng Sòng, jiào Sòng Huá."
-      },
-      "answer": [
-        "他",
-        "姓",
-        "宋",
-        "叫",
-        "宋华"
-      ],
-      "distractors": [
-        "你",
-        "我"
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "怎么样",
+            "pinyin": "zěnmeyàng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "how is it, how about"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "最近",
+            "pinyin": "zuìjìn"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "lately"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "认识",
+            "pinyin": "rènshi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "how is it, how about"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "请问",
+            "pinyin": "qǐngwèn"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "happy"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "thank you"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "lately"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "高兴",
+            "pinyin": "gāoxìng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "happy"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "忙",
+            "pinyin": "máng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "lately"
+          },
+          "match": false
+        }
       ]
     },
     {
@@ -855,26 +1023,6 @@
       ]
     },
     {
-      "type": "wordBank",
-      "instruction": "Write the pinyin you hear",
-      "prompt": {
-        "kind": "audio",
-        "speak": "我最近很忙",
-        "slow": true
-      },
-      "answer": [
-        "Wǒ",
-        "zuìjìn",
-        "hěn",
-        "máng"
-      ],
-      "distractors": [
-        "lèi",
-        "bú",
-        "tài"
-      ]
-    },
-    {
       "type": "multipleChoice",
       "instruction": "Listen and choose the best answer",
       "prompt": {
@@ -951,6 +1099,26 @@
       "answer": "o1"
     },
     {
+      "type": "wordBank",
+      "instruction": "Write the pinyin you hear",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我最近很忙",
+        "slow": true
+      },
+      "answer": [
+        "Wǒ",
+        "zuìjìn",
+        "hěn",
+        "máng"
+      ],
+      "distractors": [
+        "lèi",
+        "bú",
+        "tài"
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Listen and choose the best answer",
       "prompt": {
@@ -1025,6 +1193,72 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "to meet, to know"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "认识",
+            "pinyin": "rènshi"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "recently"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "最近",
+            "pinyin": "zuìjìn"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "how is it going?"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "怎么样",
+            "pinyin": "zěnmeyàng"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "may I ask"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "请问",
+            "pinyin": "qǐngwèn"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "text",
+            "text": "thank you"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          }
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -1118,72 +1352,6 @@
       "answer": "o1"
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
-      "pairs": [
-        {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "to meet, to know"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "认识",
-            "pinyin": "rènshi"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "recently"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "最近",
-            "pinyin": "zuìjìn"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "how is it going?"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "怎么样",
-            "pinyin": "zěnmeyàng"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "may I ask"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "请问",
-            "pinyin": "qǐngwèn"
-          }
-        },
-        {
-          "id": "p5",
-          "left": {
-            "kind": "text",
-            "text": "thank you"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "谢谢",
-            "pinyin": "xièxie"
-          }
-        }
-      ]
-    },
-    {
       "type": "wordBank",
       "instruction": "Put the conversation in order",
       "prompt": {
@@ -1205,6 +1373,204 @@
       "pinyin": "yě",
       "meaning": "also, too",
       "guide": "faint"
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Libo",
+        "avatar": "👦"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "请问，",
+                "pinyin": "qǐngwèn",
+                "hint": "excuse me, may I ask"
+              },
+              {
+                "hanzi": "林娜",
+                "pinyin": "Lín Nà",
+                "hint": "(name) Lin Na"
+              },
+              {
+                "hanzi": "在",
+                "pinyin": "zài",
+                "hint": "to be at, to be in"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Excuse me, is Lin Na in?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "在。",
+                    "pinyin": "zài"
+                  },
+                  {
+                    "hanzi": "请",
+                    "pinyin": "qǐng"
+                  },
+                  {
+                    "hanzi": "进！",
+                    "pinyin": "jìn"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "在。",
+                    "pinyin": "zài"
+                  },
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谢谢。",
+                "pinyin": "xièxie",
+                "hint": "thank you"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "最近",
+                "pinyin": "zuìjìn",
+                "hint": "lately"
+              },
+              {
+                "hanzi": "怎么样？",
+                "pinyin": "zěnmeyàng",
+                "hint": "how is it, how about"
+              }
+            ]
+          },
+          "translation": "Thanks. How have you been?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "好。",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "呢？",
+                    "pinyin": "ne"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "叫",
+                    "pinyin": "jiào"
+                  },
+                  {
+                    "hanzi": "林娜。",
+                    "pinyin": "Lín Nà"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          },
+          "translation": "I’m fine too!"
+        }
+      ],
+      "title": "A visit",
+      "me": {
+        "name": "Lin Na",
+        "avatar": "👩"
+      }
     },
     {
       "type": "strokeDraw",

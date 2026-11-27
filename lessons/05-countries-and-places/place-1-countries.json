@@ -57,153 +57,82 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "France"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "法国",
             "pinyin": "Fǎguó"
+          },
+          "right": {
+            "kind": "text",
+            "text": "France"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "Germany"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "德国",
             "pinyin": "Déguó"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Germany"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "Japan"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "日本",
             "pinyin": "Rìběn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Japan"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "South Korea"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "韩国",
             "pinyin": "Hánguó"
-          }
-        }
-      ]
-    },
-    {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
-      "pairs": [
-        {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "Italy"
           },
           "right": {
+            "kind": "text",
+            "text": "South Korea"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
             "kind": "hanzi",
             "hanzi": "意大利",
             "pinyin": "Yìdàlì"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "Spain"
           },
           "right": {
-            "kind": "hanzi",
-            "hanzi": "西班牙",
-            "pinyin": "Xībānyá"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "Portugal"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "葡萄牙",
-            "pinyin": "Pútáoyá"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "Canada"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "加拿大",
-            "pinyin": "Jiānádà"
-          }
-        }
-      ]
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "What does this mean?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "澳大利亚",
-        "pinyin": "Àodàlìyà",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Australia"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Austria"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
             "kind": "text",
             "text": "Italy"
           }
         },
         {
-          "id": "o4",
-          "content": {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "西班牙",
+            "pinyin": "Xībānyá"
+          },
+          "right": {
             "kind": "text",
             "text": "Spain"
           }
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -253,13 +182,6 @@
       "meaning": "China"
     },
     {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "巴西",
-      "pinyin": "Bā xī",
-      "meaning": "Brazil"
-    },
-    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
@@ -290,6 +212,60 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "Portugal"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "葡萄牙",
+            "pinyin": "Pútáoyá"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "Canada"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "加拿大",
+            "pinyin": "Jiānádà"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "Australia"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "澳大利亚",
+            "pinyin": "Àodàlìyà"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "Russia"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "俄国",
+            "pinyin": "Éguó"
+          }
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -324,68 +300,99 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "What is 南美洲?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Asia, Europe or the Americas?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "South America"
-          }
+          "id": "asia",
+          "label": "Asia",
+          "emoji": "🌏"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "North America"
-          }
+          "id": "europe",
+          "label": "Europe",
+          "emoji": "🏰"
         },
         {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "South Korea"
-          }
+          "id": "americas",
+          "label": "Americas",
+          "emoji": "🌎"
         }
       ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say a nationality?"
-      },
-      "options": [
+      "items": [
         {
-          "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "Country + 人: 巴西人"
-          }
+            "kind": "hanzi",
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          },
+          "group": "asia"
         },
         {
-          "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "人 + country: 人巴西"
-          }
+            "kind": "hanzi",
+            "hanzi": "日本",
+            "pinyin": "Rìběn"
+          },
+          "group": "asia"
         },
         {
-          "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "Country + 国: 巴西国"
-          }
+            "kind": "hanzi",
+            "hanzi": "韩国",
+            "pinyin": "Hánguó"
+          },
+          "group": "asia"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "法国",
+            "pinyin": "Fǎguó"
+          },
+          "group": "europe"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "德国",
+            "pinyin": "Déguó"
+          },
+          "group": "europe"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "英国",
+            "pinyin": "Yīngguó"
+          },
+          "group": "europe"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "巴西",
+            "pinyin": "Bāxī"
+          },
+          "group": "americas"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "美国",
+            "pinyin": "Měiguó"
+          },
+          "group": "americas"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "加拿大",
+            "pinyin": "Jiānádà"
+          },
+          "group": "americas"
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -472,62 +479,46 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Complete the sentence: “I'm Japanese”",
-      "prompt": {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
         "kind": "sentence",
         "tokens": [
           {
             "hanzi": "我",
-            "pinyin": "wǒ",
-            "hint": "I, me"
+            "pinyin": "wǒ"
           },
           {
             "hanzi": "是",
-            "pinyin": "shì",
-            "hint": "to be"
+            "pinyin": "shì"
           },
           {
             "hanzi": "日本",
-            "pinyin": "Rìběn",
-            "hint": "Japan"
+            "pinyin": "Rìběn"
           },
           {
-            "hanzi": "",
-            "blank": true
+            "hanzi": "国",
+            "pinyin": "guó"
           },
           {
             "hanzi": "。"
           }
         ]
       },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "人",
-            "pinyin": "rén"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "国",
-            "pinyin": "guó"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "吗",
-            "pinyin": "ma"
-          }
-        }
-      ],
-      "answer": "o1"
+      "wrong": "国",
+      "fix": "人",
+      "prompt": {
+        "kind": "text",
+        "text": "I’m Japanese."
+      },
+      "explanation": "A nationality is country + 人: 日本人."
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "巴西",
+      "pinyin": "Bā xī",
+      "meaning": "Brazil"
     },
     {
       "type": "wordBank",
@@ -554,6 +545,132 @@
         "也": "yě",
         "很": "hěn"
       }
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "China"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "巴西",
+            "pinyin": "Bāxī"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Spain"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "美国",
+            "pinyin": "Měiguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "France"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "英国",
+            "pinyin": "Yīngguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the UK"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "法国",
+            "pinyin": "Fǎguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "China"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "德国",
+            "pinyin": "Déguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Germany"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "日本",
+            "pinyin": "Rìběn"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Brazil"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "韩国",
+            "pinyin": "Hánguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "South Korea"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "意大利",
+            "pinyin": "Yìdàlì"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Italy"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "西班牙",
+            "pinyin": "Xībānyá"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Japan"
+          },
+          "match": false
+        }
+      ]
     },
     {
       "type": "wordBank",

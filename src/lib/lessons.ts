@@ -320,9 +320,140 @@ function checkExercise(exercise: unknown, at: string, problems: string[]): void 
       return;
     }
 
+    case 'memoryCards': {
+      if (!Array.isArray(exercise.pairs) || exercise.pairs.length < 2 || exercise.pairs.length > 8) {
+        problems.push(`${at}: needs 2 to 8 "pairs"`);
+        return;
+      }
+      const ids = exercise.pairs.map((pair) => (isObject(pair) ? pair.id : undefined));
+      if (!ids.every(isText) || new Set(ids).size !== ids.length) {
+        problems.push(`${at}: every pair needs a unique "id"`);
+      }
+      exercise.pairs.forEach((pair, i) => {
+        checkContent(isObject(pair) ? pair.left : undefined, `${at}, pair ${i + 1} left`, problems);
+        checkContent(isObject(pair) ? pair.right : undefined, `${at}, pair ${i + 1} right`, problems);
+        if (isObject(pair) && [pair.left, pair.right].some((c) => isObject(c) && c.kind === 'chat')) {
+          problems.push(`${at}, pair ${i + 1}: a card can't be a chat`);
+        }
+      });
+      return;
+    }
+
+    case 'sortGroups': {
+      const groups = exercise.groups;
+      if (!Array.isArray(groups) || groups.length < 2 || groups.length > 4) {
+        problems.push(`${at}: needs 2 to 4 "groups"`);
+        return;
+      }
+      if (!groups.every((g) => isObject(g) && isText(g.id) && isText(g.label))) {
+        problems.push(`${at}: every group needs an "id" and a "label"`);
+        return;
+      }
+      const ids = groups.map((g) => (g as Json).id as string);
+      if (new Set(ids).size !== ids.length) problems.push(`${at}: group ids must be unique`);
+      if (!Array.isArray(exercise.items) || exercise.items.length < 4) {
+        problems.push(`${at}: needs at least 4 "items"`);
+        return;
+      }
+      exercise.items.forEach((item, i) => {
+        const where = `${at}, item ${i + 1}`;
+        checkContent(isObject(item) ? item.content : undefined, where, problems);
+        if (!isObject(item) || !ids.includes(item.group as string)) {
+          problems.push(`${where}: "group" must be the id of one of the groups`);
+        }
+      });
+      return;
+    }
+
+    case 'speedRound': {
+      if (!Array.isArray(exercise.items) || exercise.items.length < 4) {
+        problems.push(`${at}: needs at least 4 "items"`);
+        return;
+      }
+      exercise.items.forEach((item, i) => {
+        const where = `${at}, item ${i + 1}`;
+        checkContent(isObject(item) ? item.top : undefined, `${where} top`, problems);
+        checkContent(isObject(item) ? item.bottom : undefined, `${where} bottom`, problems);
+        if (!isObject(item) || typeof item.match !== 'boolean') {
+          problems.push(`${where}: "match" must be true or false`);
+        }
+      });
+      const matches = exercise.items.filter((item) => isObject(item) && item.match === true).length;
+      if (matches === 0 || matches === exercise.items.length) {
+        problems.push(`${at}: mix items that match and items that don't`);
+      }
+      if (exercise.seconds !== undefined && (typeof exercise.seconds !== 'number' || exercise.seconds < 5)) {
+        problems.push(`${at}: "seconds" must be a number of at least 5`);
+      }
+      return;
+    }
+
+    case 'conversation': {
+      const partner = exercise.partner;
+      if (!isObject(partner) || !isText(partner.name) || !isText(partner.avatar)) {
+        problems.push(`${at}: "partner" needs a "name" and an "avatar"`);
+      }
+      if (!Array.isArray(exercise.steps) || exercise.steps.length === 0) {
+        problems.push(`${at}: needs a non-empty "steps" list`);
+        return;
+      }
+      const lineKinds = ['text', 'hanzi', 'sentence'];
+      let replies = 0;
+      exercise.steps.forEach((step, i) => {
+        const where = `${at}, step ${i + 1}`;
+        if (!isObject(step)) problems.push(`${where}: expected an object`);
+        else if (step.kind === 'line') {
+          checkContent(step.content, where, problems);
+          if (isObject(step.content) && !lineKinds.includes(step.content.kind as string)) {
+            problems.push(`${where}: a line must be text, hanzi or sentence`);
+          }
+        } else if (step.kind === 'reply') {
+          replies += 1;
+          if (!Array.isArray(step.options) || step.options.length < 2) {
+            problems.push(`${where}: needs at least 2 "options"`);
+            return;
+          }
+          step.options.forEach((option, j) => {
+            const content = isObject(option) ? option.content : undefined;
+            checkContent(content, `${where}, option ${j + 1}`, problems);
+            if (isObject(content) && !lineKinds.includes(content.kind as string)) {
+              problems.push(`${where}, option ${j + 1}: must be text, hanzi or sentence`);
+            }
+          });
+          checkAnswer(step.options, step.answer, where, problems);
+        } else problems.push(`${where}: "kind" must be line or reply`);
+      });
+      if (replies === 0) problems.push(`${at}: needs at least one "reply" step`);
+      return;
+    }
+
+    case 'spotMistake': {
+      if (exercise.prompt !== undefined) checkContent(exercise.prompt, `${at}, prompt`, problems);
+      const sentence = exercise.sentence;
+      if (!isObject(sentence) || sentence.kind !== 'sentence') {
+        problems.push(`${at}: "sentence" must be a sentence object`);
+        return;
+      }
+      checkContent(sentence, `${at}, sentence`, problems);
+      if (!isText(exercise.wrong) || !isText(exercise.fix)) {
+        problems.push(`${at}: needs the "wrong" word and its "fix"`);
+        return;
+      }
+      if (exercise.wrong === exercise.fix) problems.push(`${at}: "fix" must differ from "wrong"`);
+      const tokens = Array.isArray(sentence.tokens) ? sentence.tokens : [];
+      const hits = tokens.filter((t) => isObject(t) && t.hanzi === exercise.wrong).length;
+      if (hits !== 1) {
+        problems.push(`${at}: "wrong" must be exactly one token of the sentence (found ${hits})`);
+      }
+      if (tokens.some((t) => isObject(t) && t.blank === true)) {
+        problems.push(`${at}: the sentence can't have blanks`);
+      }
+      return;
+    }
+
     default:
       problems.push(
-        `${at}: unknown type ${JSON.stringify(exercise.type)} (use multipleChoice, matchPairs, wordBank, typePinyin, tones, fillBlanks, buildCharacter, wordSearch, strokeDraw or story)`,
+        `${at}: unknown type ${JSON.stringify(exercise.type)} (use multipleChoice, matchPairs, wordBank, typePinyin, tones, fillBlanks, buildCharacter, wordSearch, strokeDraw, story, memoryCards, sortGroups, speedRound, conversation or spotMistake)`,
       );
   }
 }

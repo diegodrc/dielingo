@@ -211,6 +211,86 @@
       "answer": "o1"
     },
     {
+      "type": "sortGroups",
+      "instruction": "也, 都, 还 or 和?",
+      "groups": [
+        {
+          "id": "ye",
+          "label": "也 also, too"
+        },
+        {
+          "id": "dou",
+          "label": "都 all, both"
+        },
+        {
+          "id": "hai",
+          "label": "还 in addition"
+        },
+        {
+          "id": "he",
+          "label": "和 and"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "text",
+            "text": "我 ___ 很 好 (I’m fine too)"
+          },
+          "group": "ye"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "她 ___ 是 老师 (she’s a teacher too)"
+          },
+          "group": "ye"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "他们 ___ 是 学生 (they are all students)"
+          },
+          "group": "dou"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "我们 ___ 喜欢 饺子 (we all like them)"
+          },
+          "group": "dou"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "我 有 哥哥， ___ 有 弟弟 (and also)"
+          },
+          "group": "hai"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "我 要 茶， ___ 要 点心 (also want)"
+          },
+          "group": "hai"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "爸爸 ___ 妈妈 (dad and mom)"
+          },
+          "group": "he"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "咖啡 ___ 茶 (coffee and tea)"
+          },
+          "group": "he"
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -386,67 +466,6 @@
     },
     {
       "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "还 adds…"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "One more thing (also, in addition)"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "A question"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "A negative"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "I study Chinese and also English"
-      },
-      "answer": [
-        "我",
-        "学习",
-        "汉语",
-        "还",
-        "学习",
-        "英语"
-      ],
-      "distractors": [
-        "和",
-        "都"
-      ],
-      "pinyin": {
-        "我": "wǒ",
-        "学习": "xuéxí",
-        "汉语": "Hànyǔ",
-        "还": "hái",
-        "英语": "Yīngyǔ",
-        "和": "hé",
-        "都": "dōu"
-      }
-    },
-    {
-      "type": "multipleChoice",
       "instruction": "Complete the sentence",
       "prompt": {
         "kind": "sentence",
@@ -521,6 +540,148 @@
       "answer": "o1"
     },
     {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "hanzi": "和",
+            "pinyin": "hé"
+          },
+          {
+            "hanzi": "不",
+            "pinyin": "bú"
+          },
+          {
+            "hanzi": "太",
+            "pinyin": "tài"
+          },
+          {
+            "hanzi": "忙",
+            "pinyin": "máng"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "和",
+      "fix": "也",
+      "prompt": {
+        "kind": "text",
+        "text": "I’m fine and not too busy."
+      },
+      "explanation": "和 only joins nouns. Between two descriptions, use 也 (or just a comma)."
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I study Chinese and also English"
+      },
+      "answer": [
+        "我",
+        "学习",
+        "汉语",
+        "还",
+        "学习",
+        "英语"
+      ],
+      "distractors": [
+        "和",
+        "都"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "学习": "xuéxí",
+        "汉语": "Hànyǔ",
+        "还": "hái",
+        "英语": "Yīngyǔ",
+        "和": "hé",
+        "都": "dōu"
+      }
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "也",
+            "pinyin": "yě"
+          },
+          "right": {
+            "kind": "text",
+            "text": "also, too"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "都",
+            "pinyin": "dōu"
+          },
+          "right": {
+            "kind": "text",
+            "text": "all, both"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "还",
+            "pinyin": "hái"
+          },
+          "right": {
+            "kind": "text",
+            "text": "also, in addition"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "和",
+            "pinyin": "hé"
+          },
+          "right": {
+            "kind": "text",
+            "text": "and"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "very"
+          }
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Tap what you hear",
       "prompt": {
@@ -549,121 +710,6 @@
         "也": "yě",
         "和": "hé"
       }
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "和 (and) can join…"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Nouns and pronouns only"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Two sentences"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Two adjectives"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Which one uses 和 correctly?",
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "陈老师",
-                "pinyin": "Chén lǎoshī",
-                "hint": "Teacher Chen"
-              },
-              {
-                "hanzi": "和",
-                "pinyin": "hé",
-                "hint": "and"
-              },
-              {
-                "hanzi": "王老师",
-                "pinyin": "Wáng lǎoshī",
-                "hint": "Teacher Wang"
-              },
-              {
-                "hanzi": "最近",
-                "pinyin": "zuìjìn",
-                "hint": "lately"
-              },
-              {
-                "hanzi": "怎么样？",
-                "pinyin": "zěnmeyàng",
-                "hint": "how is it, how about"
-              }
-            ]
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "很",
-                "pinyin": "hěn",
-                "hint": "very"
-              },
-              {
-                "hanzi": "好",
-                "pinyin": "hǎo",
-                "hint": "good, well"
-              },
-              {
-                "hanzi": "和",
-                "pinyin": "hé",
-                "hint": "and"
-              },
-              {
-                "hanzi": "不",
-                "pinyin": "bú",
-                "hint": "not"
-              },
-              {
-                "hanzi": "太",
-                "pinyin": "tài",
-                "hint": "too, extremely"
-              },
-              {
-                "hanzi": "忙。",
-                "pinyin": "máng",
-                "hint": "busy"
-              }
-            ]
-          }
-        }
-      ],
-      "answer": "o1"
     },
     {
       "type": "fillBlanks",

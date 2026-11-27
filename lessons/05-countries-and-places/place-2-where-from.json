@@ -57,6 +57,41 @@
       ]
     },
     {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Which city is the capital of China?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "北京",
+            "pinyin": "Běijīng"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "上海",
+            "pinyin": "Shànghǎi"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "武汉",
+            "pinyin": "Wǔhàn"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -112,41 +147,6 @@
     },
     {
       "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which city is the capital of China?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "北京",
-            "pinyin": "Běijīng"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "上海",
-            "pinyin": "Shànghǎi"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "武汉",
-            "pinyin": "Wǔhàn"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
       "instruction": "Guess the city",
       "prompt": {
         "kind": "text",
@@ -175,76 +175,6 @@
             "kind": "hanzi",
             "hanzi": "北京",
             "pinyin": "Běijīng"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Guess the city",
-      "prompt": {
-        "kind": "text",
-        "text": "Biggest city in Brazil · barbecue · the largest Chinese community. Which city?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "圣保罗",
-            "pinyin": "Shèng Bǎoluó"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "里约热内卢",
-            "pinyin": "Lǐyuērènèilú"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "贝洛奥里藏特",
-            "pinyin": "Bèiluò'àolǐzàngtè"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Guess the city",
-      "prompt": {
-        "kind": "text",
-        "text": "Soup dumplings (小笼包) and a famous skyline. Which city?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "上海",
-            "pinyin": "Shànghǎi"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "北京",
-            "pinyin": "Běijīng"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "伦敦",
-            "pinyin": "Lúndūn"
           }
         }
       ],
@@ -408,6 +338,93 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "sortGroups",
+      "instruction": "Country, province or city?",
+      "groups": [
+        {
+          "id": "country",
+          "label": "Country",
+          "emoji": "🗺️"
+        },
+        {
+          "id": "province",
+          "label": "Province",
+          "emoji": "🏞️"
+        },
+        {
+          "id": "city",
+          "label": "City",
+          "emoji": "🏙️"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          },
+          "group": "country"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "巴西",
+            "pinyin": "Bāxī"
+          },
+          "group": "country"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "山东",
+            "pinyin": "Shāndōng"
+          },
+          "group": "province"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "北京",
+            "pinyin": "Běijīng"
+          },
+          "group": "city"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "上海",
+            "pinyin": "Shànghǎi"
+          },
+          "group": "city"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "聊城",
+            "pinyin": "Liáochéng"
+          },
+          "group": "city"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "圣保罗",
+            "pinyin": "Shèng Bǎoluó"
+          },
+          "group": "city"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "美国",
+            "pinyin": "Měiguó"
+          },
+          "group": "country"
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -589,6 +606,72 @@
       "layout": "grid"
     },
     {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "北京",
+            "pinyin": "Běijīng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Beijing"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "上海",
+            "pinyin": "Shànghǎi"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Shanghai"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "伦敦",
+            "pinyin": "Lúndūn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "London"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "圣保罗",
+            "pinyin": "Shèng Bǎoluó"
+          },
+          "right": {
+            "kind": "text",
+            "text": "São Paulo"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "里约热内卢",
+            "pinyin": "Lǐyuērènèilú"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Rio de Janeiro"
+          }
+        }
+      ]
+    },
+    {
       "type": "typePinyin",
       "instruction": "Type the pinyin",
       "prompt": {
@@ -596,6 +679,380 @@
         "hanzi": "上海"
       },
       "answer": "Shànghǎi"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Is this city famous for this?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "北京",
+            "pinyin": "Běijīng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "roast duck 🦆"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "上海",
+            "pinyin": "Shànghǎi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "soup dumplings 🥟"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "里约热内卢",
+            "pinyin": "Lǐyuērènèilú"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the Great Wall"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "北京",
+            "pinyin": "Běijīng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Carnival and samba"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "圣保罗",
+            "pinyin": "Shèng Bǎoluó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "biggest city in Brazil"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "伦敦",
+            "pinyin": "Lúndūn"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "capital of China"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "里约热内卢",
+            "pinyin": "Lǐyuērènèilú"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Christ statue"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "上海",
+            "pinyin": "Shànghǎi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the Forbidden City"
+          },
+          "match": false
+        }
+      ]
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Teacher Chen",
+        "avatar": "👩‍🏫"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "从",
+                "pinyin": "cóng",
+                "hint": "from; to follow"
+              },
+              {
+                "hanzi": "哪儿",
+                "pinyin": "nǎr",
+                "hint": "where"
+              },
+              {
+                "hanzi": "来？",
+                "pinyin": "lái",
+                "hint": "to come"
+              }
+            ]
+          },
+          "translation": "Where do you come from?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "从",
+                    "pinyin": "cóng"
+                  },
+                  {
+                    "hanzi": "巴西",
+                    "pinyin": "Bāxī"
+                  },
+                  {
+                    "hanzi": "来。",
+                    "pinyin": "lái"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "在",
+                    "pinyin": "zài"
+                  },
+                  {
+                    "hanzi": "巴西",
+                    "pinyin": "Bāxī"
+                  },
+                  {
+                    "hanzi": "来。",
+                    "pinyin": "lái"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "巴西",
+                "pinyin": "Bāxī",
+                "hint": "Brazil"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "大！",
+                "pinyin": "dà",
+                "hint": "big; old"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "来自",
+                "pinyin": "láizì",
+                "hint": "to come from"
+              },
+              {
+                "hanzi": "哪",
+                "pinyin": "nǎ",
+                "hint": "which"
+              },
+              {
+                "hanzi": "个",
+                "pinyin": "ge",
+                "hint": "(general measure word)"
+              },
+              {
+                "hanzi": "城市？",
+                "pinyin": "chéngshì",
+                "hint": "city"
+              }
+            ]
+          },
+          "translation": "Brazil is big! Which city are you from?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "来自",
+                    "pinyin": "láizì"
+                  },
+                  {
+                    "hanzi": "圣保罗。",
+                    "pinyin": "Shèng Bǎoluó"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "来自",
+                    "pinyin": "láizì"
+                  },
+                  {
+                    "hanzi": "中国。",
+                    "pinyin": "Zhōngguó"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "圣保罗",
+                "pinyin": "Shèng Bǎoluó",
+                "hint": "São Paulo"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "长城",
+                "pinyin": "Chángchéng",
+                "hint": "the Great Wall"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Does São Paulo have the Great Wall?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "没有！",
+                    "pinyin": "méiyǒu"
+                  },
+                  {
+                    "hanzi": "北京",
+                    "pinyin": "Běijīng"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "长城。",
+                    "pinyin": "Chángchéng"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "有！",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "圣保罗",
+                    "pinyin": "Shèng Bǎoluó"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "长城。",
+                    "pinyin": "Chángchéng"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "Where are you from?"
     },
     {
       "type": "story",

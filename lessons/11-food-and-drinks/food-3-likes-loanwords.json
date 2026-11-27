@@ -102,49 +102,88 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Guess the loanword",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "沙发",
-        "pinyin": "shāfā",
-        "speak": true
-      },
-      "options": [
+      "type": "memoryCards",
+      "instruction": "Loanwords: find the pairs",
+      "pairs": [
         {
-          "id": "o1",
-          "content": {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "沙发",
+            "pinyin": "shāfā"
+          },
+          "right": {
             "kind": "image",
             "emoji": "🛋️",
             "label": "sofa"
           }
         },
         {
-          "id": "o2",
-          "content": {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "巧克力",
+            "pinyin": "qiǎokèlì"
+          },
+          "right": {
             "kind": "image",
-            "emoji": "🎸",
-            "label": "guitar"
+            "emoji": "🍫",
+            "label": "chocolate"
           }
         },
         {
-          "id": "o3",
-          "content": {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "汉堡包",
+            "pinyin": "hànbǎobāo"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🍔",
+            "label": "hamburger"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "披萨",
+            "pinyin": "pīsà"
+          },
+          "right": {
             "kind": "image",
             "emoji": "🍕",
             "label": "pizza"
           }
         },
         {
-          "id": "o4",
-          "content": {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "布丁",
+            "pinyin": "bùdīng"
+          },
+          "right": {
             "kind": "image",
             "emoji": "🍮",
             "label": "pudding"
           }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "可乐",
+            "pinyin": "kělè"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🥤",
+            "label": "cola"
+          }
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -192,15 +231,6 @@
       "word": "喜欢",
       "pinyin": "xǐ huan",
       "meaning": "to like"
-    },
-    {
-      "type": "typePinyin",
-      "instruction": "Type the pinyin",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "喜欢"
-      },
-      "answer": "xǐhuan"
     },
     {
       "type": "multipleChoice",
@@ -282,6 +312,88 @@
       "answer": "o1"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Does it sound like English?",
+      "groups": [
+        {
+          "id": "loan",
+          "label": "Sounds like English",
+          "emoji": "🔤"
+        },
+        {
+          "id": "zh",
+          "label": "Chinese word",
+          "emoji": "🀄"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "咖啡",
+            "pinyin": "kāfēi"
+          },
+          "group": "loan"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "沙发",
+            "pinyin": "shāfā"
+          },
+          "group": "loan"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "吉他",
+            "pinyin": "jítā"
+          },
+          "group": "loan"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "披萨",
+            "pinyin": "pīsà"
+          },
+          "group": "loan"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "饺子",
+            "pinyin": "jiǎozi"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "面条",
+            "pinyin": "miàntiáo"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "包子",
+            "pinyin": "bāozi"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "点心",
+            "pinyin": "diǎnxin"
+          },
+          "group": "zh"
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -308,30 +420,39 @@
       }
     },
     {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "没",
+            "pinyin": "méi"
+          },
+          {
+            "hanzi": "喜欢",
+            "pinyin": "xǐhuan"
+          },
+          {
+            "hanzi": "面条",
+            "pinyin": "miàntiáo"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "没",
+      "fix": "不",
       "prompt": {
         "kind": "text",
-        "text": "What do you like to eat?"
+        "text": "I don’t like noodles."
       },
-      "answer": [
-        "你",
-        "喜欢",
-        "吃",
-        "什么"
-      ],
-      "distractors": [
-        "喝",
-        "吗"
-      ],
-      "pinyin": {
-        "你": "nǐ",
-        "喜欢": "xǐhuan",
-        "吃": "chī",
-        "什么": "shénme",
-        "喝": "hē",
-        "吗": "ma"
-      }
+      "explanation": "喜欢 is made negative with 不: 不喜欢."
     },
     {
       "type": "wordBank",
@@ -414,6 +535,143 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "咖啡",
+            "pinyin": "kāfēi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "coffee"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "可乐",
+            "pinyin": "kělè"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "cola"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "巧克力",
+            "pinyin": "qiǎokèlì"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "pudding"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "汉堡包",
+            "pinyin": "hànbǎobāo"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "chocolate"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "披萨",
+            "pinyin": "pīsà"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "hamburger"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "布丁",
+            "pinyin": "bùdīng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "guitar"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "沙发",
+            "pinyin": "shāfā"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "sofa"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "吉他",
+            "pinyin": "jítā"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "guitar"
+          },
+          "match": true
+        }
+      ]
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "What do you like to eat?"
+      },
+      "answer": [
+        "你",
+        "喜欢",
+        "吃",
+        "什么"
+      ],
+      "distractors": [
+        "喝",
+        "吗"
+      ],
+      "pinyin": {
+        "你": "nǐ",
+        "喜欢": "xǐhuan",
+        "吃": "chī",
+        "什么": "shénme",
+        "喝": "hē",
+        "吗": "ma"
+      }
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "喜欢"
+      },
+      "answer": "xǐhuan"
     },
     {
       "type": "multipleChoice",

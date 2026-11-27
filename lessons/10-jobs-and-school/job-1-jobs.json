@@ -48,51 +48,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "工人",
-        "pinyin": "gōngrén",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "👷",
-            "label": "worker"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🧑‍⚕️",
-            "label": "doctor"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🧑‍⚖️",
-            "label": "judge"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "🎤",
-            "label": "singer"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -147,109 +102,85 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "journalist"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "记者",
             "pinyin": "jìzhě"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "📰",
+            "label": "journalist"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "manager"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "经理",
-            "pinyin": "jīnglǐ"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "engineer"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "工程师",
-            "pinyin": "gōngchéngshī"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "waiter, waitress"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "服务员",
             "pinyin": "fúwùyuán"
-          }
-        }
-      ]
-    },
-    {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
-      "pairs": [
-        {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "programmer"
           },
           "right": {
-            "kind": "hanzi",
-            "hanzi": "程序员",
-            "pinyin": "chéngxùyuán"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "civil servant"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "公务员",
-            "pinyin": "gōngwùyuán"
+            "kind": "image",
+            "emoji": "🍽️",
+            "label": "waiter"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "worker"
+            "kind": "hanzi",
+            "hanzi": "程序员",
+            "pinyin": "chéngxùyuán"
           },
           "right": {
-            "kind": "hanzi",
-            "hanzi": "工人",
-            "pinyin": "gōngrén"
+            "kind": "image",
+            "emoji": "🧑‍💻",
+            "label": "programmer"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "judge"
+            "kind": "hanzi",
+            "hanzi": "工人",
+            "pinyin": "gōngrén"
           },
           "right": {
+            "kind": "image",
+            "emoji": "👷",
+            "label": "worker"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
             "kind": "hanzi",
             "hanzi": "法官",
             "pinyin": "fǎguān"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🧑‍⚖️",
+            "label": "judge"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "经理",
+            "pinyin": "jīnglǐ"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "💼",
+            "label": "manager"
           }
         }
       ]
@@ -295,20 +226,65 @@
       "layout": "grid"
     },
     {
+      "type": "matchPairs",
+      "instruction": "Tap the matching pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "text",
+            "text": "journalist"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "记者",
+            "pinyin": "jìzhě"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "text",
+            "text": "manager"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "经理",
+            "pinyin": "jīnglǐ"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "text",
+            "text": "engineer"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "工程师",
+            "pinyin": "gōngchéngshī"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "civil servant"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "公务员",
+            "pinyin": "gōngwùyuán"
+          }
+        }
+      ]
+    },
+    {
       "type": "tones",
       "instruction": "Choose the tone of each syllable",
       "word": "律师",
       "pinyin": "lǜ shī",
       "meaning": "lawyer"
-    },
-    {
-      "type": "typePinyin",
-      "instruction": "Type the pinyin",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "医生"
-      },
-      "answer": "yīshēng"
     },
     {
       "type": "multipleChoice",
@@ -390,6 +366,71 @@
       "answer": "o1"
     },
     {
+      "type": "sortGroups",
+      "instruction": "做, 坐 or 作? All three are zuò",
+      "groups": [
+        {
+          "id": "do",
+          "label": "做 to do, to make",
+          "emoji": "🛠️"
+        },
+        {
+          "id": "sit",
+          "label": "坐 to sit",
+          "emoji": "🪑"
+        },
+        {
+          "id": "work",
+          "label": "作 in 工作, 作业",
+          "emoji": "📝"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "text",
+            "text": "What job do you __?"
+          },
+          "group": "do"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "please __ down"
+          },
+          "group": "sit"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "job: 工__"
+          },
+          "group": "work"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "homework: __业"
+          },
+          "group": "work"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "to __ dumplings (make)"
+          },
+          "group": "do"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "to __ on a chair"
+          },
+          "group": "sit"
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -412,6 +453,41 @@
         "她": "tā",
         "做": "zuò"
       }
+    },
+    {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "坐",
+            "pinyin": "zuò"
+          },
+          {
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          },
+          {
+            "hanzi": "工作",
+            "pinyin": "gōngzuò"
+          },
+          {
+            "hanzi": "？"
+          }
+        ]
+      },
+      "wrong": "坐",
+      "fix": "做",
+      "prompt": {
+        "kind": "text",
+        "text": "What job do you do?"
+      },
+      "explanation": "坐 means “to sit”; “to do” is 做."
     },
     {
       "type": "wordBank",
@@ -451,123 +527,106 @@
       ]
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "做, 坐 and 作 are all zuò. Which one means “to sit”?"
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "坐"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "做"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "作"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which zuò is in 工作 (job) and 作业 (homework)?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "作"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "做"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "坐"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Complete the sentence",
-      "prompt": {
-        "kind": "sentence",
-        "tokens": [
-          {
-            "hanzi": "你",
-            "pinyin": "nǐ",
-            "hint": "you"
-          },
-          {
-            "hanzi": "",
-            "blank": true
-          },
-          {
-            "hanzi": "什么",
-            "pinyin": "shénme",
-            "hint": "what"
-          },
-          {
-            "hanzi": "工作？",
-            "pinyin": "gōngzuò",
-            "hint": "job; to work"
-          }
-        ]
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
+          "top": {
             "kind": "hanzi",
-            "hanzi": "做",
-            "pinyin": "zuò"
-          }
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "manager"
+          },
+          "match": false
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
             "kind": "hanzi",
-            "hanzi": "坐",
-            "pinyin": "zuò"
-          }
+            "hanzi": "学生",
+            "pinyin": "xuésheng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "student"
+          },
+          "match": true
         },
         {
-          "id": "o3",
-          "content": {
+          "top": {
             "kind": "hanzi",
-            "hanzi": "作",
-            "pinyin": "zuò"
-          }
+            "hanzi": "医生",
+            "pinyin": "yīshēng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "lawyer"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "律师",
+            "pinyin": "lǜshī"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "manager"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "记者",
+            "pinyin": "jìzhě"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "student"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "经理",
+            "pinyin": "jīnglǐ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "manager"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "工人",
+            "pinyin": "gōngrén"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "worker"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "服务员",
+            "pinyin": "fúwùyuán"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "waiter, waitress"
+          },
+          "match": true
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "wordBank",
@@ -597,80 +656,110 @@
       }
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Complete the chat",
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
       "prompt": {
-        "kind": "chat",
-        "lines": [
-          {
-            "speaker": "Dawei",
-            "avatar": "🧑",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "你",
-                  "pinyin": "nǐ",
-                  "hint": "you"
-                },
-                {
-                  "hanzi": "做",
-                  "pinyin": "zuò",
-                  "hint": "to do, to make"
-                },
-                {
-                  "hanzi": "什么",
-                  "pinyin": "shénme",
-                  "hint": "what"
-                },
-                {
-                  "hanzi": "工作？",
-                  "pinyin": "gōngzuò",
-                  "hint": "job; to work"
-                }
-              ]
-            }
-          },
-          {
-            "speaker": "Xiaoyun",
-            "avatar": "👧",
-            "side": "right",
-            "blank": true
-          },
-          {
-            "speaker": "Dawei",
-            "avatar": "🧑",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "我",
-                  "pinyin": "wǒ",
-                  "hint": "I, me"
-                },
-                {
-                  "hanzi": "也",
-                  "pinyin": "yě",
-                  "hint": "also, too"
-                },
-                {
-                  "hanzi": "是",
-                  "pinyin": "shì",
-                  "hint": "to be"
-                },
-                {
-                  "hanzi": "程序员！",
-                  "pinyin": "chéngxùyuán",
-                  "hint": "programmer"
-                }
-              ]
-            }
-          }
-        ]
+        "kind": "hanzi",
+        "hanzi": "医生"
       },
-      "options": [
+      "answer": "yīshēng"
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Dawei",
+        "avatar": "🧑"
+      },
+      "steps": [
         {
-          "id": "o1",
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "做",
+                "pinyin": "zuò",
+                "hint": "to do, to make"
+              },
+              {
+                "hanzi": "什么",
+                "pinyin": "shénme",
+                "hint": "what"
+              },
+              {
+                "hanzi": "工作？",
+                "pinyin": "gōngzuò",
+                "hint": "job; to work"
+              }
+            ]
+          },
+          "translation": "Hi! What do you do?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "程序员。",
+                    "pinyin": "chéngxùyuán"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "坐",
+                    "pinyin": "zuò"
+                  },
+                  {
+                    "hanzi": "程序员。",
+                    "pinyin": "chéngxùyuán"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "You are a programmer"
+        },
+        {
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
@@ -678,6 +767,11 @@
                 "hanzi": "我",
                 "pinyin": "wǒ",
                 "hint": "I, me"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
               },
               {
                 "hanzi": "是",
@@ -685,15 +779,89 @@
                 "hint": "to be"
               },
               {
-                "hanzi": "程序员。",
+                "hanzi": "程序员！",
                 "pinyin": "chéngxùyuán",
                 "hint": "programmer"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "忙",
+                "pinyin": "máng",
+                "hint": "busy"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
               }
             ]
-          }
+          },
+          "translation": "I’m a programmer too! Are you busy?"
         },
         {
-          "id": "o2",
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "忙。",
+                    "pinyin": "máng"
+                  },
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "呢？",
+                    "pinyin": "ne"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "忙。",
+                    "pinyin": "máng"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
@@ -703,43 +871,68 @@
                 "hint": "I, me"
               },
               {
-                "hanzi": "很",
-                "pinyin": "hěn",
-                "hint": "very"
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
               },
               {
-                "hanzi": "好。",
-                "pinyin": "hǎo",
-                "hint": "good, well"
+                "hanzi": "太",
+                "pinyin": "tài",
+                "hint": "too, extremely"
+              },
+              {
+                "hanzi": "忙。",
+                "pinyin": "máng",
+                "hint": "busy"
               }
             ]
-          }
+          },
+          "translation": "Not too busy."
         },
         {
-          "id": "o3",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "叫",
-                "pinyin": "jiào",
-                "hint": "to be called"
-              },
-              {
-                "hanzi": "小云。",
-                "pinyin": "Xiǎoyún",
-                "hint": "(name) Xiaoyun"
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "太",
+                    "pinyin": "tài"
+                  },
+                  {
+                    "hanzi": "好",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "了！",
+                    "pinyin": "le"
+                  }
+                ]
               }
-            ]
-          }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "对不起！",
+                    "pinyin": "duìbuqǐ"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
         }
       ],
-      "answer": "o1"
+      "title": "Two programmers",
+      "me": {
+        "name": "Xiaoyun",
+        "avatar": "👧"
+      }
     },
     {
       "type": "wordSearch",

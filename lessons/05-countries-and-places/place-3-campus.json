@@ -48,51 +48,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "医院",
-        "pinyin": "yīyuàn",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🏥",
-            "label": "hospital"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "📚",
-            "label": "library"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "⚽",
-            "label": "playground"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "🛏️",
-            "label": "dormitory"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -147,58 +102,49 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
-      "pairs": [
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "医院",
+        "pinyin": "yīyuàn",
+        "speak": true
+      },
+      "options": [
         {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "classroom"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "教室",
-            "pinyin": "jiàoshì"
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🏥",
+            "label": "hospital"
           }
         },
         {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "playground"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "操场",
-            "pinyin": "cāochǎng"
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "📚",
+            "label": "library"
           }
         },
         {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "auditorium"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "礼堂",
-            "pinyin": "lǐtáng"
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "⚽",
+            "label": "playground"
           }
         },
         {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "classroom building"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "教学楼",
-            "pinyin": "jiàoxuélóu"
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🛏️",
+            "label": "dormitory"
           }
         }
-      ]
+      ],
+      "answer": "o1"
     },
     {
       "type": "multipleChoice",
@@ -231,6 +177,90 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "图书馆",
+            "pinyin": "túshūguǎn"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "📚",
+            "label": "library"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "餐厅",
+            "pinyin": "cāntīng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🍽️",
+            "label": "canteen"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "洗手间",
+            "pinyin": "xǐshǒujiān"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🚻",
+            "label": "restroom"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "操场",
+            "pinyin": "cāochǎng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "⚽",
+            "label": "playground"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "宿舍楼",
+            "pinyin": "sùshèlóu"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🛏️",
+            "label": "dormitory"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "医院",
+            "pinyin": "yīyuàn"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🏥",
+            "label": "hospital"
+          }
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -426,6 +456,37 @@
       "answer": "o1"
     },
     {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "图书馆",
+            "pinyin": "túshūguǎn"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "哪",
+            "pinyin": "nǎ"
+          },
+          {
+            "hanzi": "？"
+          }
+        ]
+      },
+      "wrong": "哪",
+      "fix": "哪儿",
+      "prompt": {
+        "kind": "text",
+        "text": "Where is the library?"
+      },
+      "explanation": "哪 means “which”; “where” is 哪儿."
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Complete the sentence",
       "prompt": {
@@ -477,6 +538,108 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "图书馆",
+            "pinyin": "túshūguǎn"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "classroom"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "餐厅",
+            "pinyin": "cāntīng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "canteen, cafeteria"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "洗手间",
+            "pinyin": "xǐshǒujiān"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "restroom"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "教室",
+            "pinyin": "jiàoshì"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "auditorium"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "操场",
+            "pinyin": "cāochǎng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "classroom"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "礼堂",
+            "pinyin": "lǐtáng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "auditorium"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "宿舍楼",
+            "pinyin": "sùshèlóu"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "dormitory"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "医院",
+            "pinyin": "yīyuàn"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "playground"
+          },
+          "match": false
+        }
+      ]
     },
     {
       "type": "wordBank",
@@ -566,18 +729,226 @@
       "answer": "cāntīng"
     },
     {
-      "type": "wordBank",
-      "instruction": "Put the conversation in order",
-      "prompt": {
-        "kind": "text",
-        "text": "Asking for the restroom"
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Student",
+        "avatar": "👦"
       },
-      "layout": "lines",
-      "answer": [
-        "请问，洗手间在哪儿？",
-        "不好意思，我不知道。",
-        "没关系。"
-      ]
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          },
+          "translation": "Hi!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "好！",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "请问，",
+                    "pinyin": "qǐngwèn"
+                  },
+                  {
+                    "hanzi": "洗手间",
+                    "pinyin": "xǐshǒujiān"
+                  },
+                  {
+                    "hanzi": "在",
+                    "pinyin": "zài"
+                  },
+                  {
+                    "hanzi": "哪儿？",
+                    "pinyin": "nǎr"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "好！",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "洗手间",
+                    "pinyin": "xǐshǒujiān"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "谁？",
+                    "pinyin": "shéi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Ask where the restroom is"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不好意思，",
+                "pinyin": "bù hǎoyìsi",
+                "hint": "sorry, excuse me"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "不",
+                "pinyin": "bù",
+                "hint": "not"
+              },
+              {
+                "hanzi": "知道。",
+                "pinyin": "zhīdào",
+                "hint": "to know (a fact)"
+              }
+            ]
+          },
+          "translation": "Sorry, I don’t know."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "没关系，",
+                    "pinyin": "méi guānxi"
+                  },
+                  {
+                    "hanzi": "谢谢！",
+                    "pinyin": "xièxie"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "客气！",
+                    "pinyin": "kèqi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "图书馆",
+                "pinyin": "túshūguǎn",
+                "hint": "library"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "洗手间。",
+                "pinyin": "xǐshǒujiān",
+                "hint": "restroom"
+              }
+            ]
+          },
+          "translation": "The library has a restroom."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢！",
+                    "pinyin": "xièxie"
+                  },
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "对不起！",
+                    "pinyin": "duìbuqǐ"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "Where’s the restroom?"
     },
     {
       "type": "wordSearch",

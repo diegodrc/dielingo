@@ -256,111 +256,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Complete the chat",
-      "prompt": {
-        "kind": "chat",
-        "lines": [
-          {
-            "speaker": "Guest",
-            "avatar": "👩",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "可以",
-                  "pinyin": "kěyǐ",
-                  "hint": "can, may"
-                },
-                {
-                  "hanzi": "进来",
-                  "pinyin": "jìnlái",
-                  "hint": "to come in"
-                },
-                {
-                  "hanzi": "吗？",
-                  "pinyin": "ma",
-                  "hint": "(yes/no question)"
-                }
-              ]
-            }
-          },
-          {
-            "speaker": "Host",
-            "avatar": "🧑",
-            "side": "right",
-            "blank": true
-          },
-          {
-            "speaker": "Guest",
-            "avatar": "👩",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "谢谢。",
-                  "pinyin": "xièxie",
-                  "hint": "thank you"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "请",
-                "pinyin": "qǐng",
-                "hint": "please"
-              },
-              {
-                "hanzi": "进。",
-                "pinyin": "jìn",
-                "hint": "to come in, to enter"
-              }
-            ]
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "不",
-                "pinyin": "bú",
-                "hint": "not"
-              },
-              {
-                "hanzi": "客气。",
-                "pinyin": "kèqi",
-                "hint": "polite"
-              }
-            ]
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "再见。",
-                "pinyin": "zàijiàn",
-                "hint": "goodbye"
-              }
-            ]
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "wordBank",
       "instruction": "Write this in English",
       "prompt": {
@@ -468,55 +363,85 @@
       "answer": "o1"
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "lamb"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "小羊",
             "pinyin": "xiǎo yáng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐑",
+            "label": "lamb"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "puppy, little dog"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "小狗",
             "pinyin": "xiǎo gǒu"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐶",
+            "label": "puppy"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "kitten"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "小猫",
             "pinyin": "xiǎo māo"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐱",
+            "label": "kitten"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "fawn"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "小鹿",
             "pinyin": "xiǎo lù"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🦌",
+            "label": "fawn"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "小蜜蜂",
+            "pinyin": "xiǎo mìfēng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐝",
+            "label": "little bee"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "小奶牛",
+            "pinyin": "xiǎo nǎiniú"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐮",
+            "label": "calf"
           }
         }
       ]
@@ -567,49 +492,114 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Which animal makes this sound?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "汪汪",
-        "pinyin": "wāngwāng",
-        "speak": true
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Who makes this sound?",
+      "items": [
         {
-          "id": "o1",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "汪汪",
+            "pinyin": "wāngwāng"
+          },
+          "bottom": {
             "kind": "image",
             "emoji": "🐶",
             "label": "puppy"
-          }
+          },
+          "match": true
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "喵喵",
+            "pinyin": "miāomiāo"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🐶",
+            "label": "puppy"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "咩咩",
+            "pinyin": "miēmiē"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🐑",
+            "label": "lamb"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "嗡嗡",
+            "pinyin": "wēngwēng"
+          },
+          "bottom": {
             "kind": "image",
             "emoji": "🐱",
             "label": "kitten"
-          }
+          },
+          "match": false
         },
         {
-          "id": "o3",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "喵喵",
+            "pinyin": "miāomiāo"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🐱",
+            "label": "kitten"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "嗡嗡",
+            "pinyin": "wēngwēng"
+          },
+          "bottom": {
             "kind": "image",
             "emoji": "🐝",
             "label": "bee"
-          }
+          },
+          "match": true
         },
         {
-          "id": "o4",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "咩咩",
+            "pinyin": "miēmiē"
+          },
+          "bottom": {
             "kind": "image",
-            "emoji": "🦌",
-            "label": "fawn"
-          }
+            "emoji": "🐮",
+            "label": "calf"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "汪汪",
+            "pinyin": "wāngwāng"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🐑",
+            "label": "lamb"
+          },
+          "match": false
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "wordBank",
@@ -710,6 +700,342 @@
         "kind": "text",
         "text": "I am a puppy. I am happy too."
       }
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Lu Yuping",
+        "avatar": "👨"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谁",
+                "pinyin": "shéi",
+                "hint": "who"
+              },
+              {
+                "hanzi": "啊？",
+                "pinyin": "a",
+                "hint": "(softens the sentence)"
+              }
+            ]
+          },
+          "translation": "Who is it?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "我！",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "可以",
+                    "pinyin": "kěyǐ"
+                  },
+                  {
+                    "hanzi": "进来",
+                    "pinyin": "jìnlái"
+                  },
+                  {
+                    "hanzi": "吗？",
+                    "pinyin": "ma"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "好！",
+                    "pinyin": "hǎo"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "进！",
+                "pinyin": "jìn",
+                "hint": "to come in, to enter"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "坐。",
+                "pinyin": "zuò",
+                "hint": "to sit"
+              }
+            ]
+          },
+          "translation": "Come in! Sit down."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢。",
+                    "pinyin": "xièxie"
+                  },
+                  {
+                    "hanzi": "你们",
+                    "pinyin": "nǐmen"
+                  },
+                  {
+                    "hanzi": "家",
+                    "pinyin": "jiā"
+                  },
+                  {
+                    "hanzi": "真",
+                    "pinyin": "zhēn"
+                  },
+                  {
+                    "hanzi": "漂亮！",
+                    "pinyin": "piàoliang"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "对不起。",
+                    "pinyin": "duìbuqǐ"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bù"
+                  },
+                  {
+                    "hanzi": "知道。",
+                    "pinyin": "zhīdào"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谢谢！",
+                "pinyin": "xièxie",
+                "hint": "thank you"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "喝",
+                "pinyin": "hē",
+                "hint": "to drink"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              },
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "家",
+                "pinyin": "jiā",
+                "hint": "home, family"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "茶",
+                "pinyin": "chá",
+                "hint": "tea"
+              },
+              {
+                "hanzi": "和",
+                "pinyin": "hé",
+                "hint": "and"
+              },
+              {
+                "hanzi": "咖啡。",
+                "pinyin": "kāfēi",
+                "hint": "coffee"
+              }
+            ]
+          },
+          "translation": "Thanks! What will you drink? We have tea and coffee."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "喝",
+                    "pinyin": "hē"
+                  },
+                  {
+                    "hanzi": "茶。",
+                    "pinyin": "chá"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "学生。",
+                    "pinyin": "xuésheng"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Ask for tea"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "好。",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "喝",
+                "pinyin": "hē",
+                "hint": "to drink"
+              },
+              {
+                "hanzi": "茶。",
+                "pinyin": "chá",
+                "hint": "tea"
+              }
+            ]
+          },
+          "translation": "OK. Here’s your tea."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢！",
+                    "pinyin": "xièxie"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "Knock knock!"
     },
     {
       "type": "story",

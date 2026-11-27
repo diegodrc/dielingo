@@ -150,6 +150,104 @@
       "answer": "o1"
     },
     {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I was born in the year of the dragon"
+      },
+      "answer": [
+        "我",
+        "属",
+        "龙"
+      ],
+      "distractors": [
+        "马",
+        "是"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "属": "shǔ",
+        "龙": "lóng",
+        "马": "mǎ",
+        "是": "shì"
+      }
+    },
+    {
+      "type": "sortGroups",
+      "instruction": "Dragon or horse? (Dragon: 2000, 2012… Horse: 2002, 2014…)",
+      "groups": [
+        {
+          "id": "dragon",
+          "label": "龙 Dragon",
+          "emoji": "🐉"
+        },
+        {
+          "id": "horse",
+          "label": "马 Horse",
+          "emoji": "🐎"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "text",
+            "text": "born in 1988"
+          },
+          "group": "dragon"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "born in 2000"
+          },
+          "group": "dragon"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "born in 2012"
+          },
+          "group": "dragon"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "born in 1976"
+          },
+          "group": "dragon"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "born in 1990"
+          },
+          "group": "horse"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "born in 2002"
+          },
+          "group": "horse"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "born in 2014"
+          },
+          "group": "horse"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "born in 1966"
+          },
+          "group": "horse"
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
@@ -180,30 +278,6 @@
         }
       ],
       "answer": "o1"
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "I was born in the year of the dragon"
-      },
-      "answer": [
-        "我",
-        "属",
-        "龙"
-      ],
-      "distractors": [
-        "马",
-        "是"
-      ],
-      "pinyin": {
-        "我": "wǒ",
-        "属": "shǔ",
-        "龙": "lóng",
-        "马": "mǎ",
-        "是": "shì"
-      }
     },
     {
       "type": "multipleChoice",
@@ -360,6 +434,77 @@
       "answer": "o1"
     },
     {
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "商人",
+            "pinyin": "shāngrén"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "💼",
+            "label": "businessperson"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "歌手",
+            "pinyin": "gēshǒu"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🎤",
+            "label": "singer"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "足球运动员",
+            "pinyin": "zúqiú yùndòngyuán"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "⚽",
+            "label": "football player"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🧑‍🏫",
+            "label": "teacher"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "医生",
+            "pinyin": "yīshēng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🧑‍⚕️",
+            "label": "doctor"
+          }
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "What do you hear?",
       "prompt": {
@@ -441,6 +586,256 @@
       "word": "商人",
       "pinyin": "shāng rén",
       "meaning": "businessperson"
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Xiaoyun",
+        "avatar": "👧"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "属",
+                "pinyin": "shǔ",
+                "hint": "to be born in the year of"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              }
+            ]
+          },
+          "translation": "What’s your zodiac animal?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "属",
+                    "pinyin": "shǔ"
+                  },
+                  {
+                    "hanzi": "马。",
+                    "pinyin": "mǎ"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "马。",
+                    "pinyin": "mǎ"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "也",
+                "pinyin": "yě",
+                "hint": "also, too"
+              },
+              {
+                "hanzi": "属",
+                "pinyin": "shǔ",
+                "hint": "to be born in the year of"
+              },
+              {
+                "hanzi": "马！",
+                "pinyin": "mǎ",
+                "hint": "horse"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "今年",
+                "pinyin": "jīnnián",
+                "hint": "this year"
+              },
+              {
+                "hanzi": "多大？",
+                "pinyin": "duō dà",
+                "hint": "how old"
+              }
+            ]
+          },
+          "translation": "Me too! How old are you?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "今年",
+                    "pinyin": "jīnnián"
+                  },
+                  {
+                    "hanzi": "二十四",
+                    "pinyin": "èrshísì"
+                  },
+                  {
+                    "hanzi": "岁。",
+                    "pinyin": "suì"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "今年",
+                    "pinyin": "jīnnián"
+                  },
+                  {
+                    "hanzi": "属",
+                    "pinyin": "shǔ"
+                  },
+                  {
+                    "hanzi": "二十四。",
+                    "pinyin": "èrshísì"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "都",
+                "pinyin": "dōu",
+                "hint": "all, both"
+              },
+              {
+                "hanzi": "二十四",
+                "pinyin": "èrshísì",
+                "hint": "twenty-four"
+              },
+              {
+                "hanzi": "岁！",
+                "pinyin": "suì",
+                "hint": "years old"
+              }
+            ]
+          },
+          "translation": "We’re both 24!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "太",
+                    "pinyin": "tài"
+                  },
+                  {
+                    "hanzi": "好",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "了！",
+                    "pinyin": "le"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "客气！",
+                    "pinyin": "kèqi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "Same sign!"
     },
     {
       "type": "typePinyin",

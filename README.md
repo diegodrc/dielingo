@@ -1,7 +1,7 @@
 # Dielingo
 
 Generic, configurable React components for Chinese practice exercises (English → Chinese),
-with one beginner example for each of the 24 exercise types.
+with one beginner example for each of the 29 exercise types.
 
 ```bash
 npm install
@@ -12,7 +12,7 @@ npm run build
 
 - **Lessons** (`#/`): the lesson folders, with upload, download, and your completion history.
   Each folder has its own page (`#/folder/<id>`).
-- **Exercise types** (`#/types`): catalogue of the 24 examples, each with its config object.
+- **Exercise types** (`#/types`): catalogue of the 29 examples, each with its config object.
 
 ## Lessons
 
@@ -86,7 +86,7 @@ and can be reopened with the **?** button in the header.
 
 ## How it works
 
-Every question is a plain object. Ten components cover all 24 exercise types:
+Every question is a plain object. Fifteen components cover all 29 exercise types:
 
 | `type` | Component | Exercises |
 |---|---|---|
@@ -99,6 +99,11 @@ Every question is a plain object. Ten components cover all 24 exercise types:
 | `tones` | `Tones` | 2.6 |
 | `typePinyin` | `TypePinyin` | 2.7 |
 | `fillBlanks` | `FillBlanks` | 4.4 |
+| `memoryCards` | `MemoryCards` | 5.1 (memory game) |
+| `sortGroups` | `SortGroups` | 5.2 |
+| `speedRound` | `SpeedRound` | 5.3 (timed, pass with 80%) |
+| `conversation` | `Conversation` | 5.4 (role-play chat) |
+| `spotMistake` | `SpotMistake` | 5.5 |
 | `story` | `Story` | 6.1 |
 
 What changes between, say, "pick the picture" and "pick the sound" is only the **content**

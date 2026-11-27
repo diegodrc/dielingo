@@ -99,58 +99,100 @@
         {
           "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "三百零二"
+            "kind": "hanzi",
+            "hanzi": "三百零二"
           }
         },
         {
           "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "三百二"
+            "kind": "hanzi",
+            "hanzi": "三百二"
           }
         },
         {
           "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "三零二"
+            "kind": "hanzi",
+            "hanzi": "三零二"
           }
         }
       ],
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "What is 四百一（十）?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Does it need a 零 when you say it?",
+      "groups": [
         {
-          "id": "o1",
+          "id": "ling",
+          "label": "Needs 零",
+          "emoji": "0️⃣"
+        },
+        {
+          "id": "no",
+          "label": "No 零",
+          "emoji": "🚫"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "text",
+            "text": "302"
+          },
+          "group": "ling"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "3001"
+          },
+          "group": "ling"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "1005"
+          },
+          "group": "ling"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "105"
+          },
+          "group": "ling"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "548"
+          },
+          "group": "no"
+        },
+        {
           "content": {
             "kind": "text",
             "text": "410"
-          }
+          },
+          "group": "no"
         },
         {
-          "id": "o2",
           "content": {
             "kind": "text",
-            "text": "401"
-          }
+            "text": "2000"
+          },
+          "group": "no"
         },
         {
-          "id": "o3",
           "content": {
             "kind": "text",
-            "text": "400"
-          }
+            "text": "250"
+          },
+          "group": "no"
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -163,86 +205,22 @@
         {
           "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "五百四十八"
+            "kind": "hanzi",
+            "hanzi": "五百四十八"
           }
         },
         {
           "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "五四八"
+            "kind": "hanzi",
+            "hanzi": "五四八"
           }
         },
         {
           "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "五百八十四"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say 3001?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "三千零一"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "三千零零一"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "三千一"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Several zeros in a row: how many times do you say 零?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Only once"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Once for each zero"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Never"
+            "kind": "hanzi",
+            "hanzi": "五百八十四"
           }
         }
       ],
@@ -287,32 +265,98 @@
       "instruction": "Choose the right answer",
       "prompt": {
         "kind": "text",
-        "text": "How do you say 5254?"
+        "text": "How do you say 3001?"
       },
       "options": [
         {
           "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "五千两百五十四"
+            "kind": "hanzi",
+            "hanzi": "三千零一"
           }
         },
         {
           "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "五千五百二十四"
+            "kind": "hanzi",
+            "hanzi": "三千零零一"
           }
         },
         {
           "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "五千零五十四"
+            "kind": "hanzi",
+            "hanzi": "三千一"
           }
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "百",
+            "pinyin": "bǎi"
+          },
+          "right": {
+            "kind": "text",
+            "text": "hundred"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "千",
+            "pinyin": "qiān"
+          },
+          "right": {
+            "kind": "text",
+            "text": "thousand"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "万",
+            "pinyin": "wàn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "ten thousand"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "亿",
+            "pinyin": "yì"
+          },
+          "right": {
+            "kind": "text",
+            "text": "hundred million"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "零",
+            "pinyin": "líng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "zero"
+          }
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -357,86 +401,22 @@
         {
           "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "一万"
+            "kind": "hanzi",
+            "hanzi": "一万"
           }
         },
         {
           "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "十千"
+            "kind": "hanzi",
+            "hanzi": "十千"
           }
         },
         {
           "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "一千"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say 1,000,000 (one million)?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "一百万"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "一千万"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "十万"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "What is 一亿?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "100 million"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "1 million"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "1 billion"
+            "kind": "hanzi",
+            "hanzi": "一千"
           }
         }
       ],
@@ -483,11 +463,145 @@
       "layout": "grid"
     },
     {
+      "type": "speedRound",
+      "instruction": "Is this the right number?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一百"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "100"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一千"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "10,000"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一万"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "10,000"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "两百"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "2,000"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "三百零二"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "302"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "五千"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "500"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一百万"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "1,000,000"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一亿"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "1,000,000"
+          },
+          "match": false
+        }
+      ]
+    },
+    {
       "type": "tones",
       "instruction": "Choose the tone of each syllable",
       "word": "两百",
       "pinyin": "liǎng bǎi",
       "meaning": "two hundred"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say 1,000,000 (one million)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "一百万"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "一千万"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "十万"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "千",
+      "pinyin": "qiān",
+      "meaning": "thousand",
+      "guide": "full"
     },
     {
       "type": "typePinyin",
@@ -500,14 +614,6 @@
       "acceptedAnswers": [
         "yīwàn"
       ]
-    },
-    {
-      "type": "strokeDraw",
-      "instruction": "Trace the character",
-      "character": "千",
-      "pinyin": "qiān",
-      "meaning": "thousand",
-      "guide": "full"
     },
     {
       "type": "strokeDraw",

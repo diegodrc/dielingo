@@ -57,6 +57,51 @@
       ]
     },
     {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "二",
+        "pinyin": "èr",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "✌️",
+            "label": "two"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "☝️",
+            "label": "one"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "✋",
+            "label": "five"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "👍",
+            "label": "good"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -111,9 +156,48 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Match the characters to their pinyin",
-      "tapToSpeak": false,
+      "type": "multipleChoice",
+      "instruction": "Which number do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "四"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "四"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "十"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "七"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "一"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find each character’s pinyin",
       "pairs": [
         {
           "id": "p1",
@@ -158,93 +242,160 @@
             "kind": "text",
             "text": "liù"
           }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "八"
+          },
+          "right": {
+            "kind": "text",
+            "text": "bā"
+          }
         }
-      ]
+      ],
+      "tapToSpeak": false
     },
     {
       "type": "multipleChoice",
-      "instruction": "Select the correct image",
+      "instruction": "Choose the right answer",
       "prompt": {
-        "kind": "hanzi",
-        "hanzi": "二",
-        "pinyin": "èr",
-        "speak": true
+        "kind": "text",
+        "text": "How do you make 11 to 19?"
       },
       "options": [
         {
           "id": "o1",
           "content": {
-            "kind": "image",
-            "emoji": "✌️",
-            "label": "two"
+            "kind": "text",
+            "text": "十 + number: 十一, 十二…"
           }
         },
         {
           "id": "o2",
           "content": {
-            "kind": "image",
-            "emoji": "☝️",
-            "label": "one"
+            "kind": "text",
+            "text": "Number + 十: 一十, 二十…"
           }
         },
         {
           "id": "o3",
           "content": {
-            "kind": "image",
-            "emoji": "✋",
-            "label": "five"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "👍",
-            "label": "good"
+            "kind": "text",
+            "text": "Number + 一: 一一, 二一…"
           }
         }
       ],
       "answer": "o1"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Read the number: less than 50, or 50 and more?",
+      "groups": [
+        {
+          "id": "small",
+          "label": "Less than 50",
+          "emoji": "🔽"
+        },
+        {
+          "id": "big",
+          "label": "50 or more",
+          "emoji": "🔼"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "十五"
+          },
+          "group": "small"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "五十"
+          },
+          "group": "big"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "四十四"
+          },
+          "group": "small"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "七十五"
+          },
+          "group": "big"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "九十九"
+          },
+          "group": "big"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "十四"
+          },
+          "group": "small"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "二十"
+          },
+          "group": "small"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "八十"
+          },
+          "group": "big"
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
-      "instruction": "Which number do you hear?",
+      "instruction": "What does this mean?",
       "prompt": {
-        "kind": "audio",
-        "speak": "四"
+        "kind": "hanzi",
+        "hanzi": "七十五",
+        "pinyin": "qīshíwǔ",
+        "speak": true
       },
       "options": [
         {
           "id": "o1",
           "content": {
-            "kind": "hanzi",
-            "hanzi": "四"
+            "kind": "text",
+            "text": "75"
           }
         },
         {
           "id": "o2",
           "content": {
-            "kind": "hanzi",
-            "hanzi": "十"
+            "kind": "text",
+            "text": "57"
           }
         },
         {
           "id": "o3",
           "content": {
-            "kind": "hanzi",
-            "hanzi": "七"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "一"
+            "kind": "text",
+            "text": "15"
           }
         }
       ],
-      "answer": "o1",
-      "layout": "grid"
+      "answer": "o1"
     },
     {
       "type": "multipleChoice",
@@ -287,166 +438,98 @@
       "layout": "grid"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you make 11 to 19?"
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Is this the right number?",
+      "items": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "十 + number: 十一, 十二…"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Number + 十: 一十, 二十…"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Number + 一: 一一, 二一…"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you write 15?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "十五"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "五十"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "一五"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you write 84?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "八十四"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "八四十"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "四十八"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "What does this mean?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "七十五",
-        "pinyin": "qīshíwǔ",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "75"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "57"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "十五"
+          },
+          "bottom": {
             "kind": "text",
             "text": "15"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "What is 三十二?"
-      },
-      "options": [
+          },
+          "match": true
+        },
         {
-          "id": "o1",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "五十"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "15"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "三十二"
+          },
+          "bottom": {
             "kind": "text",
             "text": "32"
-          }
+          },
+          "match": true
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "二十三"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "23"
-          }
+            "text": "32"
+          },
+          "match": false
         },
         {
-          "id": "o3",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "九十九"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "302"
-          }
+            "text": "99"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "四十四"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "14"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "七十五"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "75"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "十四"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "40"
+          },
+          "match": false
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "tones",
@@ -465,6 +548,14 @@
       "answer": "jiǔshíjiǔ"
     },
     {
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "三",
+      "pinyin": "sān",
+      "meaning": "three",
+      "guide": "full"
+    },
+    {
       "type": "typePinyin",
       "instruction": "Type what you hear in pinyin",
       "prompt": {
@@ -473,14 +564,6 @@
         "slow": true
       },
       "answer": "sìshísì"
-    },
-    {
-      "type": "strokeDraw",
-      "instruction": "Trace the character",
-      "character": "三",
-      "pinyin": "sān",
-      "meaning": "three",
-      "guide": "full"
     },
     {
       "type": "strokeDraw",

@@ -282,6 +282,77 @@
       "answer": "o1"
     },
     {
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "医生",
+            "pinyin": "yīshēng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🧑‍⚕️",
+            "label": "doctor"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "律师",
+            "pinyin": "lǜshī"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🧑‍⚖️",
+            "label": "lawyer"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "工程师",
+            "pinyin": "gōngchéngshī"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "👷",
+            "label": "engineer"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "经理",
+            "pinyin": "jīnglǐ"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "💼",
+            "label": "manager"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🧑‍🏫",
+            "label": "teacher"
+          }
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the best reply",
       "prompt": {
@@ -396,85 +467,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the best reply",
-      "prompt": {
-        "kind": "sentence",
-        "tokens": [
-          {
-            "hanzi": "你",
-            "pinyin": "nǐ",
-            "hint": "you"
-          },
-          {
-            "hanzi": "女儿",
-            "pinyin": "nǚ'ér",
-            "hint": "daughter"
-          },
-          {
-            "hanzi": "今年",
-            "pinyin": "jīnnián",
-            "hint": "this year"
-          },
-          {
-            "hanzi": "几",
-            "pinyin": "jǐ",
-            "hint": "how many"
-          },
-          {
-            "hanzi": "岁？",
-            "pinyin": "suì",
-            "hint": "years old"
-          }
-        ],
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "五",
-                "pinyin": "wǔ",
-                "hint": "five"
-              },
-              {
-                "hanzi": "岁。",
-                "pinyin": "suì",
-                "hint": "years old"
-              }
-            ]
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "她",
-                "pinyin": "tā",
-                "hint": "she, her"
-              },
-              {
-                "hanzi": "是",
-                "pinyin": "shì",
-                "hint": "to be"
-              },
-              {
-                "hanzi": "老师。",
-                "pinyin": "lǎoshī",
-                "hint": "teacher"
-              }
-            ]
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "wordBank",
       "instruction": "Write what you hear in English",
       "prompt": {
@@ -494,6 +486,45 @@
         "doctor",
         "your"
       ]
+    },
+    {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "这",
+            "pinyin": "zhè"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "ge"
+          },
+          {
+            "hanzi": "照片",
+            "pinyin": "zhàopiàn"
+          },
+          {
+            "hanzi": "真",
+            "pinyin": "zhēn"
+          },
+          {
+            "hanzi": "漂亮",
+            "pinyin": "piàoliang"
+          },
+          {
+            "hanzi": "！"
+          }
+        ]
+      },
+      "wrong": "个",
+      "fix": "张",
+      "prompt": {
+        "kind": "text",
+        "text": "This photo is really beautiful!"
+      },
+      "explanation": "Photos are flat things, so the measure word is 张."
     },
     {
       "type": "tones",
@@ -951,6 +982,80 @@
       ]
     },
     {
+      "type": "sortGroups",
+      "instruction": "Measure word: 张 or 只?",
+      "groups": [
+        {
+          "id": "zhang",
+          "label": "张 flat things",
+          "emoji": "📄"
+        },
+        {
+          "id": "zhi",
+          "label": "只 animals",
+          "emoji": "🐾"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "照片"
+          },
+          "group": "zhang"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "纸"
+          },
+          "group": "zhang"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "床"
+          },
+          "group": "zhang"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "桌子"
+          },
+          "group": "zhang"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "小狗"
+          },
+          "group": "zhi"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "小猫"
+          },
+          "group": "zhi"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "鸡"
+          },
+          "group": "zhi"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "羊"
+          },
+          "group": "zhi"
+        }
+      ]
+    },
+    {
       "type": "story",
       "instruction": "Read and listen",
       "title": "Lu Yuping’s daughter",
@@ -1263,51 +1368,329 @@
       ]
     },
     {
-      "type": "wordBank",
-      "instruction": "Write this in English",
-      "prompt": {
-        "kind": "sentence",
-        "tokens": [
-          {
-            "hanzi": "中国",
-            "pinyin": "Zhōngguó",
-            "hint": "China"
-          },
-          {
-            "hanzi": "的",
-            "pinyin": "de",
-            "hint": "('s, of)"
-          },
-          {
-            "hanzi": "孩子",
-            "pinyin": "háizi",
-            "hint": "child"
-          },
-          {
-            "hanzi": "真",
-            "pinyin": "zhēn",
-            "hint": "really"
-          },
-          {
-            "hanzi": "忙！",
-            "pinyin": "máng",
-            "hint": "busy"
-          }
-        ],
-        "speak": true
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Lin Na",
+        "avatar": "👩"
       },
-      "answer": [
-        "Chinese",
-        "children",
-        "are",
-        "really",
-        "busy"
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "你们",
+                "pinyin": "nǐmen",
+                "hint": "you (plural)"
+              },
+              {
+                "hanzi": "家",
+                "pinyin": "jiā",
+                "hint": "home, family"
+              },
+              {
+                "hanzi": "的",
+                "pinyin": "de",
+                "hint": "('s, of)"
+              },
+              {
+                "hanzi": "照片",
+                "pinyin": "zhàopiàn",
+                "hint": "photo"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Is this your family photo?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "是。",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "我们",
+                    "pinyin": "wǒmen"
+                  },
+                  {
+                    "hanzi": "家",
+                    "pinyin": "jiā"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "四",
+                    "pinyin": "sì"
+                  },
+                  {
+                    "hanzi": "口",
+                    "pinyin": "kǒu"
+                  },
+                  {
+                    "hanzi": "人。",
+                    "pinyin": "rén"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "是。",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "我们",
+                    "pinyin": "wǒmen"
+                  },
+                  {
+                    "hanzi": "家",
+                    "pinyin": "jiā"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "四",
+                    "pinyin": "sì"
+                  },
+                  {
+                    "hanzi": "个",
+                    "pinyin": "ge"
+                  },
+                  {
+                    "hanzi": "照片。",
+                    "pinyin": "zhàopiàn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "爸爸",
+                "pinyin": "bàba",
+                "hint": "dad"
+              },
+              {
+                "hanzi": "做",
+                "pinyin": "zuò",
+                "hint": "to do, to make"
+              },
+              {
+                "hanzi": "什么",
+                "pinyin": "shénme",
+                "hint": "what"
+              },
+              {
+                "hanzi": "工作？",
+                "pinyin": "gōngzuò",
+                "hint": "job; to work"
+              }
+            ]
+          },
+          "translation": "What does your dad do?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "爸爸",
+                    "pinyin": "bàba"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "医生。",
+                    "pinyin": "yīshēng"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "爸爸",
+                    "pinyin": "bàba"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "照片。",
+                    "pinyin": "zhàopiàn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "弟弟",
+                "pinyin": "dìdi",
+                "hint": "younger brother"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Is this your younger brother?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "是，",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "这",
+                    "pinyin": "zhè"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "哥哥。",
+                    "pinyin": "gēge"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bù"
+                  },
+                  {
+                    "hanzi": "有，",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "这",
+                    "pinyin": "zhè"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "哥哥。",
+                    "pinyin": "gēge"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
       ],
-      "distractors": [
-        "very",
-        "happy",
-        "China"
-      ]
+      "title": "Your family photo"
     },
     {
       "type": "wordBank",
@@ -1445,21 +1828,6 @@
         "kind": "text",
         "text": "There are five of us in total: dad, mom, my older brother and me, and also John."
       }
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Put the conversation in order",
-      "prompt": {
-        "kind": "text",
-        "text": "Talking about a family photo"
-      },
-      "layout": "lines",
-      "answer": [
-        "你们家有几口人？",
-        "我们家有四口人。",
-        "这是你弟弟吗？",
-        "这不是我弟弟，这是我哥哥。"
-      ]
     }
   ]
 }

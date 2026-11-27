@@ -98,100 +98,69 @@
       ]
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which question do you ask a child (under 10)?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Which question would you ask them?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "你今年几岁？"
-          }
+          "id": "ji",
+          "label": "你今年几岁？",
+          "emoji": "🧒"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "您高寿？"
-          }
+          "id": "duo",
+          "label": "你今年多大？",
+          "emoji": "🧑"
         },
         {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "您多大年纪了？"
-          }
+          "id": "old",
+          "label": "您多大年纪了？",
+          "emoji": "👵"
         }
       ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which question do you ask an adult your age?"
-      },
-      "options": [
+      "items": [
         {
-          "id": "o1",
           "content": {
             "kind": "text",
-            "text": "你今年多大？"
-          }
+            "text": "🧒 a 6-year-old"
+          },
+          "group": "ji"
         },
         {
-          "id": "o2",
           "content": {
             "kind": "text",
-            "text": "你今年几岁？"
-          }
+            "text": "👧 a 9-year-old girl"
+          },
+          "group": "ji"
         },
         {
-          "id": "o3",
           "content": {
             "kind": "text",
-            "text": "您高寿？"
-          }
+            "text": "🧑 a classmate (20)"
+          },
+          "group": "duo"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "👩 a colleague (35)"
+          },
+          "group": "duo"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "👴 grandpa (75)"
+          },
+          "group": "old"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "👵 a grandma (90)"
+          },
+          "group": "old"
         }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which question is for a very old person (80–100)?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "您高寿？"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "你今年几岁？"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "你今年多大？"
-          }
-        }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -310,62 +279,38 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Which sentence is correct?",
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "二十五",
-                "pinyin": "èrshíwǔ",
-                "hint": "twenty-five"
-              },
-              {
-                "hanzi": "岁。",
-                "pinyin": "suì",
-                "hint": "years old"
-              }
-            ]
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "爷爷",
+            "pinyin": "yéye"
+          },
+          {
+            "hanzi": "，"
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "高寿",
+            "pinyin": "gāoshòu"
+          },
+          {
+            "hanzi": "？"
           }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "是",
-                "pinyin": "shì",
-                "hint": "to be"
-              },
-              {
-                "hanzi": "二十五",
-                "pinyin": "èrshíwǔ",
-                "hint": "twenty-five"
-              },
-              {
-                "hanzi": "岁。",
-                "pinyin": "suì",
-                "hint": "years old"
-              }
-            ]
-          }
-        }
-      ],
-      "answer": "o1"
+        ]
+      },
+      "wrong": "你",
+      "fix": "您",
+      "prompt": {
+        "kind": "text",
+        "text": "Grandpa, how old are you?"
+      },
+      "explanation": "高寿 is very polite, so it goes with the polite 您."
     },
     {
       "type": "wordBank",
@@ -447,6 +392,84 @@
       "answer": "o1"
     },
     {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "几",
+            "pinyin": "jǐ"
+          },
+          "right": {
+            "kind": "text",
+            "text": "how many"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "多大",
+            "pinyin": "duō dà"
+          },
+          "right": {
+            "kind": "text",
+            "text": "how old"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "岁",
+            "pinyin": "suì"
+          },
+          "right": {
+            "kind": "text",
+            "text": "years old"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "今年",
+            "pinyin": "jīnnián"
+          },
+          "right": {
+            "kind": "text",
+            "text": "this year"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "年纪",
+            "pinyin": "niánjì"
+          },
+          "right": {
+            "kind": "text",
+            "text": "age"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "高寿",
+            "pinyin": "gāoshòu"
+          },
+          "right": {
+            "kind": "text",
+            "text": "(polite) age of an elderly person"
+          }
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Tap what you hear",
       "prompt": {
@@ -515,6 +538,100 @@
       ]
     },
     {
+      "type": "speedRound",
+      "instruction": "Is this the right age?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "五岁"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "5 years old"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "十二岁"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "20 years old"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "二十五岁"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "25 years old"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "七十岁"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "17 years old"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "八十岁"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "80 years old"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "六岁"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "9 years old"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "三十八岁"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "38 years old"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "六十二岁"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "26 years old"
+          },
+          "match": false
+        }
+      ]
+    },
+    {
       "type": "tones",
       "instruction": "Choose the tone of each syllable",
       "word": "多大",
@@ -531,82 +648,32 @@
       "answer": "jīnnián"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Complete the chat",
-      "prompt": {
-        "kind": "chat",
-        "lines": [
-          {
-            "speaker": "Grandma",
-            "avatar": "👵",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "你",
-                  "pinyin": "nǐ",
-                  "hint": "you"
-                },
-                {
-                  "hanzi": "今年",
-                  "pinyin": "jīnnián",
-                  "hint": "this year"
-                },
-                {
-                  "hanzi": "几",
-                  "pinyin": "jǐ",
-                  "hint": "how many"
-                },
-                {
-                  "hanzi": "岁？",
-                  "pinyin": "suì",
-                  "hint": "years old"
-                }
-              ]
-            }
-          },
-          {
-            "speaker": "Child",
-            "avatar": "👧",
-            "side": "right",
-            "blank": true
-          },
-          {
-            "speaker": "Grandma",
-            "avatar": "👵",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "你",
-                  "pinyin": "nǐ",
-                  "hint": "you"
-                },
-                {
-                  "hanzi": "真",
-                  "pinyin": "zhēn",
-                  "hint": "really"
-                },
-                {
-                  "hanzi": "好！",
-                  "pinyin": "hǎo",
-                  "hint": "good, well"
-                }
-              ]
-            }
-          }
-        ]
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Grandma",
+        "avatar": "👵"
       },
-      "options": [
+      "steps": [
         {
-          "id": "o1",
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
               {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
               },
               {
                 "hanzi": "今年",
@@ -614,20 +681,154 @@
                 "hint": "this year"
               },
               {
-                "hanzi": "六",
-                "pinyin": "liù",
-                "hint": "six"
+                "hanzi": "几",
+                "pinyin": "jǐ",
+                "hint": "how many"
               },
               {
-                "hanzi": "岁。",
+                "hanzi": "岁？",
                 "pinyin": "suì",
                 "hint": "years old"
               }
             ]
-          }
+          },
+          "translation": "Hello! How old are you?"
         },
         {
-          "id": "o2",
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "今年",
+                    "pinyin": "jīnnián"
+                  },
+                  {
+                    "hanzi": "六",
+                    "pinyin": "liù"
+                  },
+                  {
+                    "hanzi": "岁。",
+                    "pinyin": "suì"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "今年",
+                    "pinyin": "jīnnián"
+                  },
+                  {
+                    "hanzi": "多大？",
+                    "pinyin": "duō dà"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "真",
+                "pinyin": "zhēn",
+                "hint": "really"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              }
+            ]
+          },
+          "translation": "You’re such a good kid!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "奶奶，",
+                    "pinyin": "nǎinai"
+                  },
+                  {
+                    "hanzi": "您",
+                    "pinyin": "nín"
+                  },
+                  {
+                    "hanzi": "多大",
+                    "pinyin": "duō dà"
+                  },
+                  {
+                    "hanzi": "年纪",
+                    "pinyin": "niánjì"
+                  },
+                  {
+                    "hanzi": "了？",
+                    "pinyin": "le"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "奶奶，",
+                    "pinyin": "nǎinai"
+                  },
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "几",
+                    "pinyin": "jǐ"
+                  },
+                  {
+                    "hanzi": "岁？",
+                    "pinyin": "suì"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Ask Grandma (politely) how old she is"
+        },
+        {
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
@@ -642,33 +843,30 @@
                 "hint": "this year"
               },
               {
-                "hanzi": "多大？",
-                "pinyin": "duō dà",
-                "hint": "how old"
-              }
-            ]
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "您",
-                "pinyin": "nín",
-                "hint": "you (polite)"
+                "hanzi": "八十",
+                "pinyin": "bāshí",
+                "hint": "eighty"
               },
               {
-                "hanzi": "高寿？",
-                "pinyin": "gāoshòu",
-                "hint": "(polite) age of an elderly person"
+                "hanzi": "岁",
+                "pinyin": "suì",
+                "hint": "years old"
+              },
+              {
+                "hanzi": "了。",
+                "pinyin": "le",
+                "hint": "(change: now)"
               }
             ]
-          }
+          },
+          "translation": "I’m eighty this year."
         }
       ],
-      "answer": "o1"
+      "title": "Visiting Grandma",
+      "me": {
+        "name": "Child",
+        "avatar": "👧"
+      }
     },
     {
       "type": "story",

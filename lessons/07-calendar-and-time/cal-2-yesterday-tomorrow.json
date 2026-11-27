@@ -184,36 +184,86 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "It is 2026. What is 2028?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Past or future?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "后年 hòunián"
-          }
+          "id": "past",
+          "label": "Past",
+          "emoji": "⏪"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "明年 míngnián"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "前年 qiánnián"
-          }
+          "id": "future",
+          "label": "Future",
+          "emoji": "⏩"
         }
       ],
-      "answer": "o1"
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "昨天",
+            "pinyin": "zuótiān"
+          },
+          "group": "past"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "前天",
+            "pinyin": "qiántiān"
+          },
+          "group": "past"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "去年",
+            "pinyin": "qùnián"
+          },
+          "group": "past"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "上个月",
+            "pinyin": "shàng ge yuè"
+          },
+          "group": "past"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "明天",
+            "pinyin": "míngtiān"
+          },
+          "group": "future"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "后天",
+            "pinyin": "hòutiān"
+          },
+          "group": "future"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "明年",
+            "pinyin": "míngnián"
+          },
+          "group": "future"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "下个星期",
+            "pinyin": "xià ge xīngqī"
+          },
+          "group": "future"
+        }
+      ]
     },
     {
       "type": "matchPairs",
@@ -302,103 +352,75 @@
       "answer": "o1"
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "early morning"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "早上",
             "pinyin": "zǎoshang"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "morning"
           },
           "right": {
-            "kind": "hanzi",
-            "hanzi": "上午",
-            "pinyin": "shàngwǔ"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "noon"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "中午",
-            "pinyin": "zhōngwǔ"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "afternoon"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "下午",
-            "pinyin": "xiàwǔ"
-          }
-        }
-      ]
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "晚上",
-        "pinyin": "wǎnshang",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🌙",
-            "label": "evening"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
             "kind": "image",
             "emoji": "🌅",
             "label": "early morning"
           }
         },
         {
-          "id": "o3",
-          "content": {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "上午",
+            "pinyin": "shàngwǔ"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🕘",
+            "label": "morning"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "中午",
+            "pinyin": "zhōngwǔ"
+          },
+          "right": {
             "kind": "image",
             "emoji": "☀️",
             "label": "noon"
           }
         },
         {
-          "id": "o4",
-          "content": {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "下午",
+            "pinyin": "xiàwǔ"
+          },
+          "right": {
             "kind": "image",
             "emoji": "🌇",
             "label": "afternoon"
           }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "晚上",
+            "pinyin": "wǎnshang"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🌙",
+            "label": "evening"
+          }
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -446,6 +468,108 @@
       "word": "明天",
       "pinyin": "míng tiān",
       "meaning": "tomorrow"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "昨天",
+            "pinyin": "zuótiān"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "yesterday"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "今天",
+            "pinyin": "jīntiān"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "tomorrow"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "明天",
+            "pinyin": "míngtiān"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "tomorrow"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "后天",
+            "pinyin": "hòutiān"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "yesterday"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "去年",
+            "pinyin": "qùnián"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "last year"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "明年",
+            "pinyin": "míngnián"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "last year"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "上午",
+            "pinyin": "shàngwǔ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "today"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "下午",
+            "pinyin": "xiàwǔ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "afternoon"
+          },
+          "match": true
+        }
+      ]
     },
     {
       "type": "typePinyin",
@@ -500,6 +624,293 @@
         "kind": "text",
         "text": "Today is Monday, tomorrow is Tuesday."
       }
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Lin Na",
+        "avatar": "👩"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "明天",
+                "pinyin": "míngtiān",
+                "hint": "tomorrow"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "汉语课",
+                "pinyin": "Hànyǔ kè",
+                "hint": "Chinese class"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Do you have Chinese class tomorrow?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "有。",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "明天",
+                    "pinyin": "míngtiān"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "汉语课。",
+                    "pinyin": "Hànyǔ kè"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "有。",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "昨天",
+                    "pinyin": "zuótiān"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "汉语课。",
+                    "pinyin": "Hànyǔ kè"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "后天",
+                "pinyin": "hòutiān",
+                "hint": "the day after tomorrow"
+              },
+              {
+                "hanzi": "呢？",
+                "pinyin": "ne",
+                "hint": "and …? (asks back)"
+              }
+            ]
+          },
+          "translation": "And the day after tomorrow?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "后天",
+                    "pinyin": "hòutiān"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "没有",
+                    "pinyin": "méiyǒu"
+                  },
+                  {
+                    "hanzi": "课。",
+                    "pinyin": "kè"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "后天",
+                    "pinyin": "hòutiān"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bù"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "课。",
+                    "pinyin": "kè"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "太",
+                "pinyin": "tài",
+                "hint": "too, extremely"
+              },
+              {
+                "hanzi": "好",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "了！",
+                "pinyin": "le",
+                "hint": "(change: now)"
+              },
+              {
+                "hanzi": "后天",
+                "pinyin": "hòutiān",
+                "hint": "the day after tomorrow"
+              },
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "去",
+                "pinyin": "qù",
+                "hint": "to go"
+              },
+              {
+                "hanzi": "故宫",
+                "pinyin": "Gùgōng",
+                "hint": "the Forbidden City"
+              },
+              {
+                "hanzi": "吧！",
+                "pinyin": "ba",
+                "hint": "(suggestion: let's …)"
+              }
+            ]
+          },
+          "translation": "Great! Let’s go to the Forbidden City the day after tomorrow!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "好",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "啊！",
+                    "pinyin": "a"
+                  },
+                  {
+                    "hanzi": "后天",
+                    "pinyin": "hòutiān"
+                  },
+                  {
+                    "hanzi": "见！",
+                    "pinyin": "jiàn"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "好",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "啊！",
+                    "pinyin": "a"
+                  },
+                  {
+                    "hanzi": "昨天",
+                    "pinyin": "zuótiān"
+                  },
+                  {
+                    "hanzi": "见！",
+                    "pinyin": "jiàn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "Making plans"
     },
     {
       "type": "wordBank",

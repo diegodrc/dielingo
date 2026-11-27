@@ -48,96 +48,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "请坐",
-        "pinyin": "qǐng zuò",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🪑",
-            "label": "sit"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🚪",
-            "label": "come in"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🙏",
-            "label": "thank you"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "👋",
-            "label": "hello"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "谢谢",
-        "pinyin": "xièxie",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🙏",
-            "label": "thank you"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🚪",
-            "label": "come in"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🪑",
-            "label": "sit"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "👋",
-            "label": "hello"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -204,8 +114,53 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "请坐",
+        "pinyin": "qǐng zuò",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🪑",
+            "label": "sit"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🚪",
+            "label": "come in"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🙏",
+            "label": "thank you"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "👋",
+            "label": "hello"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
       "pairs": [
         {
           "id": "p1",
@@ -271,6 +226,51 @@
     },
     {
       "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "谢谢",
+        "pinyin": "xièxie",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🙏",
+            "label": "thank you"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🚪",
+            "label": "come in"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🪑",
+            "label": "sit"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "👋",
+            "label": "hello"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
       "instruction": "What do you hear?",
       "prompt": {
         "kind": "audio",
@@ -315,6 +315,84 @@
       "word": "请进",
       "pinyin": "qǐng jìn",
       "meaning": "please come in"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "请进",
+            "pinyin": "qǐng jìn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "please come in"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "请坐",
+            "pinyin": "qǐng zuò"
+          },
+          "right": {
+            "kind": "text",
+            "text": "please sit down"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          "right": {
+            "kind": "text",
+            "text": "to be at, to be in"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          "right": {
+            "kind": "text",
+            "text": "we, us"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "你们",
+            "pinyin": "nǐmen"
+          },
+          "right": {
+            "kind": "text",
+            "text": "you (plural)"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "他们",
+            "pinyin": "tāmen"
+          },
+          "right": {
+            "kind": "text",
+            "text": "they"
+          }
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -382,31 +460,6 @@
       }
     },
     {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "Please come in, please sit down."
-      },
-      "answer": [
-        "请",
-        "进",
-        "请",
-        "坐"
-      ],
-      "distractors": [
-        "谢谢",
-        "在"
-      ],
-      "pinyin": {
-        "请": "qǐng",
-        "进": "jìn",
-        "坐": "zuò",
-        "谢谢": "xièxie",
-        "在": "zài"
-      }
-    },
-    {
       "type": "fillBlanks",
       "instruction": "Fill in the blanks",
       "prompt": {
@@ -468,27 +521,24 @@
       "instruction": "Write this in Chinese",
       "prompt": {
         "kind": "text",
-        "text": "We are all very well."
+        "text": "Please come in, please sit down."
       },
       "answer": [
-        "我们",
-        "都",
-        "很",
-        "好"
+        "请",
+        "进",
+        "请",
+        "坐"
       ],
       "distractors": [
-        "也",
-        "他们",
-        "不"
+        "谢谢",
+        "在"
       ],
       "pinyin": {
-        "我们": "wǒmen",
-        "都": "dōu",
-        "很": "hěn",
-        "好": "hǎo",
-        "也": "yě",
-        "他们": "tāmen",
-        "不": "bù"
+        "请": "qǐng",
+        "进": "jìn",
+        "坐": "zuò",
+        "谢谢": "xièxie",
+        "在": "zài"
       }
     },
     {
@@ -545,6 +595,136 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "We are all very well."
+      },
+      "answer": [
+        "我们",
+        "都",
+        "很",
+        "好"
+      ],
+      "distractors": [
+        "也",
+        "他们",
+        "不"
+      ],
+      "pinyin": {
+        "我们": "wǒmen",
+        "都": "dōu",
+        "很": "hěn",
+        "好": "hǎo",
+        "也": "yě",
+        "他们": "tāmen",
+        "不": "bù"
+      }
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to be at, to be in"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "坐",
+            "pinyin": "zuò"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "they"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "请",
+            "pinyin": "qǐng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "please"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "进",
+            "pinyin": "jìn"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "they"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "we, us"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "你们",
+            "pinyin": "nǐmen"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to come in, to enter"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "他们",
+            "pinyin": "tāmen"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to sit"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "都",
+            "pinyin": "dōu"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "all, both"
+          },
+          "match": true
+        }
+      ]
     },
     {
       "type": "wordBank",
@@ -901,156 +1081,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Complete the chat",
-      "prompt": {
-        "kind": "chat",
-        "lines": [
-          {
-            "speaker": "Song Hua",
-            "avatar": "👨",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "你们",
-                  "pinyin": "nǐmen",
-                  "hint": "you (plural)"
-                },
-                {
-                  "hanzi": "最近",
-                  "pinyin": "zuìjìn",
-                  "hint": "recently, lately"
-                },
-                {
-                  "hanzi": "怎么样？",
-                  "pinyin": "zěnmeyàng",
-                  "hint": "how (is it going)?"
-                }
-              ]
-            }
-          },
-          {
-            "speaker": "Lin Na",
-            "avatar": "👩",
-            "side": "right",
-            "blank": true
-          },
-          {
-            "speaker": "Song Hua",
-            "avatar": "👨",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "我",
-                  "pinyin": "wǒ",
-                  "hint": "I, me"
-                },
-                {
-                  "hanzi": "也",
-                  "pinyin": "yě",
-                  "hint": "also, too"
-                },
-                {
-                  "hanzi": "很",
-                  "pinyin": "hěn",
-                  "hint": "very"
-                },
-                {
-                  "hanzi": "好。",
-                  "pinyin": "hǎo",
-                  "hint": "good, well"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我们",
-                "pinyin": "wǒmen",
-                "hint": "we, us"
-              },
-              {
-                "hanzi": "都",
-                "pinyin": "dōu",
-                "hint": "all, both"
-              },
-              {
-                "hanzi": "很",
-                "pinyin": "hěn",
-                "hint": "very"
-              },
-              {
-                "hanzi": "好。",
-                "pinyin": "hǎo",
-                "hint": "good, well"
-              },
-              {
-                "hanzi": "你",
-                "pinyin": "nǐ",
-                "hint": "you"
-              },
-              {
-                "hanzi": "呢？",
-                "pinyin": "ne",
-                "hint": "(and …? follow-up question)"
-              }
-            ]
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我们",
-                "pinyin": "wǒmen",
-                "hint": "we, us"
-              },
-              {
-                "hanzi": "叫",
-                "pinyin": "jiào",
-                "hint": "to be called"
-              },
-              {
-                "hanzi": "林娜。",
-                "pinyin": "Lín Nà",
-                "hint": "(name) Lin Na"
-              }
-            ]
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "请",
-                "pinyin": "qǐng",
-                "hint": "please"
-              },
-              {
-                "hanzi": "坐。",
-                "pinyin": "zuò",
-                "hint": "to sit"
-              }
-            ]
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "matchPairs",
       "instruction": "Match each line to its reply",
       "pairs": [
@@ -1254,6 +1284,156 @@
       ]
     },
     {
+      "type": "multipleChoice",
+      "instruction": "Complete the chat",
+      "prompt": {
+        "kind": "chat",
+        "lines": [
+          {
+            "speaker": "Song Hua",
+            "avatar": "👨",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "你们",
+                  "pinyin": "nǐmen",
+                  "hint": "you (plural)"
+                },
+                {
+                  "hanzi": "最近",
+                  "pinyin": "zuìjìn",
+                  "hint": "recently, lately"
+                },
+                {
+                  "hanzi": "怎么样？",
+                  "pinyin": "zěnmeyàng",
+                  "hint": "how (is it going)?"
+                }
+              ]
+            }
+          },
+          {
+            "speaker": "Lin Na",
+            "avatar": "👩",
+            "side": "right",
+            "blank": true
+          },
+          {
+            "speaker": "Song Hua",
+            "avatar": "👨",
+            "content": {
+              "kind": "sentence",
+              "tokens": [
+                {
+                  "hanzi": "我",
+                  "pinyin": "wǒ",
+                  "hint": "I, me"
+                },
+                {
+                  "hanzi": "也",
+                  "pinyin": "yě",
+                  "hint": "also, too"
+                },
+                {
+                  "hanzi": "很",
+                  "pinyin": "hěn",
+                  "hint": "very"
+                },
+                {
+                  "hanzi": "好。",
+                  "pinyin": "hǎo",
+                  "hint": "good, well"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "都",
+                "pinyin": "dōu",
+                "hint": "all, both"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "好。",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "呢？",
+                "pinyin": "ne",
+                "hint": "(and …? follow-up question)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "林娜。",
+                "pinyin": "Lín Nà",
+                "hint": "(name) Lin Na"
+              }
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "坐。",
+                "pinyin": "zuò",
+                "hint": "to sit"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
       "type": "wordBank",
       "instruction": "Put the conversation in order",
       "prompt": {
@@ -1296,6 +1476,21 @@
       "shuffle": false
     },
     {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "进",
+      "pinyin": "jìn",
+      "meaning": "to come in",
+      "parts": [
+        "辶",
+        "井"
+      ],
+      "distractors": [
+        "讠",
+        "斤"
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Listen. True or false: “They are all happy.”",
       "prompt": {
@@ -1323,19 +1518,246 @@
       "shuffle": false
     },
     {
-      "type": "buildCharacter",
-      "instruction": "Build the character",
-      "character": "进",
-      "pinyin": "jìn",
-      "meaning": "to come in",
-      "parts": [
-        "辶",
-        "井"
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Lin Na",
+        "avatar": "👩"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谁",
+                "pinyin": "shéi",
+                "hint": "who"
+              },
+              {
+                "hanzi": "啊？",
+                "pinyin": "a",
+                "hint": "(softens the sentence)"
+              }
+            ]
+          },
+          "translation": "Who is it?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "我，",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "力波。",
+                    "pinyin": "Lìbō"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "你，",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "力波。",
+                    "pinyin": "Lìbō"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "进！",
+                "pinyin": "jìn",
+                "hint": "to come in, to enter"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "坐。",
+                "pinyin": "zuò",
+                "hint": "to sit"
+              }
+            ]
+          },
+          "translation": "Come in! Sit down."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢！",
+                    "pinyin": "xièxie"
+                  },
+                  {
+                    "hanzi": "你们",
+                    "pinyin": "nǐmen"
+                  },
+                  {
+                    "hanzi": "都",
+                    "pinyin": "dōu"
+                  },
+                  {
+                    "hanzi": "在",
+                    "pinyin": "zài"
+                  },
+                  {
+                    "hanzi": "吗？",
+                    "pinyin": "ma"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "客气！",
+                    "pinyin": "kèqi"
+                  },
+                  {
+                    "hanzi": "你们",
+                    "pinyin": "nǐmen"
+                  },
+                  {
+                    "hanzi": "都",
+                    "pinyin": "dōu"
+                  },
+                  {
+                    "hanzi": "在",
+                    "pinyin": "zài"
+                  },
+                  {
+                    "hanzi": "吗？",
+                    "pinyin": "ma"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "在。",
+                "pinyin": "zài",
+                "hint": "to be at, to be in"
+              },
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "都",
+                "pinyin": "dōu",
+                "hint": "all, both"
+              },
+              {
+                "hanzi": "在！",
+                "pinyin": "zài",
+                "hint": "to be at, to be in"
+              }
+            ]
+          },
+          "translation": "Yes, we’re all here!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "你们",
+                    "pinyin": "nǐmen"
+                  },
+                  {
+                    "hanzi": "好！",
+                    "pinyin": "hǎo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "你们",
+                    "pinyin": "nǐmen"
+                  },
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
       ],
-      "distractors": [
-        "讠",
-        "斤"
-      ]
+      "title": "Knock knock",
+      "me": {
+        "name": "Libo",
+        "avatar": "👦"
+      }
     },
     {
       "type": "strokeDraw",

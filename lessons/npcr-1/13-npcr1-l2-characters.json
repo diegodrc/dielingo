@@ -53,6 +53,22 @@
       "answer": "o1"
     },
     {
+      "type": "buildCharacter",
+      "instruction": "Which parts make up this character?",
+      "character": "朋",
+      "pinyin": "péng",
+      "meaning": "(as in 朋友, friend)",
+      "parts": [
+        "月",
+        "月"
+      ],
+      "distractors": [
+        "日",
+        "目"
+      ],
+      "showCharacter": true
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Which two parts make up this character?",
       "prompt": {
@@ -81,124 +97,6 @@
           "content": {
             "kind": "text",
             "text": "你 + 小"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "buildCharacter",
-      "instruction": "Which parts make up this character?",
-      "character": "朋",
-      "pinyin": "péng",
-      "meaning": "(as in 朋友, friend)",
-      "parts": [
-        "月",
-        "月"
-      ],
-      "distractors": [
-        "日",
-        "目"
-      ],
-      "showCharacter": true
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Which two parts make up this character?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "饺",
-        "pinyin": "jiǎo",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "饣 + 交"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "讠 + 交"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "饣 + 文"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Which two parts make up this character?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "妈",
-        "pinyin": "mā",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "女 + 马"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "女 + 子"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "口 + 马"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Which two parts make up this character?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "吃",
-        "pinyin": "chī",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "口 + 乞"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "口 + 气"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "日 + 乞"
           }
         }
       ],
@@ -262,6 +160,92 @@
             "kind": "text",
             "text": "氵 water"
           }
+        }
+      ]
+    },
+    {
+      "type": "sortGroups",
+      "instruction": "Which radical does it have?",
+      "groups": [
+        {
+          "id": "shui",
+          "label": "氵 water",
+          "emoji": "💧"
+        },
+        {
+          "id": "yan",
+          "label": "讠 speech",
+          "emoji": "💬"
+        },
+        {
+          "id": "shi",
+          "label": "饣 food",
+          "emoji": "🍚"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "汉"
+          },
+          "group": "shui"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "海"
+          },
+          "group": "shui"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "没"
+          },
+          "group": "shui"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "语"
+          },
+          "group": "yan"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "识"
+          },
+          "group": "yan"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "说"
+          },
+          "group": "yan"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "饭"
+          },
+          "group": "shi"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "饺"
+          },
+          "group": "shi"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "饿"
+          },
+          "group": "shi"
         }
       ]
     },
@@ -358,44 +342,7 @@
       "tapToSpeak": false
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Which character has the “food” part 饣?",
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "饭"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "好"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "吃"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "识"
-          }
-        }
-      ],
-      "answer": "o1",
-      "layout": "grid",
-      "tapToSpeak": false
-    },
-    {
-      "type": "matchPairs",
+      "type": "memoryCards",
       "instruction": "Match each character to its pinyin",
       "pairs": [
         {
@@ -451,6 +398,105 @@
           "right": {
             "kind": "text",
             "text": "hàn"
+          }
+        }
+      ],
+      "tapToSpeak": false
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which character has the “food” part 饣?",
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "饭"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "好"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "吃"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "识"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid",
+      "tapToSpeak": false
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find each character’s pinyin",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "吃"
+          },
+          "right": {
+            "kind": "text",
+            "text": "chī"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "哪"
+          },
+          "right": {
+            "kind": "text",
+            "text": "nǎ"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "您"
+          },
+          "right": {
+            "kind": "text",
+            "text": "nín"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "那"
+          },
+          "right": {
+            "kind": "text",
+            "text": "nà"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "妈"
+          },
+          "right": {
+            "kind": "text",
+            "text": "mā"
           }
         }
       ],
@@ -598,98 +644,11 @@
       "layout": "grid"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the correct character",
-      "prompt": {
-        "kind": "sentence",
-        "tokens": [
-          {
-            "hanzi": "我",
-            "pinyin": "wǒ",
-            "hint": "I, me, my"
-          },
-          {
-            "hanzi": "是",
-            "pinyin": "shì",
-            "hint": "to be"
-          },
-          {
-            "hanzi": "",
-            "blank": true
-          },
-          {
-            "hanzi": "国人。",
-            "pinyin": "guórén",
-            "hint": "person from (that) country"
-          }
-        ]
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "美"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "姜"
-          }
-        }
-      ],
-      "answer": "o1",
-      "tapToSpeak": false,
-      "layout": "grid"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the correct character",
-      "prompt": {
-        "kind": "sentence",
-        "tokens": [
-          {
-            "hanzi": "马大为",
-            "pinyin": "Mǎ Dàwéi",
-            "hint": "(name) Ma Dawei"
-          },
-          {
-            "hanzi": "学",
-            "pinyin": "xué",
-            "hint": "(first half of 学习)"
-          },
-          {
-            "hanzi": "",
-            "blank": true
-          },
-          {
-            "hanzi": "汉语。",
-            "pinyin": "Hànyǔ",
-            "hint": "Chinese (language)"
-          }
-        ]
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "习"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "刁"
-          }
-        }
-      ],
-      "answer": "o1",
-      "tapToSpeak": false,
-      "layout": "grid"
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "老师",
+      "pinyin": "lǎo shī",
+      "meaning": "teacher"
     },
     {
       "type": "multipleChoice",
@@ -747,167 +706,6 @@
       "layout": "grid"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "What does this mean?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "哪",
-        "pinyin": "nǎ",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "which"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "that"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "this"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Listen. Which pinyin has the right tones?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "老师",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "lǎoshī"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "láoshì"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "làoshǐ"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "text",
-            "text": "lāoshí"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Listen. Which pinyin has the right tones?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "汉语",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Hànyǔ"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Hányū"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Hǎnyù"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "text",
-            "text": "Hānyú"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "老师",
-      "pinyin": "lǎo shī",
-      "meaning": "teacher"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Listen. Which pinyin has the right tones?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "点心",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "diǎnxin"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "diánxìn"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "diànxīn"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "text",
-            "text": "diānxǐn"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "typePinyin",
       "instruction": "Type the pinyin",
       "prompt": {
@@ -917,44 +715,106 @@
       "answer": "Hànyǔ"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Listen. Which pinyin has the right tones?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "饺子",
-        "speak": true
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
         {
-          "id": "o1",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "jiǎozi"
-          }
+            "text": "teacher"
+          },
+          "match": false
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "jiàozi"
-          }
+            "text": "teacher"
+          },
+          "match": true
         },
         {
-          "id": "o3",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "米饭",
+            "pinyin": "mǐfàn"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "jiáozi"
-          }
+            "text": "you (plural)"
+          },
+          "match": false
         },
         {
-          "id": "o4",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "饺子",
+            "pinyin": "jiǎozi"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "jiāozi"
-          }
+            "text": "dumplings"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "点心",
+            "pinyin": "diǎnxin"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "snacks, dim sum"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "朋友",
+            "pinyin": "péngyou"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "friend"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "你们",
+            "pinyin": "nǐmen"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "which"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "哪",
+            "pinyin": "nǎ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "cooked rice"
+          },
+          "match": false
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "tones",

@@ -256,7 +256,107 @@ export interface StoryConfig extends BaseConfig {
   steps: StoryStep[];
 }
 
+// ---- 5. Games -------------------------------------------------------------------
+
+/** Flip two face-down cards at a time to find the pairs. Covers 5.1. */
+export interface MemoryCardsConfig extends BaseConfig {
+  type: 'memoryCards';
+  /** 2 to 8 pairs. Each side of a pair becomes one card. */
+  pairs: MatchPair[];
+}
+
+export interface SortGroup {
+  id: string;
+  /** Name of the group, e.g. "Food" or "1st tone". */
+  label: string;
+  /** Optional emoji shown on the group's button. */
+  emoji?: string;
+}
+
+export interface SortItem {
+  content: Content;
+  /** `id` of the group the card belongs to. */
+  group: string;
+}
+
+/** Cards come one at a time; tap the group each one belongs to. Covers 5.2. */
+export interface SortGroupsConfig extends BaseConfig {
+  type: 'sortGroups';
+  /** 2 to 4 groups. */
+  groups: SortGroup[];
+  /** The cards to sort (at least 4). */
+  items: SortItem[];
+}
+
+export interface SpeedItem {
+  /** The top card, e.g. a word. */
+  top: Content;
+  /** The bottom card, e.g. a meaning, picture or pinyin. */
+  bottom: Content;
+  /** Whether the two cards match. */
+  match: boolean;
+}
+
+/** Race the clock: say “match” or “no match” for each pair of cards. Covers 5.3. */
+export interface SpeedRoundConfig extends BaseConfig {
+  type: 'speedRound';
+  /** At least 4 pairs. The round is passed with 80% right. */
+  items: SpeedItem[];
+  /** Seconds for the whole round. Default: 6 per item. */
+  seconds?: number;
+}
+
+/** Something the chat partner says. */
+export interface ConversationLine {
+  kind: 'line';
+  content: TextContent | HanziContent | SentenceContent;
+  /** English translation shown under the bubble. */
+  translation?: string;
+}
+
+/** The learner's turn: pick what to say. */
+export interface ConversationReply {
+  kind: 'reply';
+  /** Shown above the options, e.g. "Say where you are from". */
+  prompt?: string;
+  options: { id: string; content: TextContent | HanziContent | SentenceContent }[];
+  answer: string;
+}
+
+export type ConversationStep = ConversationLine | ConversationReply;
+
+/** Chat with a character: they talk, you choose each reply. Covers 5.4. */
+export interface ConversationConfig extends BaseConfig {
+  type: 'conversation';
+  /** The scene, e.g. "At the café". */
+  title?: string;
+  partner: { name: string; avatar: string };
+  /** The learner's side. Default: "You", 🙂. */
+  me?: { name?: string; avatar?: string };
+  steps: ConversationStep[];
+}
+
+/** Tap the word that is wrong in a sentence. Covers 5.5. */
+export interface SpotMistakeConfig extends BaseConfig {
+  type: 'spotMistake';
+  /** Optional context, such as what the sentence should mean. */
+  prompt?: Content;
+  /** The sentence as written, mistake included. */
+  sentence: SentenceContent;
+  /** The wrong word, exactly as it appears in one token of the sentence. */
+  wrong: string;
+  /** What it should be. */
+  fix: string;
+  /** Why, shown after answering. */
+  explanation?: string;
+}
+
 export type ExerciseConfig =
+  | MemoryCardsConfig
+  | SortGroupsConfig
+  | SpeedRoundConfig
+  | ConversationConfig
+  | SpotMistakeConfig
   | MultipleChoiceConfig
   | MatchPairsConfig
   | WordBankConfig
@@ -276,7 +376,7 @@ export type ExerciseType = ExerciseConfig['type'];
 
 export interface ExerciseResult {
   correct: boolean;
-  /** Wrong attempts, for exercises that let the learner retry (match, draw, story). */
+  /** Wrong attempts, for exercises that let the learner retry (match, draw, story, games). */
   mistakes?: number;
 }
 

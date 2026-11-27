@@ -49,186 +49,6 @@
     },
     {
       "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "面条",
-        "pinyin": "miàntiáo",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🍜",
-            "label": "noodles"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🥟",
-            "label": "dumplings"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🍕",
-            "label": "pizza"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "🍚",
-            "label": "rice"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "包子",
-        "pinyin": "bāozi",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "src": "images/food/baozi.svg",
-            "label": "steamed bun"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🥟",
-            "label": "dumplings"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🍞",
-            "label": "bread"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "🍚",
-            "label": "rice"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "点心",
-        "pinyin": "diǎnxin",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "src": "images/food/dianxin.svg",
-            "label": "dim sum"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🍕",
-            "label": "pizza"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🍜",
-            "label": "noodles"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "src": "images/food/baozi.svg",
-            "label": "steamed bun"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "比萨饼",
-        "pinyin": "bǐsàbǐng",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🍕",
-            "label": "pizza"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🍞",
-            "label": "bread"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "src": "images/food/dianxin.svg",
-            "label": "dim sum"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "🥟",
-            "label": "dumplings"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
       "instruction": "What is this?",
       "prompt": {
         "kind": "image",
@@ -258,42 +78,6 @@
             "kind": "hanzi",
             "hanzi": "面包",
             "pinyin": "miànbāo"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "What is this?",
-      "prompt": {
-        "kind": "image",
-        "emoji": "🍞",
-        "label": "bread"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "面包",
-            "pinyin": "miànbāo"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "包子",
-            "pinyin": "bāozi"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "hanzi",
-            "hanzi": "面条",
-            "pinyin": "miàntiáo"
           }
         }
       ],
@@ -378,8 +162,8 @@
       "meaning": "dumplings"
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
       "pairs": [
         {
           "id": "p1",
@@ -444,72 +228,6 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
-      "pairs": [
-        {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "small"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "小",
-            "pinyin": "xiǎo"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "rice"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "米饭",
-            "pinyin": "mǐfàn"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "bread"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "面包",
-            "pinyin": "miànbāo"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "all, both"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "都",
-            "pinyin": "dōu"
-          }
-        },
-        {
-          "id": "p5",
-          "left": {
-            "kind": "text",
-            "text": "what"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "什么",
-            "pinyin": "shénme"
-          }
-        }
-      ]
-    },
-    {
       "type": "multipleChoice",
       "instruction": "Listen. Which pinyin has the right tones?",
       "prompt": {
@@ -559,44 +277,88 @@
       "answer": "chī"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Listen. Which pinyin has the right tones?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "好吃",
-        "speak": true
-      },
-      "options": [
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
+      "pairs": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "hǎochī"
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "包子",
+            "pinyin": "bāozi"
+          },
+          "right": {
+            "kind": "image",
+            "src": "images/food/baozi.svg",
+            "label": "steamed buns"
           }
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "hàochí"
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "饺子",
+            "pinyin": "jiǎozi"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🥟",
+            "label": "dumplings"
           }
         },
         {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "hāochǐ"
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "面条",
+            "pinyin": "miàntiáo"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🍜",
+            "label": "noodles"
           }
         },
         {
-          "id": "o4",
-          "content": {
-            "kind": "text",
-            "text": "háochì"
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "米饭",
+            "pinyin": "mǐfàn"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🍚",
+            "label": "rice"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "面包",
+            "pinyin": "miànbāo"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🍞",
+            "label": "bread"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "比萨饼",
+            "pinyin": "bǐsàbǐng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🍕",
+            "label": "pizza"
           }
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -666,164 +428,6 @@
       "word": "喜欢",
       "pinyin": "xǐ huan",
       "meaning": "to like"
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "He likes to eat noodles."
-      },
-      "answer": [
-        "他",
-        "喜欢",
-        "吃",
-        "面条"
-      ],
-      "distractors": [
-        "米饭",
-        "好吃"
-      ],
-      "pinyin": {
-        "他": "tā",
-        "喜欢": "xǐhuan",
-        "吃": "chī",
-        "面条": "miàntiáo",
-        "米饭": "mǐfàn",
-        "好吃": "hǎochī"
-      }
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "He likes to eat noodles and dumplings."
-      },
-      "answer": [
-        "他",
-        "喜欢",
-        "吃",
-        "面条",
-        "和",
-        "饺子"
-      ],
-      "distractors": [
-        "都",
-        "包子"
-      ],
-      "acceptedAnswers": [
-        [
-          "他",
-          "喜欢",
-          "吃",
-          "饺子",
-          "和",
-          "面条"
-        ]
-      ],
-      "pinyin": {
-        "他": "tā",
-        "喜欢": "xǐhuan",
-        "吃": "chī",
-        "面条": "miàntiáo",
-        "和": "hé",
-        "饺子": "jiǎozi",
-        "都": "dōu",
-        "包子": "bāozi"
-      }
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "What is this?"
-      },
-      "answer": [
-        "这",
-        "是",
-        "什么"
-      ],
-      "distractors": [
-        "那",
-        "吗",
-        "哪"
-      ],
-      "pinyin": {
-        "这": "zhè",
-        "是": "shì",
-        "什么": "shénme",
-        "那": "nà",
-        "吗": "ma",
-        "哪": "nǎ"
-      }
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "Are the noodles tasty?"
-      },
-      "answer": [
-        "面条",
-        "好吃",
-        "吗"
-      ],
-      "distractors": [
-        "很",
-        "呢",
-        "喜欢"
-      ],
-      "pinyin": {
-        "面条": "miàntiáo",
-        "好吃": "hǎochī",
-        "吗": "ma",
-        "很": "hěn",
-        "呢": "ne",
-        "喜欢": "xǐhuan"
-      }
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "Dim sum and dumplings are both very tasty."
-      },
-      "answer": [
-        "点心",
-        "和",
-        "饺子",
-        "都",
-        "很",
-        "好吃"
-      ],
-      "distractors": [
-        "不",
-        "也"
-      ],
-      "acceptedAnswers": [
-        [
-          "饺子",
-          "和",
-          "点心",
-          "都",
-          "很",
-          "好吃"
-        ]
-      ],
-      "pinyin": {
-        "点心": "diǎnxin",
-        "和": "hé",
-        "饺子": "jiǎozi",
-        "都": "dōu",
-        "很": "hěn",
-        "好吃": "hǎochī",
-        "不": "bù",
-        "也": "yě"
-      }
     },
     {
       "type": "fillBlanks",
@@ -973,6 +577,88 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "sortGroups",
+      "instruction": "Chinese food or Western food?",
+      "groups": [
+        {
+          "id": "zh",
+          "label": "Chinese",
+          "emoji": "🥢"
+        },
+        {
+          "id": "west",
+          "label": "Western",
+          "emoji": "🍴"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "包子",
+            "pinyin": "bāozi"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "饺子",
+            "pinyin": "jiǎozi"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "面条",
+            "pinyin": "miàntiáo"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "米饭",
+            "pinyin": "mǐfàn"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "点心",
+            "pinyin": "diǎnxin"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "面包",
+            "pinyin": "miànbāo"
+          },
+          "group": "west"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "比萨饼",
+            "pinyin": "bǐsàbǐng"
+          },
+          "group": "west"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "汉堡包",
+            "pinyin": "hànbǎobāo"
+          },
+          "group": "west"
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -1773,6 +1459,253 @@
         "文"
       ],
       "showCharacter": true
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Xiaoyun",
+        "avatar": "👧"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "喜欢",
+                "pinyin": "xǐhuan",
+                "hint": "to like"
+              },
+              {
+                "hanzi": "吃",
+                "pinyin": "chī",
+                "hint": "to eat"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              }
+            ]
+          },
+          "translation": "What do you like to eat?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "喜欢",
+                    "pinyin": "xǐhuan"
+                  },
+                  {
+                    "hanzi": "吃",
+                    "pinyin": "chī"
+                  },
+                  {
+                    "hanzi": "饺子。",
+                    "pinyin": "jiǎozi"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "喜欢",
+                    "pinyin": "xǐhuan"
+                  },
+                  {
+                    "hanzi": "喝",
+                    "pinyin": "hē"
+                  },
+                  {
+                    "hanzi": "饺子。",
+                    "pinyin": "jiǎozi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "饺子",
+                "pinyin": "jiǎozi",
+                "hint": "dumplings"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Are these dumplings?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "是，",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "这",
+                    "pinyin": "zhè"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "包子。",
+                    "pinyin": "bāozi"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bù"
+                  },
+                  {
+                    "hanzi": "有，",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "这",
+                    "pinyin": "zhè"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "包子。",
+                    "pinyin": "bāozi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "包子",
+                "pinyin": "bāozi",
+                "hint": "steamed buns"
+              },
+              {
+                "hanzi": "好吃",
+                "pinyin": "hǎochī",
+                "hint": "delicious"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Are the buns tasty?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "好吃！",
+                    "pinyin": "hǎochī"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "好喝！",
+                    "pinyin": "hǎohē"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "What’s for lunch?"
     },
     {
       "type": "wordBank",

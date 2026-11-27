@@ -1,5 +1,10 @@
 import type { ExerciseProps } from '../../lib/types';
 import { BuildCharacter } from '../exercises/BuildCharacter';
+import { Conversation } from '../exercises/Conversation';
+import { MemoryCards } from '../exercises/MemoryCards';
+import { SortGroups } from '../exercises/SortGroups';
+import { SpeedRound } from '../exercises/SpeedRound';
+import { SpotMistake } from '../exercises/SpotMistake';
 import { FillBlanks } from '../exercises/FillBlanks';
 import { MatchPairs } from '../exercises/MatchPairs';
 import { MultipleChoice } from '../exercises/MultipleChoice';
@@ -36,5 +41,15 @@ export function Exercise({ config, ...handlers }: ExerciseProps) {
       return <BuildCharacter config={config} {...handlers} />;
     case 'wordSearch':
       return <WordSearch config={config} {...handlers} />;
+    case 'memoryCards':
+      return <MemoryCards config={config} {...handlers} />;
+    case 'sortGroups':
+      return <SortGroups config={config} {...handlers} />;
+    case 'speedRound':
+      return <SpeedRound config={config} {...handlers} />;
+    case 'conversation':
+      return <Conversation config={config} {...handlers} />;
+    case 'spotMistake':
+      return <SpotMistake config={config} {...handlers} />;
   }
 }

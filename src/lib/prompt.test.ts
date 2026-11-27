@@ -35,6 +35,11 @@ describe('create-lesson prompt', () => {
         'fillBlanks',
         'buildCharacter',
         'wordSearch',
+        'memoryCards',
+        'sortGroups',
+        'speedRound',
+        'conversation',
+        'spotMistake',
       ]),
     );
   });

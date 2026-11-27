@@ -103,7 +103,7 @@
       ]
     },
     {
-      "type": "matchPairs",
+      "type": "memoryCards",
       "instruction": "Match each word to its pinyin",
       "pairs": [
         {
@@ -252,6 +252,108 @@
       "answer": "o1"
     },
     {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "name"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "叫",
+            "pinyin": "jiào"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "hello"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to be called"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "名字",
+            "pinyin": "míngzi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "name"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "姓",
+            "pinyin": "xìng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "surname; to be surnamed"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "认识",
+            "pinyin": "rènshi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to know (a person)"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "高兴",
+            "pinyin": "gāoxìng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "happy"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "surname; to be surnamed"
+          },
+          "match": false
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "What do you hear?",
       "prompt": {
@@ -362,6 +464,41 @@
       }
     },
     {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "叫",
+            "pinyin": "jiào"
+          },
+          {
+            "hanzi": "林娜",
+            "pinyin": "Lín Nà"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "是",
+      "fix": "(leave it out)",
+      "prompt": {
+        "kind": "text",
+        "text": "My name is Lin Na."
+      },
+      "explanation": "叫 already means “to be called”, so you don’t add 是."
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -385,32 +522,6 @@
         "叫": "jiào",
         "你": "nǐ",
         "他": "tā"
-      }
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "I am called Lin Na."
-      },
-      "answer": [
-        "我",
-        "叫",
-        "林娜"
-      ],
-      "distractors": [
-        "姓",
-        "她",
-        "名字"
-      ],
-      "pinyin": {
-        "我": "wǒ",
-        "叫": "jiào",
-        "林娜": "Lín Nà",
-        "姓": "xìng",
-        "她": "tā",
-        "名字": "míngzi"
       }
     },
     {
@@ -461,6 +572,32 @@
         "叫": "jiào",
         "好": "hǎo",
         "你": "nǐ"
+      }
+    },
+    {
+      "type": "wordBank",
+      "instruction": "Write this in Chinese",
+      "prompt": {
+        "kind": "text",
+        "text": "I am called Lin Na."
+      },
+      "answer": [
+        "我",
+        "叫",
+        "林娜"
+      ],
+      "distractors": [
+        "姓",
+        "她",
+        "名字"
+      ],
+      "pinyin": {
+        "我": "wǒ",
+        "叫": "jiào",
+        "林娜": "Lín Nà",
+        "姓": "xìng",
+        "她": "tā",
+        "名字": "míngzi"
       }
     },
     {
@@ -960,6 +1097,209 @@
       ],
       "answer": "true",
       "shuffle": false
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Lin Na",
+        "avatar": "👩"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "林娜。",
+                "pinyin": "Lín Nà",
+                "hint": "(name) Lin Na"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "什么",
+                "pinyin": "shénme",
+                "hint": "what"
+              },
+              {
+                "hanzi": "名字？",
+                "pinyin": "míngzi",
+                "hint": "name"
+              }
+            ]
+          },
+          "translation": "Hi! I’m Lin Na. What’s your name?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "叫",
+                    "pinyin": "jiào"
+                  },
+                  {
+                    "hanzi": "丁力波。",
+                    "pinyin": "Dīng Lìbō"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "名字。",
+                    "pinyin": "míngzi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "You are Ding Libo"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi",
+                "hint": "to know (a person)"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "高兴！",
+                "pinyin": "gāoxìng",
+                "hint": "happy"
+              }
+            ]
+          },
+          "translation": "Nice to meet you!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "认识",
+                    "pinyin": "rènshi"
+                  },
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "也",
+                    "pinyin": "yě"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "高兴！",
+                    "pinyin": "gāoxìng"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "好",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "吗？",
+                    "pinyin": "ma"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "First meeting",
+      "me": {
+        "name": "Libo",
+        "avatar": "👦"
+      }
     },
     {
       "type": "buildCharacter",

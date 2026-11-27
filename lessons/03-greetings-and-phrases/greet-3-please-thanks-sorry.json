@@ -224,6 +224,93 @@
       "answer": "o1"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Thanks, sorry, or the answer?",
+      "groups": [
+        {
+          "id": "thanks",
+          "label": "Saying thanks",
+          "emoji": "🙏"
+        },
+        {
+          "id": "sorry",
+          "label": "Saying sorry",
+          "emoji": "🙇"
+        },
+        {
+          "id": "answer",
+          "label": "Answering",
+          "emoji": "🙂"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          "group": "thanks"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "感谢",
+            "pinyin": "gǎnxiè"
+          },
+          "group": "thanks"
+        },
+        {
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "谢谢",
+                "pinyin": "xièxie"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ"
+              }
+            ]
+          },
+          "group": "thanks"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "对不起",
+            "pinyin": "duìbuqǐ"
+          },
+          "group": "sorry"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不好意思",
+            "pinyin": "bù hǎoyìsi"
+          },
+          "group": "sorry"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不客气",
+            "pinyin": "bú kèqi"
+          },
+          "group": "answer"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "没关系",
+            "pinyin": "méi guānxi"
+          },
+          "group": "answer"
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the best reply",
       "prompt": {
@@ -358,6 +445,84 @@
       "answer": "o1"
     },
     {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "请进",
+            "pinyin": "qǐng jìn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "please come in"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "请坐",
+            "pinyin": "qǐng zuò"
+          },
+          "right": {
+            "kind": "text",
+            "text": "please sit down"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "等",
+            "pinyin": "děng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "to wait"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "说",
+            "pinyin": "shuō"
+          },
+          "right": {
+            "kind": "text",
+            "text": "to say, to speak"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "知道",
+            "pinyin": "zhīdào"
+          },
+          "right": {
+            "kind": "text",
+            "text": "to know (a fact)"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "给",
+            "pinyin": "gěi"
+          },
+          "right": {
+            "kind": "text",
+            "text": "to give"
+          }
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -384,60 +549,6 @@
         "喝": "hē",
         "水": "shuǐ"
       }
-    },
-    {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
-      "pairs": [
-        {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "to wait"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "等",
-            "pinyin": "děng"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "to say, to speak"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "说",
-            "pinyin": "shuō"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "to know (a fact)"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "知道",
-            "pinyin": "zhīdào"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "to give"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "给",
-            "pinyin": "gěi"
-          }
-        }
-      ]
     },
     {
       "type": "wordBank",
@@ -515,6 +626,132 @@
       "meaning": "it's OK, no problem"
     },
     {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "thank you"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "对不起",
+            "pinyin": "duìbuqǐ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "you're welcome"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "没关系",
+            "pinyin": "méi guānxi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "it's OK, no problem"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "不客气",
+            "pinyin": "bú kèqi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "sorry"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "请进",
+            "pinyin": "qǐng jìn"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "please come in"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "请坐",
+            "pinyin": "qǐng zuò"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "please come in"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "知道",
+            "pinyin": "zhīdào"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to know (a fact)"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "等",
+            "pinyin": "děng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to give"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "给",
+            "pinyin": "gěi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to give"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "说",
+            "pinyin": "shuō"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to wait"
+          },
+          "match": false
+        }
+      ]
+    },
+    {
       "type": "typePinyin",
       "instruction": "Type the pinyin",
       "prompt": {
@@ -524,104 +761,244 @@
       "answer": "bú kèqi"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Complete the chat",
-      "prompt": {
-        "kind": "chat",
-        "lines": [
-          {
-            "speaker": "Host",
-            "avatar": "🧑",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "请",
-                  "pinyin": "qǐng",
-                  "hint": "please"
-                },
-                {
-                  "hanzi": "喝",
-                  "pinyin": "hē",
-                  "hint": "to drink"
-                },
-                {
-                  "hanzi": "茶。",
-                  "pinyin": "chá",
-                  "hint": "tea"
-                }
-              ]
-            }
-          },
-          {
-            "speaker": "Guest",
-            "avatar": "👩",
-            "side": "right",
-            "blank": true
-          },
-          {
-            "speaker": "Host",
-            "avatar": "🧑",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "不",
-                  "pinyin": "bú",
-                  "hint": "not"
-                },
-                {
-                  "hanzi": "客气。",
-                  "pinyin": "kèqi",
-                  "hint": "polite"
-                }
-              ]
-            }
-          }
-        ]
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Host",
+        "avatar": "🧑"
       },
-      "options": [
+      "steps": [
         {
-          "id": "o1",
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
               {
-                "hanzi": "谢谢。",
-                "pinyin": "xièxie",
-                "hint": "thank you"
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "进！",
+                "pinyin": "jìn",
+                "hint": "to come in, to enter"
               }
             ]
-          }
+          },
+          "translation": "Hi! Come in!"
         },
         {
-          "id": "o2",
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢！",
+                    "pinyin": "xièxie"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "没关系！",
+                    "pinyin": "méi guānxi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
               {
-                "hanzi": "对不起。",
-                "pinyin": "duìbuqǐ",
-                "hint": "sorry"
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "坐。",
+                "pinyin": "zuò",
+                "hint": "to sit"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "喝",
+                "pinyin": "hē",
+                "hint": "to drink"
+              },
+              {
+                "hanzi": "茶。",
+                "pinyin": "chá",
+                "hint": "tea"
               }
             ]
-          }
+          },
+          "translation": "Sit down. Have some tea."
         },
         {
-          "id": "o3",
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢！",
+                    "pinyin": "xièxie"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "客气！",
+                    "pinyin": "kèqi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
               {
-                "hanzi": "没关系。",
+                "hanzi": "啊！",
+                "pinyin": "a",
+                "hint": "(softens the sentence)"
+              }
+            ]
+          },
+          "translation": "Oh!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "对不起！",
+                    "pinyin": "duìbuqǐ"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "客气！",
+                    "pinyin": "kèqi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Oops, you spill the tea. Say sorry"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "没关系！",
                 "pinyin": "méi guānxi",
                 "hint": "it's OK, no problem"
               }
             ]
-          }
+          },
+          "translation": "It’s OK!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢，",
+                    "pinyin": "xièxie"
+                  },
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "请",
+                    "pinyin": "qǐng"
+                  },
+                  {
+                    "hanzi": "进！",
+                    "pinyin": "jìn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Time to go"
         }
       ],
-      "answer": "o1"
+      "title": "Tea at a friend’s home"
     },
     {
       "type": "fillBlanks",
@@ -675,20 +1052,6 @@
         "kind": "text",
         "text": "Sorry, please say it again."
       }
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Put the conversation in order",
-      "prompt": {
-        "kind": "text",
-        "text": "A host offers tea to a guest."
-      },
-      "layout": "lines",
-      "answer": [
-        "请喝茶。",
-        "谢谢。",
-        "不客气。"
-      ]
     }
   ]
 }

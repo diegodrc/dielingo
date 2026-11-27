@@ -35,6 +35,85 @@
       "answer": "o1"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Simple, compound or nasal final?",
+      "groups": [
+        {
+          "id": "simple",
+          "label": "Simple: one vowel",
+          "emoji": "1️⃣"
+        },
+        {
+          "id": "compound",
+          "label": "Two vowels",
+          "emoji": "2️⃣"
+        },
+        {
+          "id": "nasal",
+          "label": "Ends in n / ng",
+          "emoji": "👃"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "text",
+            "text": "ü"
+          },
+          "group": "simple"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "ao"
+          },
+          "group": "compound"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "ing"
+          },
+          "group": "nasal"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "e"
+          },
+          "group": "simple"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "ou"
+          },
+          "group": "compound"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "an"
+          },
+          "group": "nasal"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "ei"
+          },
+          "group": "compound"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "ang"
+          },
+          "group": "nasal"
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
@@ -61,134 +140,6 @@
           "content": {
             "kind": "text",
             "text": "g k h"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "What are y and w?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Spelling conventions, not real initials"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Tones"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Finals"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which of these is a simple final (单韵母)?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "ü"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "ao"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "ing"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which final ends with a back nasal (ng)?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "ang"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "an"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "ai"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which final is the special one, all on its own?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "er"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "ou"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "ian"
           }
         }
       ],
@@ -300,6 +251,68 @@
       "layout": "grid"
     },
     {
+      "type": "memoryCards",
+      "instruction": "Find each character’s pinyin",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "七"
+          },
+          "right": {
+            "kind": "text",
+            "text": "qī"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "鸡"
+          },
+          "right": {
+            "kind": "text",
+            "text": "jī"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "九"
+          },
+          "right": {
+            "kind": "text",
+            "text": "jiǔ"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "脚"
+          },
+          "right": {
+            "kind": "text",
+            "text": "jiǎo"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "学"
+          },
+          "right": {
+            "kind": "text",
+            "text": "xué"
+          }
+        }
+      ],
+      "tapToSpeak": false
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Which pinyin do you hear?",
       "prompt": {
@@ -326,56 +339,99 @@
       "layout": "grid"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Which pinyin do you hear?",
-      "prompt": {
-        "kind": "audio",
-        "speak": "醒"
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Is this the right pinyin?",
+      "items": [
         {
-          "id": "o1",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "七"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "xǐng"
-          }
+            "text": "qī"
+          },
+          "match": true
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "鸡"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "qǐng"
-          }
-        }
-      ],
-      "answer": "o1",
-      "layout": "grid"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Which pinyin do you hear?",
-      "prompt": {
-        "kind": "audio",
-        "speak": "九"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "jiǔ"
-          }
+            "text": "qián"
+          },
+          "match": false
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "九"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "yuè"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "脚"
+          },
+          "bottom": {
             "kind": "text",
             "text": "jiǎo"
-          }
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "学"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "qī"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "月"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "yuè"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "钱"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "qián"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "醒"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "xué"
+          },
+          "match": false
         }
       ],
-      "answer": "o1",
-      "layout": "grid"
+      "tapToSpeak": false
     },
     {
       "type": "multipleChoice",
@@ -623,6 +679,223 @@
       ],
       "answer": "o1",
       "layout": "grid"
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Xiaoyun",
+        "avatar": "👧"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "在",
+                "pinyin": "zài",
+                "hint": "to be at, to be in"
+              },
+              {
+                "hanzi": "哪儿？",
+                "pinyin": "nǎr",
+                "hint": "where"
+              }
+            ]
+          },
+          "translation": "Hi! Where are you?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "在",
+                    "pinyin": "zài"
+                  },
+                  {
+                    "hanzi": "这儿！",
+                    "pinyin": "zhèr"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "好。",
+                    "pinyin": "hǎo"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Say you are here"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "去",
+                "pinyin": "qù",
+                "hint": "to go"
+              },
+              {
+                "hanzi": "那儿",
+                "pinyin": "nàr",
+                "hint": "there"
+              },
+              {
+                "hanzi": "玩儿",
+                "pinyin": "wánr",
+                "hint": "to play"
+              },
+              {
+                "hanzi": "吧！",
+                "pinyin": "ba",
+                "hint": "(suggestion: let's …)"
+              }
+            ]
+          },
+          "translation": "Let’s go and play over there!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "好",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "啊！",
+                    "pinyin": "a"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "客气。",
+                    "pinyin": "kèqi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "等",
+                "pinyin": "děng",
+                "hint": "to wait"
+              },
+              {
+                "hanzi": "一会儿！",
+                "pinyin": "yíhuìr",
+                "hint": "a while"
+              }
+            ]
+          },
+          "translation": "Wait a moment!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "好。",
+                    "pinyin": "hǎo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  },
+                  {
+                    "hanzi": "谢谢！",
+                    "pinyin": "xièxie"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "Let’s play!"
     },
     {
       "type": "typePinyin",

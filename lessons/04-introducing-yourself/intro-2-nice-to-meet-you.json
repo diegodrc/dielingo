@@ -420,20 +420,43 @@
       "meaning": "to know (a person)"
     },
     {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "高兴",
-      "pinyin": "gāo xìng",
-      "meaning": "happy"
-    },
-    {
-      "type": "typePinyin",
-      "instruction": "Type the pinyin",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "北京"
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "也",
+            "pinyin": "yě"
+          },
+          {
+            "hanzi": "学习",
+            "pinyin": "xuéxí"
+          },
+          {
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          },
+          {
+            "hanzi": "呢",
+            "pinyin": "ne"
+          },
+          {
+            "hanzi": "？"
+          }
+        ]
       },
-      "answer": "Běijīng"
+      "wrong": "呢",
+      "fix": "吗",
+      "prompt": {
+        "kind": "text",
+        "text": "Do you study Chinese too?"
+      },
+      "explanation": "A yes/no question ends with 吗."
     },
     {
       "type": "wordBank",
@@ -478,6 +501,84 @@
       ]
     },
     {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "认识",
+            "pinyin": "rènshi"
+          },
+          "right": {
+            "kind": "text",
+            "text": "to know (a person)"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "高兴",
+            "pinyin": "gāoxìng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "happy"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "学习",
+            "pinyin": "xuéxí"
+          },
+          "right": {
+            "kind": "text",
+            "text": "to study"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Chinese (language)"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "刚",
+            "pinyin": "gāng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "just (a moment ago)"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "北京",
+            "pinyin": "Běijīng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Beijing"
+          }
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Write what you hear in English",
       "prompt": {
@@ -506,19 +607,304 @@
       ]
     },
     {
-      "type": "wordBank",
-      "instruction": "Put the conversation in order",
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "高兴",
+      "pinyin": "gāo xìng",
+      "meaning": "happy"
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
       "prompt": {
-        "kind": "text",
-        "text": "Ma Dawei meets Song Hua for the first time."
+        "kind": "hanzi",
+        "hanzi": "北京"
       },
-      "layout": "lines",
-      "answer": [
-        "我叫马大为。你叫什么名字？",
-        "我姓宋，叫宋华。",
-        "认识你很高兴。",
-        "认识你我也很高兴。"
-      ]
+      "answer": "Běijīng"
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Song Hua",
+        "avatar": "🧑"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "姓",
+                "pinyin": "xìng",
+                "hint": "surname; to be surnamed"
+              },
+              {
+                "hanzi": "宋，",
+                "pinyin": "Sòng",
+                "hint": "Song (surname)"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "宋华。",
+                "pinyin": "Sòng Huá",
+                "hint": "(name) Song Hua"
+              }
+            ]
+          },
+          "translation": "Hi! My surname is Song, I’m Song Hua."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "好！",
+                    "pinyin": "hǎo"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "叫",
+                    "pinyin": "jiào"
+                  },
+                  {
+                    "hanzi": "马大为。",
+                    "pinyin": "Mǎ Dàwéi"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "也",
+                    "pinyin": "yě"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "好。",
+                    "pinyin": "hǎo"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Introduce yourself"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "认识",
+                "pinyin": "rènshi",
+                "hint": "to know (a person)"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "很",
+                "pinyin": "hěn",
+                "hint": "very"
+              },
+              {
+                "hanzi": "高兴。",
+                "pinyin": "gāoxìng",
+                "hint": "happy"
+              }
+            ]
+          },
+          "translation": "Nice to meet you."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "认识",
+                    "pinyin": "rènshi"
+                  },
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "也",
+                    "pinyin": "yě"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "高兴。",
+                    "pinyin": "gāoxìng"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "客气。",
+                    "pinyin": "kèqi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "学习",
+                "pinyin": "xuéxí",
+                "hint": "to study"
+              },
+              {
+                "hanzi": "汉语",
+                "pinyin": "Hànyǔ",
+                "hint": "Chinese (language)"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Do you study Chinese?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "对，",
+                    "pinyin": "duì"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "学习",
+                    "pinyin": "xuéxí"
+                  },
+                  {
+                    "hanzi": "汉语。",
+                    "pinyin": "Hànyǔ"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "对，",
+                    "pinyin": "duì"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "美国。",
+                    "pinyin": "Měiguó"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "Meeting a new classmate",
+      "me": {
+        "name": "Dawei",
+        "avatar": "🧑‍🦱"
+      }
     },
     {
       "type": "story",

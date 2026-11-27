@@ -89,36 +89,39 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "昨天",
+            "pinyin": "zuótiān"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "不",
+            "pinyin": "bú"
+          },
+          {
+            "hanzi": "上学",
+            "pinyin": "shàngxué"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "不",
+      "fix": "没",
       "prompt": {
         "kind": "text",
-        "text": "In a simple sentence, an adjective usually needs…"
+        "text": "I didn’t go to school yesterday."
       },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "很: 我很忙"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "是: 我是忙"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "吗: 我忙吗"
-          }
-        }
-      ],
-      "answer": "o1"
+      "explanation": "For something that didn’t happen, use 没."
     },
     {
       "type": "wordBank",
@@ -179,108 +182,106 @@
       ]
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which word says “not” for 有 (to have)?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "不 or 没?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "没: 没有"
-          }
+          "id": "bu",
+          "label": "不",
+          "emoji": "🚫"
         },
         {
-          "id": "o2",
+          "id": "mei",
+          "label": "没",
+          "emoji": "⭕"
+        }
+      ],
+      "items": [
+        {
           "content": {
             "kind": "text",
-            "text": "不: 不有"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Which sentence is correct?",
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "没有",
-                "pinyin": "méiyǒu",
-                "hint": "not have"
-              },
-              {
-                "hanzi": "哥哥。",
-                "pinyin": "gēge",
-                "hint": "older brother"
-              }
-            ]
-          }
+            "text": "___ 有 (don’t have)"
+          },
+          "group": "mei"
         },
         {
-          "id": "o2",
           "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "不",
-                "pinyin": "bù",
-                "hint": "not"
-              },
-              {
-                "hanzi": "有",
-                "pinyin": "yǒu",
-                "hint": "to have; there is"
-              },
-              {
-                "hanzi": "哥哥。",
-                "pinyin": "gēge",
-                "hint": "older brother"
-              }
-            ]
-          }
+            "kind": "text",
+            "text": "___ 忙 (not busy)"
+          },
+          "group": "bu"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "___ 是 (is not)"
+          },
+          "group": "bu"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "昨天 ___ 去 (didn’t go yesterday)"
+          },
+          "group": "mei"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "___ 喜欢 (don’t like)"
+          },
+          "group": "bu"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "___ 有 哥哥 (no older brother)"
+          },
+          "group": "mei"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "___ 太 好 (not very good)"
+          },
+          "group": "bu"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "昨天 ___ 上学 (didn’t go to school)"
+          },
+          "group": "mei"
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
         "kind": "text",
-        "text": "我不上学 and 我没上学: which one means “I didn’t go to school”?"
+        "text": "In a simple sentence, an adjective usually needs…"
       },
       "options": [
         {
           "id": "o1",
           "content": {
             "kind": "text",
-            "text": "我没上学"
+            "text": "很: 我很忙"
           }
         },
         {
           "id": "o2",
           "content": {
             "kind": "text",
-            "text": "我不上学"
+            "text": "是: 我是忙"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "吗: 我忙吗"
           }
         }
       ],
@@ -414,6 +415,72 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "very"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "太",
+            "pinyin": "tài"
+          },
+          "right": {
+            "kind": "text",
+            "text": "too, extremely"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "真",
+            "pinyin": "zhēn"
+          },
+          "right": {
+            "kind": "text",
+            "text": "really"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "不太",
+            "pinyin": "bú tài"
+          },
+          "right": {
+            "kind": "text",
+            "text": "not very"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "没有",
+            "pinyin": "méiyǒu"
+          },
+          "right": {
+            "kind": "text",
+            "text": "not have"
+          }
+        }
+      ]
     },
     {
       "type": "wordBank",
@@ -562,6 +629,176 @@
         "kind": "text",
         "text": "Do you have tea at home? — No, we have coffee."
       }
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "太",
+                "pinyin": "tài"
+              },
+              {
+                "hanzi": "好",
+                "pinyin": "hǎo"
+              },
+              {
+                "hanzi": "了！",
+                "pinyin": "le"
+              }
+            ]
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Great!"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "很",
+                "pinyin": "hěn"
+              },
+              {
+                "hanzi": "忙",
+                "pinyin": "máng"
+              }
+            ]
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "not busy"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "真",
+                "pinyin": "zhēn"
+              },
+              {
+                "hanzi": "好吃",
+                "pinyin": "hǎochī"
+              }
+            ]
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "really delicious"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú"
+              },
+              {
+                "hanzi": "太",
+                "pinyin": "tài"
+              },
+              {
+                "hanzi": "忙",
+                "pinyin": "máng"
+              }
+            ]
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "very busy"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "没有",
+            "pinyin": "méiyǒu"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "don’t have"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì"
+              }
+            ]
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "is"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ"
+              },
+              {
+                "hanzi": "没",
+                "pinyin": "méi"
+              },
+              {
+                "hanzi": "去",
+                "pinyin": "qù"
+              }
+            ]
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "I didn’t go"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bù"
+              },
+              {
+                "hanzi": "高兴",
+                "pinyin": "gāoxìng"
+              }
+            ]
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "happy"
+          },
+          "match": false
+        }
+      ]
     },
     {
       "type": "wordBank",

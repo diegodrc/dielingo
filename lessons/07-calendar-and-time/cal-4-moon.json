@@ -48,51 +48,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "新月",
-        "pinyin": "xīnyuè",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🌑",
-            "label": "new moon"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🌕",
-            "label": "full moon"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🌗",
-            "label": "last quarter moon"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "🌒",
-            "label": "waxing crescent"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -213,6 +168,88 @@
       "answer": "o1"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Waxing (盈, getting bigger) or waning (亏, getting smaller)?",
+      "groups": [
+        {
+          "id": "ying",
+          "label": "盈 waxing",
+          "emoji": "📈"
+        },
+        {
+          "id": "kui",
+          "label": "亏 waning",
+          "emoji": "📉"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "image",
+            "emoji": "🌒",
+            "label": "waxing crescent"
+          },
+          "group": "ying"
+        },
+        {
+          "content": {
+            "kind": "image",
+            "emoji": "🌓",
+            "label": "first quarter"
+          },
+          "group": "ying"
+        },
+        {
+          "content": {
+            "kind": "image",
+            "emoji": "🌔",
+            "label": "waxing gibbous"
+          },
+          "group": "ying"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "上弦月",
+            "pinyin": "shàngxiányuè"
+          },
+          "group": "ying"
+        },
+        {
+          "content": {
+            "kind": "image",
+            "emoji": "🌖",
+            "label": "waning gibbous"
+          },
+          "group": "kui"
+        },
+        {
+          "content": {
+            "kind": "image",
+            "emoji": "🌗",
+            "label": "last quarter"
+          },
+          "group": "kui"
+        },
+        {
+          "content": {
+            "kind": "image",
+            "emoji": "🌘",
+            "label": "waning crescent"
+          },
+          "group": "kui"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "下弦月",
+            "pinyin": "xiàxiányuè"
+          },
+          "group": "kui"
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
@@ -239,6 +276,51 @@
           "content": {
             "kind": "text",
             "text": "The 30th"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "新月",
+        "pinyin": "xīnyuè",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🌑",
+            "label": "new moon"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🌕",
+            "label": "full moon"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🌗",
+            "label": "last quarter moon"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🌒",
+            "label": "waxing crescent"
           }
         }
       ],
@@ -277,36 +359,75 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "In the lunar calendar, which months are autumn?"
-      },
-      "options": [
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
+      "pairs": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "7, 8 and 9"
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "满月",
+            "pinyin": "mǎnyuè"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🌕",
+            "label": "full moon"
           }
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "1, 2 and 3"
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "新月",
+            "pinyin": "xīnyuè"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🌑",
+            "label": "new moon"
           }
         },
         {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "10, 11 and 12"
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "上弦月",
+            "pinyin": "shàngxiányuè"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🌓",
+            "label": "first quarter moon"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "下弦月",
+            "pinyin": "xiàxiányuè"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🌗",
+            "label": "last quarter moon"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "月饼",
+            "pinyin": "yuèbǐng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🥮",
+            "label": "mooncake"
           }
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -354,6 +475,116 @@
       "word": "月亮",
       "pinyin": "yuè liang",
       "meaning": "the moon"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Does the picture match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "满月",
+            "pinyin": "mǎnyuè"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🌕",
+            "label": "full moon"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "新月",
+            "pinyin": "xīnyuè"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🌕",
+            "label": "full moon"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "上弦月",
+            "pinyin": "shàngxiányuè"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🌓",
+            "label": "first quarter moon"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "下弦月",
+            "pinyin": "xiàxiányuè"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🌒",
+            "label": "waxing crescent"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "月饼",
+            "pinyin": "yuèbǐng"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🥮",
+            "label": "mooncake"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "月亮",
+            "pinyin": "yuèliang"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "☀️",
+            "label": "sun"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "新月",
+            "pinyin": "xīnyuè"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🌑",
+            "label": "new moon"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "中秋节",
+            "pinyin": "Zhōngqiū jié"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🎄",
+            "label": "Christmas"
+          },
+          "match": false
+        }
+      ]
     },
     {
       "type": "typePinyin",

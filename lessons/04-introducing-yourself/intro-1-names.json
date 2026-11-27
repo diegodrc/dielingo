@@ -177,6 +177,37 @@
       "answer": "o1"
     },
     {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "贵姓",
+            "pinyin": "guìxìng"
+          },
+          {
+            "hanzi": "王",
+            "pinyin": "Wáng"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "贵姓",
+      "fix": "姓",
+      "prompt": {
+        "kind": "text",
+        "text": "Answering 您贵姓？ (What is your surname?)"
+      },
+      "explanation": "贵 is polite, so you only use it to ask. Answer with 我姓…"
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the best reply",
       "prompt": {
@@ -230,9 +261,9 @@
                 "hint": "I, me"
               },
               {
-                "hanzi": "贵姓",
-                "pinyin": "guìxìng",
-                "hint": "(polite) surname"
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
               },
               {
                 "hanzi": "王。",
@@ -246,68 +277,78 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you answer 您贵姓？"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Surname or given name? (the surname comes first)",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "With 我姓…"
-          }
+          "id": "sur",
+          "label": "Surname",
+          "emoji": "👪"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "With 我贵姓…"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "With 我是贵姓…"
-          }
+          "id": "given",
+          "label": "Given name",
+          "emoji": "🙂"
         }
       ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "In 王小云, which part is the surname?"
-      },
-      "options": [
+      "items": [
         {
-          "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "王"
-          }
+            "kind": "hanzi",
+            "hanzi": "王"
+          },
+          "group": "sur"
         },
         {
-          "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "小云"
-          }
+            "kind": "hanzi",
+            "hanzi": "小云"
+          },
+          "group": "given"
         },
         {
-          "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "云"
-          }
+            "kind": "hanzi",
+            "hanzi": "宋"
+          },
+          "group": "sur"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "华"
+          },
+          "group": "given"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "马"
+          },
+          "group": "sur"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "大为"
+          },
+          "group": "given"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "李"
+          },
+          "group": "sur"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "力波"
+          },
+          "group": "given"
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -336,38 +377,6 @@
           "content": {
             "kind": "text",
             "text": "宋 Sòng, 陈 Chén and 梅 Méi"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "What was a 乳名 (milk name)?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "A name given at birth and used at home"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "The family surname"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "A pen name for writers"
           }
         }
       ],
@@ -460,6 +469,60 @@
       }
     },
     {
+      "type": "memoryCards",
+      "instruction": "The Four Gentlemen among flowers: find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "梅",
+            "pinyin": "méi"
+          },
+          "right": {
+            "kind": "text",
+            "text": "plum blossom"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "兰",
+            "pinyin": "lán"
+          },
+          "right": {
+            "kind": "text",
+            "text": "orchid"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "竹",
+            "pinyin": "zhú"
+          },
+          "right": {
+            "kind": "text",
+            "text": "bamboo"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "菊",
+            "pinyin": "jú"
+          },
+          "right": {
+            "kind": "text",
+            "text": "chrysanthemum"
+          }
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in English",
       "prompt": {
@@ -523,76 +586,6 @@
       }
     },
     {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "贵姓",
-      "pinyin": "guì xìng",
-      "meaning": "(polite) surname"
-    },
-    {
-      "type": "typePinyin",
-      "instruction": "Type the pinyin",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "名字"
-      },
-      "answer": "míngzi"
-    },
-    {
-      "type": "matchPairs",
-      "instruction": "The Four Gentlemen among flowers",
-      "pairs": [
-        {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "plum blossom"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "梅",
-            "pinyin": "méi"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "orchid"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "兰",
-            "pinyin": "lán"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "bamboo"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "竹",
-            "pinyin": "zhú"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "chrysanthemum"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "菊",
-            "pinyin": "jú"
-          }
-        }
-      ]
-    },
-    {
       "type": "multipleChoice",
       "instruction": "Select the correct image",
       "prompt": {
@@ -638,6 +631,13 @@
       "answer": "o1"
     },
     {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "贵姓",
+      "pinyin": "guì xìng",
+      "meaning": "(polite) surname"
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
@@ -670,83 +670,139 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Complete the chat",
-      "prompt": {
-        "kind": "chat",
-        "lines": [
-          {
-            "speaker": "Dawei",
-            "avatar": "🧑",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "你好！",
-                  "pinyin": "nǐ hǎo",
-                  "hint": "hello"
-                },
-                {
-                  "hanzi": "你",
-                  "pinyin": "nǐ",
-                  "hint": "you"
-                },
-                {
-                  "hanzi": "叫",
-                  "pinyin": "jiào",
-                  "hint": "to be called"
-                },
-                {
-                  "hanzi": "什么",
-                  "pinyin": "shénme",
-                  "hint": "what"
-                },
-                {
-                  "hanzi": "名字？",
-                  "pinyin": "míngzi",
-                  "hint": "name"
-                }
-              ]
-            }
-          },
-          {
-            "speaker": "Xiaoyun",
-            "avatar": "👧",
-            "side": "right",
-            "blank": true
-          },
-          {
-            "speaker": "Dawei",
-            "avatar": "🧑",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "我",
-                  "pinyin": "wǒ",
-                  "hint": "I, me"
-                },
-                {
-                  "hanzi": "叫",
-                  "pinyin": "jiào",
-                  "hint": "to be called"
-                },
-                {
-                  "hanzi": "马大为。",
-                  "pinyin": "Mǎ Dàwéi",
-                  "hint": "(name) Ma Dawei"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
         {
-          "id": "o1",
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "叫",
+            "pinyin": "jiào"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "name"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "姓",
+            "pinyin": "xìng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "surname; to be surnamed"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "名字",
+            "pinyin": "míngzi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "name"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "hello"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "朋友",
+            "pinyin": "péngyou"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "teacher"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "teacher"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "学生",
+            "pinyin": "xuésheng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "student"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "what"
+          },
+          "match": false
+        }
+      ]
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "名字"
+      },
+      "answer": "míngzi"
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Dawei",
+        "avatar": "🧑"
+      },
+      "steps": [
+        {
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
               {
                 "hanzi": "我",
                 "pinyin": "wǒ",
@@ -758,9 +814,9 @@
                 "hint": "to be called"
               },
               {
-                "hanzi": "王小云。",
-                "pinyin": "Wáng Xiǎoyún",
-                "hint": "(name) Wang Xiaoyun"
+                "hanzi": "马大为。",
+                "pinyin": "Mǎ Dàwéi",
+                "hint": "(name) Ma Dawei"
               },
               {
                 "hanzi": "你",
@@ -768,45 +824,168 @@
                 "hint": "you"
               },
               {
-                "hanzi": "呢？",
-                "pinyin": "ne",
-                "hint": "and …? (asks back)"
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "什么",
+                "pinyin": "shénme",
+                "hint": "what"
+              },
+              {
+                "hanzi": "名字？",
+                "pinyin": "míngzi",
+                "hint": "name"
               }
             ]
-          }
+          },
+          "translation": "Hi! I’m Ma Dawei. What’s your name?"
         },
         {
-          "id": "o2",
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "叫",
+                    "pinyin": "jiào"
+                  },
+                  {
+                    "hanzi": "王小云。",
+                    "pinyin": "Wáng Xiǎoyún"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "老师。",
+                    "pinyin": "lǎoshī"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Say your name is Wang Xiaoyun"
+        },
+        {
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
               {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
               },
               {
-                "hanzi": "是",
-                "pinyin": "shì",
-                "hint": "to be"
+                "hanzi": "姓",
+                "pinyin": "xìng",
+                "hint": "surname; to be surnamed"
               },
               {
-                "hanzi": "老师。",
-                "pinyin": "lǎoshī",
-                "hint": "teacher"
+                "hanzi": "王",
+                "pinyin": "Wáng",
+                "hint": "Wang (surname); king"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
               }
             ]
-          }
+          },
+          "translation": "Is your surname Wang?"
         },
         {
-          "id": "o3",
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "对，",
+                    "pinyin": "duì"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "姓",
+                    "pinyin": "xìng"
+                  },
+                  {
+                    "hanzi": "王。",
+                    "pinyin": "Wáng"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "对，",
+                    "pinyin": "duì"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "贵姓",
+                    "pinyin": "guìxìng"
+                  },
+                  {
+                    "hanzi": "王。",
+                    "pinyin": "Wáng"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
               {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
+                "hanzi": "认识",
+                "pinyin": "rènshi",
+                "hint": "to know (a person)"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
               },
               {
                 "hanzi": "很",
@@ -814,15 +993,74 @@
                 "hint": "very"
               },
               {
-                "hanzi": "忙。",
-                "pinyin": "máng",
-                "hint": "busy"
+                "hanzi": "高兴！",
+                "pinyin": "gāoxìng",
+                "hint": "happy"
               }
             ]
-          }
+          },
+          "translation": "Nice to meet you!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "认识",
+                    "pinyin": "rènshi"
+                  },
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "也",
+                    "pinyin": "yě"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "高兴！",
+                    "pinyin": "gāoxìng"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "不",
+                    "pinyin": "bú"
+                  },
+                  {
+                    "hanzi": "客气！",
+                    "pinyin": "kèqi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
         }
       ],
-      "answer": "o1"
+      "title": "First day of class",
+      "me": {
+        "name": "Xiaoyun",
+        "avatar": "👧"
+      }
     }
   ]
 }

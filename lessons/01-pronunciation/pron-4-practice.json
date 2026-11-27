@@ -36,65 +36,11 @@
       "layout": "grid"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Which pinyin do you hear?",
-      "prompt": {
-        "kind": "audio",
-        "speak": "大家"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "dàjiā"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "dǎjiā"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "tàjiā"
-          }
-        }
-      ],
-      "answer": "o1",
-      "layout": "grid"
-    },
-    {
       "type": "tones",
       "instruction": "Choose the tone of each syllable",
       "word": "老师",
       "pinyin": "lǎo shī",
       "meaning": "teacher"
-    },
-    {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "教室",
-      "pinyin": "jiào shì",
-      "meaning": "classroom"
-    },
-    {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "医院",
-      "pinyin": "yī yuàn",
-      "meaning": "hospital"
-    },
-    {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "操场",
-      "pinyin": "cāo chǎng",
-      "meaning": "playground"
     },
     {
       "type": "matchPairs",
@@ -151,9 +97,48 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Match the characters to their pinyin",
-      "tapToSpeak": false,
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "教室",
+      "pinyin": "jiào shì",
+      "meaning": "classroom"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which pinyin do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "大家"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "dàjiā"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "dǎjiā"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "tàjiā"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find each character’s pinyin",
       "pairs": [
         {
           "id": "p1",
@@ -198,8 +183,20 @@
             "kind": "text",
             "text": "Rìyǔ"
           }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "汉语"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Hànyǔ"
+          }
         }
-      ]
+      ],
+      "tapToSpeak": false
     },
     {
       "type": "typePinyin",
@@ -211,6 +208,98 @@
       "answer": "qǐngwèn"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Sort by the tone of the first syllable",
+      "groups": [
+        {
+          "id": "t1",
+          "label": "1st tone ā",
+          "emoji": "➖"
+        },
+        {
+          "id": "t2",
+          "label": "2nd tone á",
+          "emoji": "↗️"
+        },
+        {
+          "id": "t3",
+          "label": "3rd tone ǎ",
+          "emoji": "↘️↗️"
+        },
+        {
+          "id": "t4",
+          "label": "4th tone à",
+          "emoji": "↘️"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "教室",
+            "pinyin": "jiàoshì"
+          },
+          "group": "t4"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "医院",
+            "pinyin": "yīyuàn"
+          },
+          "group": "t1"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          "group": "t3"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "学生",
+            "pinyin": "xuésheng"
+          },
+          "group": "t2"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "大家",
+            "pinyin": "dàjiā"
+          },
+          "group": "t4"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "朋友",
+            "pinyin": "péngyou"
+          },
+          "group": "t2"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          },
+          "group": "t1"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "礼堂",
+            "pinyin": "lǐtáng"
+          },
+          "group": "t3"
+        }
+      ]
+    },
+    {
       "type": "typePinyin",
       "instruction": "Add the tones: hen mang",
       "prompt": {
@@ -218,25 +307,6 @@
         "hanzi": "很忙"
       },
       "answer": "hěn máng"
-    },
-    {
-      "type": "typePinyin",
-      "instruction": "Add the tones: wo bu tai mang",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "我不太忙"
-      },
-      "answer": "wǒ bú tài máng"
-    },
-    {
-      "type": "typePinyin",
-      "instruction": "Type what you hear in pinyin",
-      "prompt": {
-        "kind": "audio",
-        "speak": "老师",
-        "slow": true
-      },
-      "answer": "lǎoshī"
     },
     {
       "type": "multipleChoice",
@@ -269,6 +339,110 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Tongue-twister warm-up: is this the right pinyin?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "十"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "shí"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "是"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "qī"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "狮"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "shí"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "四"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "sì"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "诗"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "shì"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "食"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "shí"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "七"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "shí"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "吃"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "chī"
+          },
+          "match": true
+        }
+      ],
+      "tapToSpeak": false
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Add the tones: wo bu tai mang",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "我不太忙"
+      },
+      "answer": "wǒ bú tài máng"
     },
     {
       "type": "multipleChoice",
@@ -329,6 +503,16 @@
         "很": "hěn",
         "你": "nǐ"
       }
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type what you hear in pinyin",
+      "prompt": {
+        "kind": "audio",
+        "speak": "老师",
+        "slow": true
+      },
+      "answer": "lǎoshī"
     },
     {
       "type": "story",

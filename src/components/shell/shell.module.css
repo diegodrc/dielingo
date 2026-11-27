@@ -207,6 +207,8 @@
 
 .stats {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 14px;
   margin-bottom: 8px;
 }
@@ -257,6 +259,29 @@
 @media (prefers-reduced-motion: reduce) {
   .feedback,
   .summary {
+    animation: none;
+  }
+}
+
+.streak {
+  flex: none;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #fff1dc;
+  color: #b4560b;
+  font-size: 0.9rem;
+  font-weight: 900;
+  animation: streakPop 0.35s ease;
+}
+
+@keyframes streakPop {
+  40% {
+    transform: scale(1.25);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .streak {
     animation: none;
   }
 }

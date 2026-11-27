@@ -57,6 +57,38 @@
       ]
     },
     {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "Sunday is 星期天 or…"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期日"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期七"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期八"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -112,38 +144,6 @@
     },
     {
       "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Sunday is 星期天 or…"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "星期日"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "星期七"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "星期八"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
       "instruction": "What does this mean?",
       "prompt": {
         "kind": "hanzi",
@@ -184,55 +184,67 @@
       "answer": "o1"
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "January"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "一月",
             "pinyin": "yīyuè"
+          },
+          "right": {
+            "kind": "text",
+            "text": "January"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "May"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "五月",
             "pinyin": "wǔyuè"
+          },
+          "right": {
+            "kind": "text",
+            "text": "May"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "September"
+            "kind": "hanzi",
+            "hanzi": "八月",
+            "pinyin": "bāyuè"
           },
           "right": {
-            "kind": "hanzi",
-            "hanzi": "九月",
-            "pinyin": "jiǔyuè"
+            "kind": "text",
+            "text": "August"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "December"
+            "kind": "hanzi",
+            "hanzi": "九月",
+            "pinyin": "jiǔyuè"
           },
           "right": {
+            "kind": "text",
+            "text": "September"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
             "kind": "hanzi",
             "hanzi": "十二月",
             "pinyin": "shí'èryuè"
+          },
+          "right": {
+            "kind": "text",
+            "text": "December"
           }
         }
       ]
@@ -248,22 +260,22 @@
         {
           "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "十月"
+            "kind": "hanzi",
+            "hanzi": "十月"
           }
         },
         {
           "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "一十月"
+            "kind": "hanzi",
+            "hanzi": "一十月"
           }
         },
         {
           "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "月十"
+            "kind": "hanzi",
+            "hanzi": "月十"
           }
         }
       ],
@@ -310,6 +322,73 @@
       "layout": "grid"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Weekday or weekend?",
+      "groups": [
+        {
+          "id": "work",
+          "label": "Weekday",
+          "emoji": "💼"
+        },
+        {
+          "id": "rest",
+          "label": "Weekend",
+          "emoji": "🏖️"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期一"
+          },
+          "group": "work"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期三"
+          },
+          "group": "work"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期五"
+          },
+          "group": "work"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期二"
+          },
+          "group": "work"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期六"
+          },
+          "group": "rest"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期天"
+          },
+          "group": "rest"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "星期日"
+          },
+          "group": "rest"
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
@@ -342,36 +421,39 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "今天",
+            "pinyin": "jīntiān"
+          },
+          {
+            "hanzi": "八月",
+            "pinyin": "bāyuè"
+          },
+          {
+            "hanzi": "十五",
+            "pinyin": "shíwǔ"
+          },
+          {
+            "hanzi": "月",
+            "pinyin": "yuè"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "月",
+      "fix": "号",
       "prompt": {
         "kind": "text",
-        "text": "How do you write 2026/9/23?"
+        "text": "Today is August 15."
       },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "二零二六年九月二十三日"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "九月二十三日二零二六年"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "二千零二十六年九月二十三日"
-          }
-        }
-      ],
-      "answer": "o1"
+      "explanation": "The day of the month is 号 (or 日 in writing), not 月."
     },
     {
       "type": "multipleChoice",
@@ -384,26 +466,135 @@
         {
           "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "一九八零年"
+            "kind": "hanzi",
+            "hanzi": "一九八零年"
           }
         },
         {
           "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "一千九百八十年"
+            "kind": "hanzi",
+            "hanzi": "一千九百八十年"
           }
         },
         {
           "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "十九八十年"
+            "kind": "hanzi",
+            "hanzi": "十九八十年"
           }
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "星期",
+      "pinyin": "xīng qī",
+      "meaning": "week"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "星期一",
+            "pinyin": "xīngqīyī"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Friday"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "星期二",
+            "pinyin": "xīngqī'èr"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Friday"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "星期三",
+            "pinyin": "xīngqīsān"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Wednesday"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "星期四",
+            "pinyin": "xīngqīsì"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Thursday"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "星期五",
+            "pinyin": "xīngqīwǔ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Monday"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "星期六",
+            "pinyin": "xīngqīliù"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Saturday"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "星期天",
+            "pinyin": "xīngqītiān"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Sunday"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "周末",
+            "pinyin": "zhōumò"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Monday"
+          },
+          "match": false
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -436,13 +627,6 @@
         }
       ],
       "answer": "o1"
-    },
-    {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "星期",
-      "pinyin": "xīng qī",
-      "meaning": "week"
     },
     {
       "type": "typePinyin",
@@ -521,38 +705,6 @@
       "pinyin": "nián",
       "meaning": "year",
       "guide": "full"
-    },
-    {
-      "type": "wordSearch",
-      "instruction": "Find the words",
-      "grid": [
-        "年号星日",
-        "一月期天",
-        "周月今日",
-        "号末年二"
-      ],
-      "words": [
-        {
-          "word": "星期",
-          "pinyin": "xīngqī",
-          "meaning": "week"
-        },
-        {
-          "word": "周末",
-          "pinyin": "zhōumò",
-          "meaning": "weekend"
-        },
-        {
-          "word": "今天",
-          "pinyin": "jīntiān",
-          "meaning": "today"
-        },
-        {
-          "word": "一月",
-          "pinyin": "yīyuè",
-          "meaning": "January"
-        }
-      ]
     }
   ]
 }

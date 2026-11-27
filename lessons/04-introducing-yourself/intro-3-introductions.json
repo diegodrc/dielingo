@@ -175,55 +175,67 @@
       "answer": "o1"
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "Chinese (person)"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "中国人",
             "pinyin": "Zhōngguórén"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Chinese (person)"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "Brazilian (person)"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "巴西人",
             "pinyin": "Bāxīrén"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Brazilian (person)"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "American (person)"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "美国人",
             "pinyin": "Měiguórén"
+          },
+          "right": {
+            "kind": "text",
+            "text": "American (person)"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "British (person)"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "英国人",
             "pinyin": "Yīngguórén"
+          },
+          "right": {
+            "kind": "text",
+            "text": "British (person)"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "德国人",
+            "pinyin": "Déguórén"
+          },
+          "right": {
+            "kind": "text",
+            "text": "German (person)"
           }
         }
       ]
@@ -503,6 +515,88 @@
       "answer": "o1"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Country or person?",
+      "groups": [
+        {
+          "id": "country",
+          "label": "Country",
+          "emoji": "🗺️"
+        },
+        {
+          "id": "person",
+          "label": "Person",
+          "emoji": "🧑"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          },
+          "group": "country"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "巴西人",
+            "pinyin": "Bāxīrén"
+          },
+          "group": "person"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "美国",
+            "pinyin": "Měiguó"
+          },
+          "group": "country"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "英国人",
+            "pinyin": "Yīngguórén"
+          },
+          "group": "person"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "巴西",
+            "pinyin": "Bāxī"
+          },
+          "group": "country"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "美国人",
+            "pinyin": "Měiguórén"
+          },
+          "group": "person"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "英国",
+            "pinyin": "Yīngguó"
+          },
+          "group": "country"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "中国人",
+            "pinyin": "Zhōngguórén"
+          },
+          "group": "person"
+        }
+      ]
+    },
+    {
       "type": "fillBlanks",
       "instruction": "Fill in the blanks",
       "sentence": {
@@ -576,76 +670,43 @@
       }
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "今年",
+            "pinyin": "jīnnián"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "二十五",
+            "pinyin": "èrshíwǔ"
+          },
+          {
+            "hanzi": "岁",
+            "pinyin": "suì"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "是",
+      "fix": "(leave it out)",
       "prompt": {
         "kind": "text",
-        "text": "You are 25 this year. How do you say it?"
+        "text": "I’m 25 this year."
       },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "今年",
-                "pinyin": "jīnnián",
-                "hint": "this year"
-              },
-              {
-                "hanzi": "二十五",
-                "pinyin": "èrshíwǔ",
-                "hint": "twenty-five"
-              },
-              {
-                "hanzi": "岁。",
-                "pinyin": "suì",
-                "hint": "years old"
-              }
-            ]
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "今年",
-                "pinyin": "jīnnián",
-                "hint": "this year"
-              },
-              {
-                "hanzi": "是",
-                "pinyin": "shì",
-                "hint": "to be"
-              },
-              {
-                "hanzi": "二十五",
-                "pinyin": "èrshíwǔ",
-                "hint": "twenty-five"
-              },
-              {
-                "hanzi": "岁。",
-                "pinyin": "suì",
-                "hint": "years old"
-              }
-            ]
-          }
-        }
-      ],
-      "answer": "o1"
+      "explanation": "Ages don’t need 是: 我今年二十五岁。"
     },
     {
       "type": "wordBank",
@@ -675,19 +736,346 @@
       }
     },
     {
-      "type": "wordBank",
-      "instruction": "Put the conversation in order",
-      "prompt": {
-        "kind": "text",
-        "text": "A self-introduction"
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Maria",
+        "avatar": "👩"
       },
-      "layout": "lines",
-      "answer": [
-        "你好！",
-        "我叫迭戈。",
-        "我来自巴西。",
-        "认识你们很高兴！"
-      ]
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "什么",
+                "pinyin": "shénme",
+                "hint": "what"
+              },
+              {
+                "hanzi": "名字？",
+                "pinyin": "míngzi",
+                "hint": "name"
+              }
+            ]
+          },
+          "translation": "Hi! What’s your name?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "叫",
+                    "pinyin": "jiào"
+                  },
+                  {
+                    "hanzi": "迭戈。",
+                    "pinyin": "Diégē"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "喜欢",
+                    "pinyin": "xǐhuan"
+                  },
+                  {
+                    "hanzi": "饺子。",
+                    "pinyin": "jiǎozi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "You are Diego"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "哪",
+                "pinyin": "nǎ",
+                "hint": "which"
+              },
+              {
+                "hanzi": "国",
+                "pinyin": "guó",
+                "hint": "country"
+              },
+              {
+                "hanzi": "人？",
+                "pinyin": "rén",
+                "hint": "person"
+              }
+            ]
+          },
+          "translation": "Where are you from?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "巴西人。",
+                    "pinyin": "Bāxīrén"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "巴西。",
+                    "pinyin": "Bāxī"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "今年",
+                "pinyin": "jīnnián",
+                "hint": "this year"
+              },
+              {
+                "hanzi": "多大？",
+                "pinyin": "duō dà",
+                "hint": "how old"
+              }
+            ]
+          },
+          "translation": "How old are you?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "今年",
+                    "pinyin": "jīnnián"
+                  },
+                  {
+                    "hanzi": "二十五",
+                    "pinyin": "èrshíwǔ"
+                  },
+                  {
+                    "hanzi": "岁。",
+                    "pinyin": "suì"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "今年",
+                    "pinyin": "jīnnián"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "二十五。",
+                    "pinyin": "èrshíwǔ"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "喜欢",
+                "pinyin": "xǐhuan",
+                "hint": "to like"
+              },
+              {
+                "hanzi": "吃",
+                "pinyin": "chī",
+                "hint": "to eat"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              }
+            ]
+          },
+          "translation": "What do you like to eat?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "喜欢",
+                    "pinyin": "xǐhuan"
+                  },
+                  {
+                    "hanzi": "吃",
+                    "pinyin": "chī"
+                  },
+                  {
+                    "hanzi": "饺子。",
+                    "pinyin": "jiǎozi"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "喜欢",
+                    "pinyin": "xǐhuan"
+                  },
+                  {
+                    "hanzi": "喝",
+                    "pinyin": "hē"
+                  },
+                  {
+                    "hanzi": "饺子。",
+                    "pinyin": "jiǎozi"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "At a party",
+      "me": {
+        "name": "Diego",
+        "avatar": "🧑"
+      }
     },
     {
       "type": "story",

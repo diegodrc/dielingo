@@ -3,136 +3,117 @@
   "description": "When to say 二 and when 两, plus two number games from class.",
   "exercises": [
     {
-      "type": "multipleChoice",
-      "instruction": "Two older sisters",
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu"
+          },
+          {
+            "hanzi": "二",
+            "pinyin": "èr"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "ge"
+          },
+          {
+            "hanzi": "姐姐",
+            "pinyin": "jiějie"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "二",
+      "fix": "两",
       "prompt": {
         "kind": "text",
-        "text": "Which one is correct?"
+        "text": "I have two older sisters."
       },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "两个姐姐"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "二个姐姐"
-          }
-        }
-      ],
-      "answer": "o1"
+      "explanation": "Before a measure word like 个, “two” is 两."
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say “second” (2nd)?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "二 or 两?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "第二 dì’èr"
-          }
+          "id": "er",
+          "label": "二 èr",
+          "emoji": "2️⃣"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "第两 dì liǎng"
-          }
+          "id": "liang",
+          "label": "两 liǎng",
+          "emoji": "✌️"
         }
       ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say 12?"
-      },
-      "options": [
+      "items": [
         {
-          "id": "o1",
           "content": {
             "kind": "text",
-            "text": "十二"
-          }
+            "text": "two older sisters"
+          },
+          "group": "liang"
         },
         {
-          "id": "o2",
           "content": {
             "kind": "text",
-            "text": "十两"
-          }
+            "text": "12"
+          },
+          "group": "er"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "second (2nd)"
+          },
+          "group": "er"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "two photos"
+          },
+          "group": "liang"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "22"
+          },
+          "group": "er"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "two cups of tea"
+          },
+          "group": "liang"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "February (the 2nd month)"
+          },
+          "group": "er"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "two people"
+          },
+          "group": "liang"
         }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say 200?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "两百 (or 二百)"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "二十"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "两十"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Before a measure word like 个 or 张, “two” is…"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "两"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "二"
-          }
-        }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -195,6 +176,31 @@
       "answer": "o1"
     },
     {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How do you say “second” (2nd)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "第二"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "第两"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -219,6 +225,46 @@
         "二": "èr",
         "个": "ge"
       }
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Which number do you hear?",
+      "prompt": {
+        "kind": "audio",
+        "speak": "两"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "两"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "零"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "六"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "九"
+          }
+        }
+      ],
+      "answer": "o1",
+      "layout": "grid"
     },
     {
       "type": "fillBlanks",
@@ -295,44 +341,109 @@
       }
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Which number do you hear?",
-      "prompt": {
-        "kind": "audio",
-        "speak": "两"
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Is the Chinese right?",
+      "items": [
         {
-          "id": "o1",
-          "content": {
+          "top": {
             "kind": "hanzi",
-            "hanzi": "两"
-          }
+            "hanzi": "两个人"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "two people"
+          },
+          "match": true
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
             "kind": "hanzi",
-            "hanzi": "零"
-          }
+            "hanzi": "二个人"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "two people"
+          },
+          "match": false
         },
         {
-          "id": "o3",
-          "content": {
+          "top": {
             "kind": "hanzi",
-            "hanzi": "六"
-          }
+            "hanzi": "十二"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "12"
+          },
+          "match": true
         },
         {
-          "id": "o4",
-          "content": {
+          "top": {
             "kind": "hanzi",
-            "hanzi": "九"
-          }
+            "hanzi": "十两"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "12"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "第二"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "second (2nd)"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "第两"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "second (2nd)"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "两百"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "200"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "两张照片"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "two photos"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "二张照片"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "two photos"
+          },
+          "match": false
         }
-      ],
-      "answer": "o1",
-      "layout": "grid"
+      ]
     },
     {
       "type": "typePinyin",
@@ -433,6 +544,246 @@
       "answer": "o1"
     },
     {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Teacher",
+        "avatar": "👩‍🏫"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "玩儿",
+                "pinyin": "wánr",
+                "hint": "to play"
+              },
+              {
+                "hanzi": "数字",
+                "pinyin": "shùzì",
+                "hint": "number"
+              },
+              {
+                "hanzi": "炸弹！",
+                "pinyin": "zhàdàn",
+                "hint": "bomb"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "一个",
+                "pinyin": "yí ge",
+                "hint": "one, a"
+              },
+              {
+                "hanzi": "数字。",
+                "pinyin": "shùzì",
+                "hint": "number"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "猜！",
+                "pinyin": "cāi",
+                "hint": "to guess"
+              }
+            ]
+          },
+          "translation": "Let’s play Number Bomb! I have a number from 1 to 100. Guess!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "五十！",
+                    "pinyin": "wǔshí"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "数字！",
+                    "pinyin": "shùzì"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Guess a number"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "是！",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "小",
+                "pinyin": "xiǎo",
+                "hint": "small"
+              },
+              {
+                "hanzi": "一点儿！",
+                "pinyin": "yìdiǎnr",
+                "hint": "a little"
+              }
+            ]
+          },
+          "translation": "No! Smaller!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "二十五！",
+                    "pinyin": "èrshíwǔ"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "六十！",
+                    "pinyin": "liùshí"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Guess a smaller number"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "不",
+                "pinyin": "bú",
+                "hint": "not"
+              },
+              {
+                "hanzi": "是！",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "大",
+                "pinyin": "dà",
+                "hint": "big; old"
+              },
+              {
+                "hanzi": "一点儿！",
+                "pinyin": "yìdiǎnr",
+                "hint": "a little"
+              }
+            ]
+          },
+          "translation": "No! Bigger!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "三十！",
+                    "pinyin": "sānshí"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "十！",
+                    "pinyin": "shí"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Guess a bigger number"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "炸弹！",
+                "pinyin": "zhàdàn",
+                "hint": "bomb"
+              },
+              {
+                "hanzi": "啊！",
+                "pinyin": "a",
+                "hint": "(softens the sentence)"
+              }
+            ]
+          },
+          "translation": "BOOM! The bomb was 30!"
+        }
+      ],
+      "title": "Number Bomb 💣"
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
@@ -459,38 +810,6 @@
           "content": {
             "kind": "text",
             "text": "Numbers bigger than 70"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "In 数字炸弹 (Number Bomb), what happens to whoever says the secret number?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "They “explode”!"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "They win a prize"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "They count to 100"
           }
         }
       ],

@@ -89,36 +89,69 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "中学生 (secondary school students) are…"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Which school do they go to?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "初中 and 高中 students"
-          }
+          "id": "xiao",
+          "label": "Primary 小学",
+          "emoji": "🎒"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "University students"
-          }
+          "id": "zhong",
+          "label": "Secondary 中学",
+          "emoji": "📐"
         },
         {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Primary school students"
-          }
+          "id": "da",
+          "label": "University 大学",
+          "emoji": "🎓"
         }
       ],
-      "answer": "o1"
+      "items": [
+        {
+          "content": {
+            "kind": "text",
+            "text": "🧒 7 years old"
+          },
+          "group": "xiao"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "👦 10 years old"
+          },
+          "group": "xiao"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "👧 13 years old"
+          },
+          "group": "zhong"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "🧑 16 years old"
+          },
+          "group": "zhong"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "👩 19 years old"
+          },
+          "group": "da"
+        },
+        {
+          "content": {
+            "kind": "text",
+            "text": "👨 21 years old"
+          },
+          "group": "da"
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -248,96 +281,67 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "What does this mean?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "课",
-        "pinyin": "kè",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "class, lesson"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "school"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "teacher"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "text",
-            "text": "language"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "math"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "数学",
             "pinyin": "shùxué"
+          },
+          "right": {
+            "kind": "text",
+            "text": "math"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "Chinese (school subject)"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "语文",
             "pinyin": "yǔwén"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Chinese (school subject)"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "Chinese class"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "汉语课",
             "pinyin": "Hànyǔ kè"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Chinese class"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "piano class"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "钢琴课",
             "pinyin": "gāngqín kè"
+          },
+          "right": {
+            "kind": "text",
+            "text": "piano class"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "英语课",
+            "pinyin": "Yīngyǔ kè"
+          },
+          "right": {
+            "kind": "text",
+            "text": "English class"
           }
         }
       ]
@@ -388,15 +392,6 @@
       "word": "汉语",
       "pinyin": "Hàn yǔ",
       "meaning": "Chinese (language)"
-    },
-    {
-      "type": "typePinyin",
-      "instruction": "Type the pinyin",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "中文"
-      },
-      "answer": "Zhōngwén"
     },
     {
       "type": "multipleChoice",
@@ -488,6 +483,41 @@
       "answer": "o1"
     },
     {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "会",
+            "pinyin": "huì"
+          },
+          {
+            "hanzi": "说",
+            "pinyin": "shuō"
+          },
+          {
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "中国",
+      "fix": "中文",
+      "prompt": {
+        "kind": "text",
+        "text": "I can speak Chinese."
+      },
+      "explanation": "中国 is China; the language is 中文 (or 汉语)."
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -564,6 +594,108 @@
       ]
     },
     {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "university student"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "英语",
+            "pinyin": "Yīngyǔ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Japanese (language)"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "韩语",
+            "pinyin": "Hányǔ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "English (language)"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "日语",
+            "pinyin": "Rìyǔ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Japanese (language)"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "数学",
+            "pinyin": "shùxué"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "primary school student"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "大学生",
+            "pinyin": "dàxuéshēng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "university student"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "小学生",
+            "pinyin": "xiǎoxuéshēng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "primary school student"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "博士生",
+            "pinyin": "bóshìshēng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "PhD student"
+          },
+          "match": true
+        }
+      ]
+    },
+    {
       "type": "wordBank",
       "instruction": "Tap what you hear",
       "prompt": {
@@ -592,6 +724,15 @@
         "也": "yě",
         "日语": "Rìyǔ"
       }
+    },
+    {
+      "type": "typePinyin",
+      "instruction": "Type the pinyin",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "中文"
+      },
+      "answer": "Zhōngwén"
     },
     {
       "type": "fillBlanks",

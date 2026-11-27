@@ -29,6 +29,8 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
   const [position, setPosition] = useState(0);
   const [completed, setCompleted] = useState(0);
   const [wrongAnswers, setWrongAnswers] = useState(0);
+  const [streak, setStreak] = useState(0);
+  const [bestStreak, setBestStreak] = useState(0);
   const lastResult = useRef<ExerciseResult | null>(null);
 
   const finished = position >= queue.length;
@@ -48,7 +50,15 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
 
   const handleResult = (r: ExerciseResult) => {
     lastResult.current = r;
-    if (!r.correct) setWrongAnswers((n) => n + 1);
+    if (!r.correct) {
+      setWrongAnswers((n) => n + 1);
+      setStreak(0);
+    } else {
+      setStreak((n) => {
+        setBestStreak((best) => Math.max(best, n + 1));
+        return n + 1;
+      });
+    }
   };
 
   const handleContinue = () => {
@@ -63,6 +73,8 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
     setPosition(0);
     setCompleted(0);
     setWrongAnswers(0);
+    setStreak(0);
+    setBestStreak(0);
   };
 
   return (
@@ -78,6 +90,11 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
         >
           <div className={styles.progressBar} style={{ width: `${(completed / total) * 100}%` }} />
         </div>
+        {streak >= 3 && !finished && (
+          <span key={streak} className={styles.streak} aria-label={`${streak} in a row`}>
+            🔥 {streak}
+          </span>
+        )}
         <span className={styles.progressCount}>
           {completed} / {total}
         </span>
@@ -98,6 +115,12 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
               <b>{total}</b>
               <span>exercises</span>
             </div>
+            {bestStreak >= 3 && (
+              <div className={styles.stat}>
+                <b>🔥 {bestStreak}</b>
+                <span>best streak</span>
+              </div>
+            )}
           </div>
           <div className={styles.summaryActions}>
             {onExit && (

@@ -93,13 +93,6 @@
       "meaning": "dad"
     },
     {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "谢谢",
-      "pinyin": "xiè xie",
-      "meaning": "thank you"
-    },
-    {
       "type": "multipleChoice",
       "instruction": "3rd tone + 3rd tone",
       "prompt": {
@@ -132,100 +125,93 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say 水果 (fruit)?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Does the first 3rd tone change to a 2nd tone?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "shuíguǒ"
-          }
+          "id": "yes",
+          "label": "Changes: 3 + 3",
+          "emoji": "🔄"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "shuǐguò"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "shuìguǒ"
-          }
+          "id": "no",
+          "label": "Stays: 3 + other",
+          "emoji": "✋"
         }
       ],
-      "answer": "o1"
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          "group": "yes"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "水果",
+            "pinyin": "shuǐguǒ"
+          },
+          "group": "yes"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "很好",
+            "pinyin": "hěn hǎo"
+          },
+          "group": "yes"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "可以",
+            "pinyin": "kěyǐ"
+          },
+          "group": "yes"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          "group": "no"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "好吃",
+            "pinyin": "hǎochī"
+          },
+          "group": "no"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "很忙",
+            "pinyin": "hěn máng"
+          },
+          "group": "no"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          "group": "no"
+        }
+      ]
     },
     {
-      "type": "multipleChoice",
-      "instruction": "When does 3 + 3 change?",
-      "prompt": {
-        "kind": "text",
-        "text": "Which one keeps its written tones?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "老师好 lǎoshī hǎo"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "很好 hěn hǎo"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "可以 kěyǐ"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "When the first 3rd tone changes, how do you write it?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "With the original mark: nǐ hǎo"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "With the new mark: ní hǎo"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "With no mark: ni hǎo"
-          }
-        }
-      ],
-      "answer": "o1"
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "谢谢",
+      "pinyin": "xiè xie",
+      "meaning": "thank you"
     },
     {
       "type": "multipleChoice",
@@ -260,36 +246,78 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which one is said with bú?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "bù or bú? Think of the next syllable’s tone",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "不是 (is not)"
-          }
+          "id": "bu4",
+          "label": "bù",
+          "emoji": "➖"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "不忙 (not busy)"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "不好 (not good)"
-          }
+          "id": "bu2",
+          "label": "bú",
+          "emoji": "↗️"
         }
       ],
-      "answer": "o1"
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不是"
+          },
+          "group": "bu2"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不忙"
+          },
+          "group": "bu4"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不客气"
+          },
+          "group": "bu2"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不太"
+          },
+          "group": "bu2"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不好"
+          },
+          "group": "bu4"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不来"
+          },
+          "group": "bu4"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不去"
+          },
+          "group": "bu2"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "不喝"
+          },
+          "group": "bu4"
+        }
+      ]
     },
     {
       "type": "tones",
@@ -299,114 +327,111 @@
       "meaning": "is not"
     },
     {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "不忙",
-      "pinyin": "bù máng",
-      "meaning": "not busy"
-    },
-    {
-      "type": "tones",
-      "instruction": "Choose the tone of each syllable",
-      "word": "不客气",
-      "pinyin": "bú kè qi",
-      "meaning": "you're welcome"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say 一 in 一个?"
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Is this how 一 is said here? (yí before a 4th tone, yī when counting)",
+      "items": [
         {
-          "id": "o1",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一个"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "yí (before a 4th tone)"
-          }
+            "text": "yí ge"
+          },
+          "match": true
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一杯"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "yì"
-          }
+            "text": "yí bēi"
+          },
+          "match": false
         },
         {
-          "id": "o3",
-          "content": {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一本"
+          },
+          "bottom": {
             "kind": "text",
-            "text": "yī"
-          }
+            "text": "yì běn"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一遍"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "yì biàn"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "第一"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "dì yī"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一下"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "yíxià"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一瓶"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "yì píng"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "一个"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "yì ge"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "第一"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "dì yí"
+          },
+          "match": false
         }
       ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How do you say 一 in 一杯 (a cup)?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "yì (before a 1st, 2nd or 3rd tone)"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "yí"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "yī"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "When is 一 said yī?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Alone, when counting, and in dates"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Before a 4th tone"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Before a 1st tone"
-          }
-        }
-      ],
-      "answer": "o1"
+      "tapToSpeak": false,
+      "seconds": 60
     },
     {
       "type": "matchPairs",
@@ -494,6 +519,75 @@
       ],
       "answer": "o1",
       "layout": "grid"
+    },
+    {
+      "type": "tones",
+      "instruction": "Choose the tone of each syllable",
+      "word": "不客气",
+      "pinyin": "bú kè qi",
+      "meaning": "you're welcome"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find each character’s pinyin",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "不是"
+          },
+          "right": {
+            "kind": "text",
+            "text": "bú shì"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "不忙"
+          },
+          "right": {
+            "kind": "text",
+            "text": "bù máng"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "一个"
+          },
+          "right": {
+            "kind": "text",
+            "text": "yí ge"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "一杯"
+          },
+          "right": {
+            "kind": "text",
+            "text": "yì bēi"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "第一"
+          },
+          "right": {
+            "kind": "text",
+            "text": "dì yī"
+          }
+        }
+      ],
+      "tapToSpeak": false
     },
     {
       "type": "typePinyin",

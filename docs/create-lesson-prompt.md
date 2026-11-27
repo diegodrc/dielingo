@@ -19,14 +19,14 @@ use the default.
 2. **Level** — Absolute beginner, HSK 1, HSK 2, …? *Default: absolute beginner.*
 3. **Number of questions** — How many exercises? *Default: 10.*
 4. **Exercise types** — Do I want specific types (for example only listening, or only
-   matching and drawing), or a mix that explores all of them? Show me the list of 24 types
+   matching and drawing), or a mix that explores all of them? Show me the list of 29 types
    from "Exercise catalogue" below, by name only, so I can choose. *Default: a varied mix.*
 5. **Words I already know** — Any vocabulary you can rely on without teaching it?
    *Default: none; only use words the lesson itself introduces.*
 6. **Title** — A name for the lesson. *Default: you propose one.*
 
 If one of my answers is unclear or contradicts another (for example "5 questions exploring
-all 24 types"), ask a follow-up question before going on.
+all 29 types"), ask a follow-up question before going on.
 
 ### Step 2 — Show me a plan and wait for my OK
 
@@ -58,6 +58,10 @@ report an error message from the app, fix the file and send the complete JSON ag
   ni hao).
 - Introduce before you test: start with recognition (pictures, meanings, matching), move to
   listening, then to building sentences. Put stories and dialogues near the end.
+- Make it fun and varied: don't use the same exercise type twice in a row, and mix in the
+  games (5.1–5.5). A memory game or a speed round is a good way to practise new words; a
+  role-play conversation is a good way to end a lesson. In a 10-exercise lesson, use at least
+  6 different types and at least 2 games.
 - Reuse the same small vocabulary across several exercises. 5–8 new words is plenty for a
   10-exercise lesson.
 - Wrong options should be plausible: other words from the lesson, or look-alike and
@@ -161,7 +165,7 @@ or `sentence` object) or `"blank": true` for the missing line. Use exactly one b
 ### Exercise objects
 
 Every exercise has a `type` and an optional `instruction` (the English heading, such as
-"What does this mean?"). There are ten types.
+"What does this mean?"). There are fifteen types.
 
 When the learner taps Chinese text, the app reads it aloud. It turns this off by itself in
 exercises that contain `audio` content, where the sound is the answer. Any exercise can also
@@ -482,10 +486,165 @@ which a word is not in the grid.
 }
 ```
 
+#### `memoryCards` — the memory game
+
+All cards start face down. The learner flips two at a time; a pair stays up when the two
+cards belong together.
+
+- `pairs`: 2 to 8 items of `{ "id", "left", "right" }`, like `matchPairs`. Each side becomes
+  one card. 4 to 6 pairs is the sweet spot. Good pairs: character ↔ picture, character ↔
+  English, character ↔ pinyin (`"tapToSpeak": false`), `audio` ↔ character.
+
+```json
+{
+  "type": "memoryCards",
+  "instruction": "Find the pairs",
+  "pairs": [
+    { "id": "cat", "left": { "kind": "hanzi", "hanzi": "猫", "pinyin": "māo" }, "right": { "kind": "image", "emoji": "🐱", "label": "cat" } },
+    { "id": "dog", "left": { "kind": "hanzi", "hanzi": "狗", "pinyin": "gǒu" }, "right": { "kind": "image", "emoji": "🐶", "label": "dog" } },
+    { "id": "tea", "left": { "kind": "hanzi", "hanzi": "茶", "pinyin": "chá" }, "right": { "kind": "image", "emoji": "🍵", "label": "tea" } },
+    { "id": "water", "left": { "kind": "hanzi", "hanzi": "水", "pinyin": "shuǐ" }, "right": { "kind": "image", "emoji": "💧", "label": "water" } }
+  ]
+}
+```
+
+#### `sortGroups` — sort cards into groups
+
+Cards come one at a time and the learner taps the group each one belongs to. Use it for
+categories (food / drink), grammar (二 / 两, 不 / 没), tones (1st / 3rd), people / places…
+
+- `groups`: 2 to 4 items of `{ "id", "label", "emoji"? }`.
+- `items`: at least 4 (6 to 8 is best) items of `{ "content", "group" }`, where `group` is a
+  group `id`. Every card must belong clearly to exactly one group.
+
+```json
+{
+  "type": "sortGroups",
+  "instruction": "Food or drink?",
+  "groups": [
+    { "id": "food", "label": "Food", "emoji": "🍜" },
+    { "id": "drink", "label": "Drink", "emoji": "🥤" }
+  ],
+  "items": [
+    { "content": { "kind": "hanzi", "hanzi": "米饭", "pinyin": "mǐfàn" }, "group": "food" },
+    { "content": { "kind": "hanzi", "hanzi": "茶", "pinyin": "chá" }, "group": "drink" },
+    { "content": { "kind": "hanzi", "hanzi": "饺子", "pinyin": "jiǎozi" }, "group": "food" },
+    { "content": { "kind": "hanzi", "hanzi": "水", "pinyin": "shuǐ" }, "group": "drink" }
+  ]
+}
+```
+
+#### `speedRound` — match or no match, against the clock
+
+The learner presses Start, then sees two cards at a time and answers "Match" or "No match"
+as fast as they can. The round is passed with 80% right.
+
+- `items`: at least 4 (8 to 10 is best) items of `{ "top", "bottom", "match" }`. `match` is
+  `true` or `false`; mix both, about half each. A "no match" card should be a plausible
+  mix-up (another word from the lesson), not something absurd.
+- `seconds` (optional): time for the whole round. *Default: 6 seconds per item.*
+
+```json
+{
+  "type": "speedRound",
+  "instruction": "Match or no match?",
+  "items": [
+    { "top": { "kind": "hanzi", "hanzi": "你好", "pinyin": "nǐ hǎo" }, "bottom": { "kind": "text", "text": "hello" }, "match": true },
+    { "top": { "kind": "hanzi", "hanzi": "谢谢", "pinyin": "xièxie" }, "bottom": { "kind": "text", "text": "goodbye" }, "match": false },
+    { "top": { "kind": "hanzi", "hanzi": "猫", "pinyin": "māo" }, "bottom": { "kind": "image", "emoji": "🐱", "label": "cat" }, "match": true },
+    { "top": { "kind": "hanzi", "hanzi": "茶", "pinyin": "chá" }, "bottom": { "kind": "image", "emoji": "💧", "label": "water" }, "match": false }
+  ]
+}
+```
+
+#### `conversation` — a role-play chat
+
+A chat with a character. Their lines appear as bubbles and are read aloud; at each `reply`
+step the learner chooses what to say. A wrong choice can be tried again.
+
+- `partner`: `{ "name", "avatar" }`; the avatar is one emoji. `me` (optional) is the
+  learner's `{ "name", "avatar" }`. *Default: "You", 🙂.*
+- `title` (optional): the scene, such as "At the café".
+- `steps`: in order, items of either
+  - `{ "kind": "line", "content", "translation"? }`: what the partner says (`sentence`,
+    `hanzi` or `text`);
+  - `{ "kind": "reply", "prompt"?, "options", "answer" }`: the learner's turn. `options` are
+    2 or 3 `{ "id", "content" }` (`sentence`, `hanzi` or `text`); only one fits. `prompt` is
+    an optional hint such as "Say you are a student".
+- Write 3 to 5 replies. Each wrong option should be good Chinese that doesn't fit *here*.
+
+```json
+{
+  "type": "conversation",
+  "instruction": "Order a drink",
+  "title": "At the café",
+  "partner": { "name": "Waiter", "avatar": "🧑‍🍳" },
+  "steps": [
+    {
+      "kind": "line",
+      "content": { "kind": "sentence", "tokens": [{ "hanzi": "你", "pinyin": "nǐ", "hint": "you" }, { "hanzi": "喝", "pinyin": "hē", "hint": "to drink" }, { "hanzi": "什么", "pinyin": "shénme", "hint": "what" }, { "hanzi": "？" }] },
+      "translation": "What will you drink?"
+    },
+    {
+      "kind": "reply",
+      "prompt": "Ask for tea",
+      "options": [
+        { "id": "tea", "content": { "kind": "sentence", "tokens": [{ "hanzi": "我", "pinyin": "wǒ" }, { "hanzi": "喝", "pinyin": "hē" }, { "hanzi": "茶", "pinyin": "chá" }, { "hanzi": "。" }] } },
+        { "id": "student", "content": { "kind": "sentence", "tokens": [{ "hanzi": "我", "pinyin": "wǒ" }, { "hanzi": "是", "pinyin": "shì" }, { "hanzi": "学生", "pinyin": "xuésheng" }, { "hanzi": "。" }] } }
+      ],
+      "answer": "tea"
+    },
+    { "kind": "line", "content": { "kind": "hanzi", "hanzi": "好的。", "pinyin": "hǎo de" }, "translation": "OK." },
+    {
+      "kind": "reply",
+      "options": [
+        { "id": "thanks", "content": { "kind": "hanzi", "hanzi": "谢谢！", "pinyin": "xièxie" } },
+        { "id": "sorry", "content": { "kind": "hanzi", "hanzi": "对不起！", "pinyin": "duìbuqǐ" } }
+      ],
+      "answer": "thanks"
+    }
+  ]
+}
+```
+
+#### `spotMistake` — tap the wrong word
+
+A sentence with one mistake. The learner taps the wrong word; then the app shows the fix and
+the explanation.
+
+- `sentence`: a `sentence` object written **with** the mistake, and no blanks.
+- `wrong`: the wrong word, exactly as written in **one** token of the sentence.
+- `fix`: what it should be.
+- `prompt` (optional): context, usually the English meaning, so the mistake is clear.
+- `explanation` (optional): one short sentence on why.
+- Only one word may be wrong, and the fix must be the only reasonable correction.
+
+```json
+{
+  "type": "spotMistake",
+  "instruction": "Tap the wrong word",
+  "prompt": { "kind": "text", "text": "I have two older sisters." },
+  "sentence": {
+    "kind": "sentence",
+    "tokens": [
+      { "hanzi": "我", "pinyin": "wǒ" },
+      { "hanzi": "有", "pinyin": "yǒu" },
+      { "hanzi": "二", "pinyin": "èr" },
+      { "hanzi": "个", "pinyin": "gè" },
+      { "hanzi": "姐姐", "pinyin": "jiějie" },
+      { "hanzi": "。" }
+    ]
+  },
+  "wrong": "二",
+  "fix": "两",
+  "explanation": "Before a measure word like 个, “two” is 两, not 二."
+}
+```
+
 ## Exercise catalogue
 
 These are the 24 exercise types learners know, numbered as on the app's "Exercise types"
-page. Each one is one of the ten `type`s above with a particular combination of content.
+page. Each one is one of the fifteen `type`s above with a particular combination of content.
 
 **Vocabulary and characters**
 
@@ -529,6 +688,16 @@ page. Each one is one of the ten `type`s above with a particular combination of 
 | 4.3 | Complete the dialogue | `multipleChoice` | `chat` with one blank line | 2–3 × `sentence` |
 | 4.4 | Fill several blanks | `fillBlanks` | optional English `text` | bank of words |
 | 4.5 | Put the dialogue in order | `wordBank` with `"layout": "lines"` | `text` describing the situation | 3–5 whole lines as tiles |
+
+**Games**
+
+| # | Name | `type` | Prompt | Options / sides |
+|---|---|---|---|---|
+| 5.1 | Memory cards | `memoryCards` | — | 4–6 pairs |
+| 5.2 | Sort into groups | `sortGroups` | — | 2–4 groups, 6–8 cards |
+| 5.3 | Speed round | `speedRound` | — | 8–10 match / no-match pairs |
+| 5.4 | Role-play conversation | `conversation` | — | partner lines + 3–5 replies |
+| 5.5 | Spot the mistake | `spotMistake` | optional English `text` | a sentence with one wrong word |
 
 **Extra**
 
@@ -618,13 +787,14 @@ Notes for the listening types:
 
 ## Checklist
 
-Check every point before you send the file. The app rejects files that break the first six.
+Check every point before you send the file. The app rejects files that break the first seven.
 
 1. The output is valid JSON: double quotes, no comments, no trailing commas.
 2. The top level has `title` and a non-empty `exercises` list.
 3. Every exercise `type` is one of `multipleChoice`, `matchPairs`, `wordBank`, `typePinyin`,
-   `tones`, `fillBlanks`, `buildCharacter`, `wordSearch`, `strokeDraw`, `story`, and every content `kind` is one of `text`, `hanzi`, `audio`, `image`, `sentence`,
-   `chat`.
+   `tones`, `fillBlanks`, `buildCharacter`, `wordSearch`, `strokeDraw`, `story`,
+   `memoryCards`, `sortGroups`, `speedRound`, `conversation` or `spotMistake`, and every
+   content `kind` is one of `text`, `hanzi`, `audio`, `image`, `sentence`, `chat`.
 4. In every `multipleChoice` and every story question, `answer` equals the `id` of exactly
    one option, and ids are unique.
 5. In every `wordBank`, each tile used in `acceptedAnswers` is available in `answer` +
@@ -633,10 +803,15 @@ Check every point before you send the file. The app rejects files that break the
    pinyin syllable per character, separated by spaces; every `fillBlanks` has one answer per
    blank; every `wordSearch` word lies in a straight line in a grid whose rows are all the
    same length; no `typePinyin` prompt shows pinyin.
-7. Exactly one option is correct, and no distractor is also a valid answer (in
+7. `memoryCards` has 2–8 pairs; `sortGroups` has 2–4 groups and every item's `group` is one
+   of their ids; `speedRound` has at least 4 items mixing `true` and `false`; every
+   `conversation` has a `partner` and at least one `reply`, whose `answer` is one of its
+   option ids; in `spotMistake`, `wrong` is exactly one token of the sentence and differs
+   from `fix`.
+8. Exactly one option is correct, and no distractor is also a valid answer (in
    `fillBlanks`, no distractor may also fit its gap).
-8. Pinyin has tone marks and matches the characters; characters are simplified.
+9. Pinyin has tone marks and matches the characters; characters are simplified.
    `buildCharacter` parts are the character's real components, in reading order.
-9. Listening exercises do not reveal the answer in text, and "Pinyin → characters"
+10. Listening exercises do not reveal the answer in text, and "Pinyin → characters"
    exercises have no `pinyin` map.
-10. The number of exercises and the types match what I asked for.
+11. The number of exercises and the types match what I asked for.

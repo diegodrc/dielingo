@@ -48,51 +48,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "猴",
-        "pinyin": "hóu",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🐒",
-            "label": "monkey"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🐖",
-            "label": "pig"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🐕",
-            "label": "dog"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "🐓",
-            "label": "rooster"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -147,58 +102,120 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the word for each picture",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "dragon"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "龙",
             "pinyin": "lóng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐉",
+            "label": "dragon"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "snake"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "蛇",
             "pinyin": "shé"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐍",
+            "label": "snake"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "horse"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "马",
             "pinyin": "mǎ"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐎",
+            "label": "horse"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "sheep, goat"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "羊",
             "pinyin": "yáng"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐐",
+            "label": "goat"
+          }
+        },
+        {
+          "id": "p5",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "猴",
+            "pinyin": "hóu"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐒",
+            "label": "monkey"
+          }
+        },
+        {
+          "id": "p6",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "鸡",
+            "pinyin": "jī"
+          },
+          "right": {
+            "kind": "image",
+            "emoji": "🐓",
+            "label": "rooster"
           }
         }
       ]
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "How many animals are in the Chinese zodiac (十二生肖)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "12"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "10"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "8"
+          }
+        }
+      ],
+      "answer": "o1"
     },
     {
       "type": "matchPairs",
@@ -255,36 +272,86 @@
       ]
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "How many animals are in the Chinese zodiac (十二生肖)?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "First six signs or last six?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "12"
-          }
+          "id": "first",
+          "label": "Rat → Snake",
+          "emoji": "1️⃣"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "10"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "8"
-          }
+          "id": "last",
+          "label": "Horse → Pig",
+          "emoji": "2️⃣"
         }
       ],
-      "answer": "o1"
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "鼠",
+            "pinyin": "shǔ"
+          },
+          "group": "first"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "虎",
+            "pinyin": "hǔ"
+          },
+          "group": "first"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "龙",
+            "pinyin": "lóng"
+          },
+          "group": "first"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "蛇",
+            "pinyin": "shé"
+          },
+          "group": "first"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "马",
+            "pinyin": "mǎ"
+          },
+          "group": "last"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "猴",
+            "pinyin": "hóu"
+          },
+          "group": "last"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "狗",
+            "pinyin": "gǒu"
+          },
+          "group": "last"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "猪",
+            "pinyin": "zhū"
+          },
+          "group": "last"
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -319,68 +386,107 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Someone born in 2000 is a…"
-      },
-      "options": [
+      "type": "speedRound",
+      "instruction": "Born in this year: is this the animal?",
+      "items": [
         {
-          "id": "o1",
-          "content": {
+          "top": {
             "kind": "text",
-            "text": "Dragon 龙"
-          }
+            "text": "2026"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "马",
+            "pinyin": "mǎ"
+          },
+          "match": true
         },
         {
-          "id": "o2",
-          "content": {
+          "top": {
             "kind": "text",
-            "text": "Rat 鼠"
-          }
+            "text": "2000"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "龙",
+            "pinyin": "lóng"
+          },
+          "match": true
         },
         {
-          "id": "o3",
-          "content": {
+          "top": {
             "kind": "text",
-            "text": "Horse 马"
-          }
+            "text": "1996"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "牛",
+            "pinyin": "niú"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "text",
+            "text": "2024"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "龙",
+            "pinyin": "lóng"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "text",
+            "text": "2025"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "蛇",
+            "pinyin": "shé"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "text",
+            "text": "2020"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "猪",
+            "pinyin": "zhū"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "text",
+            "text": "1990"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "马",
+            "pinyin": "mǎ"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "text",
+            "text": "2023"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "狗",
+            "pinyin": "gǒu"
+          },
+          "match": false
         }
       ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Someone born in 1996 is a…"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Rat 鼠"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Ox 牛"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Pig 猪"
-          }
-        }
-      ],
-      "answer": "o1"
+      "seconds": 60
     },
     {
       "type": "multipleChoice",
@@ -415,100 +521,58 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which animal is loyal, honest and faithful?"
-      },
-      "options": [
+      "type": "matchPairs",
+      "instruction": "Match each animal to its personality",
+      "pairs": [
         {
-          "id": "o1",
-          "content": {
+          "id": "p1",
+          "left": {
             "kind": "text",
-            "text": "狗 dog"
+            "text": "loyal and honest"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "狗",
+            "pinyin": "gǒu"
           }
         },
         {
-          "id": "o2",
-          "content": {
+          "id": "p2",
+          "left": {
             "kind": "text",
-            "text": "猴 monkey"
+            "text": "hardworking"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "牛",
+            "pinyin": "niú"
           }
         },
         {
-          "id": "o3",
-          "content": {
+          "id": "p3",
+          "left": {
             "kind": "text",
-            "text": "蛇 snake"
+            "text": "brave and bold"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "虎",
+            "pinyin": "hǔ"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "text",
+            "text": "gentle and kind"
+          },
+          "right": {
+            "kind": "hanzi",
+            "hanzi": "兔",
+            "pinyin": "tù"
           }
         }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which animal is hardworking and dependable?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "牛 ox"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "兔 rabbit"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "龙 dragon"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which animal is brave, confident and bold?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "虎 tiger"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "羊 goat"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "猪 pig"
-          }
-        }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "multipleChoice",

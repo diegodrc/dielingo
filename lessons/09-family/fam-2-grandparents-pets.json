@@ -89,36 +89,86 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Why do mom’s parents have 外 (outside) in their names?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Dad’s side or mom’s side? (外 = mom’s side)",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "外 marks the mother’s side of the family"
-          }
+          "id": "dad",
+          "label": "Dad’s side",
+          "emoji": "👨"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "They live outside the city"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "They are foreigners"
-          }
+          "id": "mom",
+          "label": "Mom’s side",
+          "emoji": "👩"
         }
       ],
-      "answer": "o1"
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "爷爷",
+            "pinyin": "yéye"
+          },
+          "group": "dad"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "奶奶",
+            "pinyin": "nǎinai"
+          },
+          "group": "dad"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "姑姑",
+            "pinyin": "gūgu"
+          },
+          "group": "dad"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "叔叔",
+            "pinyin": "shūshu"
+          },
+          "group": "dad"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "外公",
+            "pinyin": "wàigōng"
+          },
+          "group": "mom"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "外婆",
+            "pinyin": "wàipó"
+          },
+          "group": "mom"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "舅舅",
+            "pinyin": "jiùjiu"
+          },
+          "group": "mom"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "阿姨",
+            "pinyin": "āyí"
+          },
+          "group": "mom"
+        }
+      ]
     },
     {
       "type": "matchPairs",
@@ -175,90 +225,90 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
-      "pairs": [
-        {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "aunt (dad's sister)"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "姑姑",
-            "pinyin": "gūgu"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "aunt (mom's sister); auntie"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "阿姨",
-            "pinyin": "āyí"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "uncle (dad's younger brother); mister"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "叔叔",
-            "pinyin": "shūshu"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "uncle (mom's brother)"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "舅舅",
-            "pinyin": "jiùjiu"
-          }
-        }
-      ]
-    },
-    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
         "kind": "text",
-        "text": "Your mom’s brother is your…"
+        "text": "Why do mom’s parents have 外 (outside) in their names?"
       },
       "options": [
         {
           "id": "o1",
           "content": {
             "kind": "text",
-            "text": "舅舅 jiùjiu"
+            "text": "外 marks the mother’s side of the family"
           }
         },
         {
           "id": "o2",
           "content": {
             "kind": "text",
-            "text": "叔叔 shūshu"
+            "text": "They live outside the city"
           }
         },
         {
           "id": "o3",
           "content": {
             "kind": "text",
-            "text": "姑姑 gūgu"
+            "text": "They are foreigners"
           }
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "姑姑",
+            "pinyin": "gūgu"
+          },
+          "right": {
+            "kind": "text",
+            "text": "aunt (dad's sister)"
+          }
+        },
+        {
+          "id": "p2",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "阿姨",
+            "pinyin": "āyí"
+          },
+          "right": {
+            "kind": "text",
+            "text": "aunt (mom's sister); auntie"
+          }
+        },
+        {
+          "id": "p3",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "叔叔",
+            "pinyin": "shūshu"
+          },
+          "right": {
+            "kind": "text",
+            "text": "uncle (dad's younger brother); mister"
+          }
+        },
+        {
+          "id": "p4",
+          "left": {
+            "kind": "hanzi",
+            "hanzi": "舅舅",
+            "pinyin": "jiùjiu"
+          },
+          "right": {
+            "kind": "text",
+            "text": "uncle (mom's brother)"
+          }
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -395,38 +445,6 @@
     },
     {
       "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "The radical 犭 comes from 犬 quǎn. What does 犬 mean?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Dog"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Water"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Person"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
       "instruction": "Complete the sentence",
       "prompt": {
         "kind": "sentence",
@@ -535,6 +553,439 @@
         "kitten",
         "are"
       ]
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "爷爷",
+            "pinyin": "yéye"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "grandma (dad's mother)"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "奶奶",
+            "pinyin": "nǎinai"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "grandpa (dad's father)"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "外公",
+            "pinyin": "wàigōng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "grandpa (mom's father)"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "外婆",
+            "pinyin": "wàipó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "grandma (mom's mother)"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "孙子",
+            "pinyin": "sūnzi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "grandma (dad's mother)"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "孙女",
+            "pinyin": "sūnnǚ"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "granddaughter"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "姑姑",
+            "pinyin": "gūgu"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "grandma (mom's mother)"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "舅舅",
+            "pinyin": "jiùjiu"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "uncle (mom's brother)"
+          },
+          "match": true
+        }
+      ]
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Lin Na",
+        "avatar": "👩"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "看！",
+                "pinyin": "kàn",
+                "hint": "to look"
+              },
+              {
+                "hanzi": "这",
+                "pinyin": "zhè",
+                "hint": "this"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "我们",
+                "pinyin": "wǒmen",
+                "hint": "we, us"
+              },
+              {
+                "hanzi": "家",
+                "pinyin": "jiā",
+                "hint": "home, family"
+              },
+              {
+                "hanzi": "的",
+                "pinyin": "de",
+                "hint": "('s, of)"
+              },
+              {
+                "hanzi": "小狗。",
+                "pinyin": "xiǎo gǒu",
+                "hint": "puppy, little dog"
+              }
+            ]
+          },
+          "translation": "Look! This is our family’s puppy."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "真",
+                    "pinyin": "zhēn"
+                  },
+                  {
+                    "hanzi": "漂亮！",
+                    "pinyin": "piàoliang"
+                  },
+                  {
+                    "hanzi": "它",
+                    "pinyin": "tā"
+                  },
+                  {
+                    "hanzi": "叫",
+                    "pinyin": "jiào"
+                  },
+                  {
+                    "hanzi": "什么",
+                    "pinyin": "shénme"
+                  },
+                  {
+                    "hanzi": "名字？",
+                    "pinyin": "míngzi"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "真",
+                    "pinyin": "zhēn"
+                  },
+                  {
+                    "hanzi": "漂亮！",
+                    "pinyin": "piàoliang"
+                  },
+                  {
+                    "hanzi": "它",
+                    "pinyin": "tā"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "你",
+                    "pinyin": "nǐ"
+                  },
+                  {
+                    "hanzi": "奶奶",
+                    "pinyin": "nǎinai"
+                  },
+                  {
+                    "hanzi": "吗？",
+                    "pinyin": "ma"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "它",
+                "pinyin": "tā",
+                "hint": "it"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "贝贝。",
+                "pinyin": "Bèibei",
+                "hint": "(name) Beibei"
+              },
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "家",
+                "pinyin": "jiā",
+                "hint": "home, family"
+              },
+              {
+                "hanzi": "有",
+                "pinyin": "yǒu",
+                "hint": "to have; there is"
+              },
+              {
+                "hanzi": "小狗",
+                "pinyin": "xiǎo gǒu",
+                "hint": "puppy, little dog"
+              },
+              {
+                "hanzi": "吗？",
+                "pinyin": "ma",
+                "hint": "(yes/no question)"
+              }
+            ]
+          },
+          "translation": "Its name is Beibei. Do you have a dog?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "没有，",
+                    "pinyin": "méiyǒu"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "家",
+                    "pinyin": "jiā"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "一",
+                    "pinyin": "yì"
+                  },
+                  {
+                    "hanzi": "只",
+                    "pinyin": "zhī"
+                  },
+                  {
+                    "hanzi": "小猫。",
+                    "pinyin": "xiǎo māo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "没有，",
+                    "pinyin": "méiyǒu"
+                  },
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "家",
+                    "pinyin": "jiā"
+                  },
+                  {
+                    "hanzi": "有",
+                    "pinyin": "yǒu"
+                  },
+                  {
+                    "hanzi": "一",
+                    "pinyin": "yì"
+                  },
+                  {
+                    "hanzi": "口",
+                    "pinyin": "kǒu"
+                  },
+                  {
+                    "hanzi": "小猫。",
+                    "pinyin": "xiǎo māo"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "小猫",
+                "pinyin": "xiǎo māo",
+                "hint": "kitten"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "hint": "to be called"
+              },
+              {
+                "hanzi": "什么？",
+                "pinyin": "shénme",
+                "hint": "what"
+              }
+            ]
+          },
+          "translation": "What’s the kitten called?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "它",
+                    "pinyin": "tā"
+                  },
+                  {
+                    "hanzi": "叫",
+                    "pinyin": "jiào"
+                  },
+                  {
+                    "hanzi": "喵喵！",
+                    "pinyin": "miāomiāo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "它",
+                    "pinyin": "tā"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "小狗！",
+                    "pinyin": "xiǎo gǒu"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        }
+      ],
+      "title": "Meet Beibei 🐶"
     },
     {
       "type": "wordBank",

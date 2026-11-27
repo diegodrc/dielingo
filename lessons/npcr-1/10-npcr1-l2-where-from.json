@@ -37,40 +37,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "What does this mean?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "再见",
-        "pinyin": "zàijiàn",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Goodbye"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Good morning"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Please sit down"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -137,8 +103,8 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
+      "type": "memoryCards",
+      "instruction": "Find the pairs",
       "pairs": [
         {
           "id": "p1",
@@ -198,72 +164,6 @@
             "kind": "hanzi",
             "hanzi": "国",
             "pinyin": "guó"
-          }
-        }
-      ]
-    },
-    {
-      "type": "matchPairs",
-      "instruction": "Tap the matching pairs",
-      "pairs": [
-        {
-          "id": "p1",
-          "left": {
-            "kind": "text",
-            "text": "teacher"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "老师",
-            "pinyin": "lǎoshī"
-          }
-        },
-        {
-          "id": "p2",
-          "left": {
-            "kind": "text",
-            "text": "you (polite)"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "您",
-            "pinyin": "nín"
-          }
-        },
-        {
-          "id": "p3",
-          "left": {
-            "kind": "text",
-            "text": "to be"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "是",
-            "pinyin": "shì"
-          }
-        },
-        {
-          "id": "p4",
-          "left": {
-            "kind": "text",
-            "text": "which"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "哪",
-            "pinyin": "nǎ"
-          }
-        },
-        {
-          "id": "p5",
-          "left": {
-            "kind": "text",
-            "text": "person"
-          },
-          "right": {
-            "kind": "hanzi",
-            "hanzi": "人",
-            "pinyin": "rén"
           }
         }
       ]
@@ -331,51 +231,90 @@
       "tapToSpeak": false
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Listen. Which pinyin has the right tones?",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "早上",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "zǎoshang"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "záoshàng"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "zàoshāng"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "text",
-            "text": "zāoshǎng"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "tones",
       "instruction": "Choose the tone of each syllable",
       "word": "中国",
       "pinyin": "Zhōng guó",
       "meaning": "China"
+    },
+    {
+      "type": "sortGroups",
+      "instruction": "Asia, Europe or the Americas?",
+      "groups": [
+        {
+          "id": "asia",
+          "label": "Asia",
+          "emoji": "🌏"
+        },
+        {
+          "id": "europe",
+          "label": "Europe",
+          "emoji": "🏰"
+        },
+        {
+          "id": "americas",
+          "label": "Americas",
+          "emoji": "🌎"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          },
+          "group": "asia"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "德国",
+            "pinyin": "Déguó"
+          },
+          "group": "europe"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "英国",
+            "pinyin": "Yīngguó"
+          },
+          "group": "europe"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "俄罗斯",
+            "pinyin": "Éluósī"
+          },
+          "group": "europe"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "美国",
+            "pinyin": "Měiguó"
+          },
+          "group": "americas"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "加拿大",
+            "pinyin": "Jiānádà"
+          },
+          "group": "americas"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "巴西",
+            "pinyin": "Bāxī"
+          },
+          "group": "americas"
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -551,6 +490,37 @@
       "answer": "o1"
     },
     {
+      "type": "spotMistake",
+      "instruction": "Tap the wrong word",
+      "sentence": {
+        "kind": "sentence",
+        "tokens": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "德国",
+            "pinyin": "Déguó"
+          },
+          {
+            "hanzi": "。"
+          }
+        ]
+      },
+      "wrong": "德国",
+      "fix": "德国人",
+      "prompt": {
+        "kind": "text",
+        "text": "He is German."
+      },
+      "explanation": "Country + 人 = a person from that country."
+    },
+    {
       "type": "wordBank",
       "instruction": "Write this in Chinese",
       "prompt": {
@@ -581,93 +551,11 @@
       }
     },
     {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "I am Chinese."
-      },
-      "answer": [
-        "我",
-        "是",
-        "中国人"
-      ],
-      "distractors": [
-        "美国人",
-        "不",
-        "他"
-      ],
-      "pinyin": {
-        "我": "wǒ",
-        "是": "shì",
-        "中国人": "Zhōngguórén",
-        "美国人": "Měiguórén",
-        "不": "bù",
-        "他": "tā"
-      }
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "He is not American."
-      },
-      "answer": [
-        "他",
-        "不",
-        "是",
-        "美国人"
-      ],
-      "distractors": [
-        "也",
-        "吗",
-        "英国人"
-      ],
-      "pinyin": {
-        "他": "tā",
-        "不": "bù",
-        "是": "shì",
-        "美国人": "Měiguórén",
-        "也": "yě",
-        "吗": "ma",
-        "英国人": "Yīngguórén"
-      }
-    },
-    {
       "type": "tones",
       "instruction": "Choose the tone of each syllable",
       "word": "再见",
       "pinyin": "zài jiàn",
       "meaning": "goodbye"
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Write this in Chinese",
-      "prompt": {
-        "kind": "text",
-        "text": "Are you from Beijing?"
-      },
-      "answer": [
-        "你",
-        "是",
-        "北京人",
-        "吗"
-      ],
-      "distractors": [
-        "上海人",
-        "呢",
-        "不"
-      ],
-      "pinyin": {
-        "你": "nǐ",
-        "是": "shì",
-        "北京人": "Běijīngrén",
-        "吗": "ma",
-        "上海人": "Shànghǎirén",
-        "呢": "ne",
-        "不": "bù"
-      }
     },
     {
       "type": "wordBank",
@@ -744,6 +632,108 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the UK"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "美国",
+            "pinyin": "Měiguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the USA"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "英国",
+            "pinyin": "Yīngguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Shanghai"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "德国",
+            "pinyin": "Déguó"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Canada"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "加拿大",
+            "pinyin": "Jiānádà"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Canada"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "巴西",
+            "pinyin": "Bāxī"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Brazil"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "北京",
+            "pinyin": "Běijīng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "Beijing"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "上海",
+            "pinyin": "Shànghǎi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the UK"
+          },
+          "match": false
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -1226,6 +1216,33 @@
     },
     {
       "type": "multipleChoice",
+      "instruction": "Listen. True or false: “The speaker is American.”",
+      "prompt": {
+        "kind": "audio",
+        "speak": "我是英国人，不是美国人。",
+        "slow": true
+      },
+      "options": [
+        {
+          "id": "true",
+          "content": {
+            "kind": "text",
+            "text": "True"
+          }
+        },
+        {
+          "id": "false",
+          "content": {
+            "kind": "text",
+            "text": "False"
+          }
+        }
+      ],
+      "answer": "false",
+      "shuffle": false
+    },
+    {
+      "type": "multipleChoice",
       "instruction": "Complete the chat",
       "prompt": {
         "kind": "chat",
@@ -1316,33 +1333,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Listen. True or false: “The speaker is American.”",
-      "prompt": {
-        "kind": "audio",
-        "speak": "我是英国人，不是美国人。",
-        "slow": true
-      },
-      "options": [
-        {
-          "id": "true",
-          "content": {
-            "kind": "text",
-            "text": "True"
-          }
-        },
-        {
-          "id": "false",
-          "content": {
-            "kind": "text",
-            "text": "False"
-          }
-        }
-      ],
-      "answer": "false",
-      "shuffle": false
-    },
-    {
       "type": "wordBank",
       "instruction": "Put the conversation in order",
       "prompt": {
@@ -1410,6 +1400,276 @@
       "pinyin": "rén",
       "meaning": "person",
       "guide": "full"
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Teacher Chen",
+        "avatar": "👩‍🏫"
+      },
+      "steps": [
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "早上好！",
+                "pinyin": "zǎoshang hǎo",
+                "hint": "good morning"
+              }
+            ]
+          },
+          "translation": "Good morning!"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "陈老师，",
+                    "pinyin": "Chén lǎoshī"
+                  },
+                  {
+                    "hanzi": "早上好！",
+                    "pinyin": "zǎoshang hǎo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "陈老师，",
+                    "pinyin": "Chén lǎoshī"
+                  },
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "哪",
+                "pinyin": "nǎ",
+                "hint": "which"
+              },
+              {
+                "hanzi": "国",
+                "pinyin": "guó",
+                "hint": "country"
+              },
+              {
+                "hanzi": "人？",
+                "pinyin": "rén",
+                "hint": "person"
+              }
+            ]
+          },
+          "translation": "Where are you from?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "美国人。",
+                    "pinyin": "Měiguórén"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "美国。",
+                    "pinyin": "Měiguó"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "你",
+                "pinyin": "nǐ",
+                "hint": "you"
+              },
+              {
+                "hanzi": "好！",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "是",
+                "pinyin": "shì",
+                "hint": "to be"
+              },
+              {
+                "hanzi": "你们",
+                "pinyin": "nǐmen",
+                "hint": "you (plural)"
+              },
+              {
+                "hanzi": "的",
+                "pinyin": "de",
+                "hint": "('s, of)"
+              },
+              {
+                "hanzi": "老师。",
+                "pinyin": "lǎoshī",
+                "hint": "teacher"
+              }
+            ]
+          },
+          "translation": "Hello! I’m your teacher."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "老师，",
+                    "pinyin": "lǎoshī"
+                  },
+                  {
+                    "hanzi": "您",
+                    "pinyin": "nín"
+                  },
+                  {
+                    "hanzi": "贵姓？",
+                    "pinyin": "guìxìng"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "老师，",
+                    "pinyin": "lǎoshī"
+                  },
+                  {
+                    "hanzi": "您",
+                    "pinyin": "nín"
+                  },
+                  {
+                    "hanzi": "是",
+                    "pinyin": "shì"
+                  },
+                  {
+                    "hanzi": "哪",
+                    "pinyin": "nǎ"
+                  },
+                  {
+                    "hanzi": "国？",
+                    "pinyin": "guó"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "Ask her surname politely"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "我",
+                "pinyin": "wǒ",
+                "hint": "I, me"
+              },
+              {
+                "hanzi": "姓",
+                "pinyin": "xìng",
+                "hint": "surname; to be surnamed"
+              },
+              {
+                "hanzi": "陈。",
+                "pinyin": "Chén",
+                "hint": "Chen (surname)"
+              }
+            ]
+          },
+          "translation": "My surname is Chen."
+        }
+      ],
+      "title": "The new teacher",
+      "me": {
+        "name": "Dawei",
+        "avatar": "🧑"
+      }
     },
     {
       "type": "buildCharacter",

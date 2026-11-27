@@ -89,122 +89,137 @@
       ]
     },
     {
-      "type": "matchPairs",
-      "instruction": "Match the radical to its meaning",
+      "type": "memoryCards",
+      "instruction": "Find each radical’s meaning",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "person"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "亻",
             "pinyin": "dānrénpáng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "person"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "food"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "饣",
             "pinyin": "shízìpáng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "food"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "speech"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "讠",
             "pinyin": "yánzìpáng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "speech"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "roof, house"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "宀",
             "pinyin": "bǎogàitóu"
+          },
+          "right": {
+            "kind": "text",
+            "text": "roof, house"
           }
         }
       ]
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "吃, 喝 and 叫 all have the radical…"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Which radical does it have?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "口 (mouth)"
-          }
+          "id": "kou",
+          "label": "口 mouth",
+          "emoji": "👄"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "女 (woman)"
-          }
+          "id": "nv",
+          "label": "女 woman",
+          "emoji": "👩"
         },
         {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "氵 (water)"
-          }
+          "id": "shui",
+          "label": "氵 water",
+          "emoji": "💧"
         }
       ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which character has the speech radical 讠?"
-      },
-      "options": [
+      "items": [
         {
-          "id": "o1",
           "content": {
-            "kind": "text",
-            "text": "谢 (to thank)"
-          }
+            "kind": "hanzi",
+            "hanzi": "吃"
+          },
+          "group": "kou"
         },
         {
-          "id": "o2",
           "content": {
-            "kind": "text",
-            "text": "妈 (mom)"
-          }
+            "kind": "hanzi",
+            "hanzi": "喝"
+          },
+          "group": "kou"
         },
         {
-          "id": "o3",
           "content": {
-            "kind": "text",
-            "text": "狗 (dog)"
-          }
+            "kind": "hanzi",
+            "hanzi": "叫"
+          },
+          "group": "kou"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "妈"
+          },
+          "group": "nv"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "姐"
+          },
+          "group": "nv"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "她"
+          },
+          "group": "nv"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "没"
+          },
+          "group": "shui"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "洗"
+          },
+          "group": "shui"
         }
-      ],
-      "answer": "o1"
+      ]
     },
     {
       "type": "buildCharacter",
@@ -219,36 +234,6 @@
       "distractors": [
         "口",
         "子"
-      ]
-    },
-    {
-      "type": "buildCharacter",
-      "instruction": "Build the character",
-      "character": "吗",
-      "pinyin": "ma",
-      "meaning": "(yes/no question)",
-      "parts": [
-        "口",
-        "马"
-      ],
-      "distractors": [
-        "女",
-        "木"
-      ]
-    },
-    {
-      "type": "buildCharacter",
-      "instruction": "Build the character",
-      "character": "好",
-      "pinyin": "hǎo",
-      "meaning": "good, well",
-      "parts": [
-        "女",
-        "子"
-      ],
-      "distractors": [
-        "口",
-        "马"
       ]
     },
     {
@@ -286,6 +271,148 @@
     {
       "type": "buildCharacter",
       "instruction": "Build the character",
+      "character": "吗",
+      "pinyin": "ma",
+      "meaning": "(yes/no question)",
+      "parts": [
+        "口",
+        "马"
+      ],
+      "distractors": [
+        "女",
+        "木"
+      ]
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Does the character have this radical?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "妈"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "女",
+            "pinyin": "nǚ"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "说"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "讠",
+            "pinyin": "yánzìpáng"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "你"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "氵",
+            "pinyin": "sāndiǎnshuǐ"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "狗"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "犭",
+            "pinyin": "fǎnquǎnpáng"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "饭"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "饣",
+            "pinyin": "shízìpáng"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "家"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "口",
+            "pinyin": "kǒu"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "吃"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "口",
+            "pinyin": "kǒu"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "他"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "女",
+            "pinyin": "nǚ"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "谢"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "讠",
+            "pinyin": "yánzìpáng"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "喝"
+          },
+          "bottom": {
+            "kind": "hanzi",
+            "hanzi": "氵",
+            "pinyin": "sāndiǎnshuǐ"
+          },
+          "match": false
+        }
+      ],
+      "seconds": 60
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "A pig under a roof: build “home”",
       "character": "家",
       "pinyin": "jiā",
       "meaning": "home, family",
@@ -297,116 +424,6 @@
         "口",
         "木"
       ]
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "家 is a roof 宀 with a pig 豕 under it. What does it mean?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "home"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "farm"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "roof"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "buildCharacter",
-      "instruction": "Which parts make this character?",
-      "character": "您",
-      "pinyin": "nín",
-      "meaning": "you (polite)",
-      "parts": [
-        "你",
-        "心"
-      ],
-      "distractors": [
-        "女",
-        "口"
-      ],
-      "showCharacter": true
-    },
-    {
-      "type": "buildCharacter",
-      "instruction": "Build the character",
-      "character": "美",
-      "pinyin": "měi",
-      "meaning": "beautiful",
-      "parts": [
-        "羊",
-        "大"
-      ],
-      "distractors": [
-        "木",
-        "小"
-      ]
-    },
-    {
-      "type": "buildCharacter",
-      "instruction": "Build the character",
-      "character": "岁",
-      "pinyin": "suì",
-      "meaning": "years old",
-      "parts": [
-        "山",
-        "夕"
-      ],
-      "distractors": [
-        "日",
-        "口"
-      ]
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "国 is 囗 (a border) with 玉 (jade) inside. What does it mean?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "country"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "jade"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "border"
-          }
-        }
-      ],
-      "answer": "o1"
     },
     {
       "type": "matchPairs",
@@ -463,36 +480,69 @@
       ]
     },
     {
+      "type": "buildCharacter",
+      "instruction": "Which parts make this character?",
+      "character": "您",
+      "pinyin": "nín",
+      "meaning": "you (polite)",
+      "parts": [
+        "你",
+        "心"
+      ],
+      "distractors": [
+        "女",
+        "口"
+      ],
+      "showCharacter": true
+    },
+    {
       "type": "multipleChoice",
-      "instruction": "Choose the right answer",
+      "instruction": "What does this mean?",
       "prompt": {
-        "kind": "text",
-        "text": "人, 入 and 八 look alike. Which one means “to enter”?"
+        "kind": "hanzi",
+        "hanzi": "森",
+        "pinyin": "sēn",
+        "speak": true
       },
       "options": [
         {
           "id": "o1",
           "content": {
             "kind": "text",
-            "text": "入"
+            "text": "forest"
           }
         },
         {
           "id": "o2",
           "content": {
             "kind": "text",
-            "text": "人"
+            "text": "crowd"
           }
         },
         {
           "id": "o3",
           "content": {
             "kind": "text",
-            "text": "八"
+            "text": "person"
           }
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "美",
+      "pinyin": "měi",
+      "meaning": "beautiful",
+      "parts": [
+        "羊",
+        "大"
+      ],
+      "distractors": [
+        "木",
+        "小"
+      ]
     },
     {
       "type": "multipleChoice",
@@ -525,6 +575,21 @@
         }
       ],
       "answer": "o1"
+    },
+    {
+      "type": "buildCharacter",
+      "instruction": "Build the character",
+      "character": "岁",
+      "pinyin": "suì",
+      "meaning": "years old",
+      "parts": [
+        "山",
+        "夕"
+      ],
+      "distractors": [
+        "日",
+        "口"
+      ]
     },
     {
       "type": "wordSearch",

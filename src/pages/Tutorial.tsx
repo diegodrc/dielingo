@@ -110,6 +110,9 @@ const steps: Step[] = [
           <li>
             <span aria-hidden="true">✍️</span> Draw characters stroke by stroke
           </li>
+          <li>
+            <span aria-hidden="true">🎮</span> Play games: memory cards, speed rounds and role-play chats
+          </li>
         </ul>
       </>
     ),

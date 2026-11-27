@@ -48,51 +48,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Select the correct image",
-      "prompt": {
-        "kind": "hanzi",
-        "hanzi": "麻将",
-        "pinyin": "májiàng",
-        "speak": true
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "image",
-            "emoji": "🀄",
-            "label": "mahjong"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "image",
-            "emoji": "🖌️",
-            "label": "calligraphy"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "image",
-            "emoji": "🍵",
-            "label": "tea"
-          }
-        },
-        {
-          "id": "o4",
-          "content": {
-            "kind": "image",
-            "emoji": "🧧",
-            "label": "red envelope"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "matchPairs",
       "instruction": "Tap the matching pairs",
       "pairs": [
@@ -148,6 +103,51 @@
     },
     {
       "type": "multipleChoice",
+      "instruction": "Select the correct image",
+      "prompt": {
+        "kind": "hanzi",
+        "hanzi": "麻将",
+        "pinyin": "májiàng",
+        "speak": true
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "image",
+            "emoji": "🀄",
+            "label": "mahjong"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "image",
+            "emoji": "🖌️",
+            "label": "calligraphy"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "image",
+            "emoji": "🍵",
+            "label": "tea"
+          }
+        },
+        {
+          "id": "o4",
+          "content": {
+            "kind": "image",
+            "emoji": "🧧",
+            "label": "red envelope"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
       "instruction": "What does this mean?",
       "prompt": {
         "kind": "hanzi",
@@ -188,55 +188,55 @@
       "answer": "o1"
     },
     {
-      "type": "matchPairs",
-      "instruction": "Famous Chinese people",
+      "type": "memoryCards",
+      "instruction": "Famous Chinese people: find the pairs",
       "pairs": [
         {
           "id": "p1",
           "left": {
-            "kind": "text",
-            "text": "Confucius"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "孔子",
             "pinyin": "Kǒngzǐ"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Confucius"
           }
         },
         {
           "id": "p2",
           "left": {
-            "kind": "text",
-            "text": "Li Bai (poet)"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "李白",
             "pinyin": "Lǐ Bái"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Li Bai (poet)"
           }
         },
         {
           "id": "p3",
           "left": {
-            "kind": "text",
-            "text": "Jackie Chan"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "成龙",
             "pinyin": "Chéng Lóng"
+          },
+          "right": {
+            "kind": "text",
+            "text": "Jackie Chan"
           }
         },
         {
           "id": "p4",
           "left": {
-            "kind": "text",
-            "text": "(name) Jack Ma"
-          },
-          "right": {
             "kind": "hanzi",
             "hanzi": "马云",
             "pinyin": "Mǎ Yún"
+          },
+          "right": {
+            "kind": "text",
+            "text": "(name) Jack Ma"
           }
         }
       ]
@@ -296,36 +296,86 @@
       ]
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Who is 贝利, the 球王 (“king of football”)?"
-      },
-      "options": [
+      "type": "sortGroups",
+      "instruction": "Chinese or from abroad?",
+      "groups": [
         {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Pelé"
-          }
+          "id": "zh",
+          "label": "Chinese",
+          "emoji": "🇨🇳"
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Neymar"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Einstein"
-          }
+          "id": "world",
+          "label": "From abroad",
+          "emoji": "🌍"
         }
       ],
-      "answer": "o1"
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "孔子",
+            "pinyin": "Kǒngzǐ"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "李白",
+            "pinyin": "Lǐ Bái"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "成龙",
+            "pinyin": "Chéng Lóng"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "马云",
+            "pinyin": "Mǎ Yún"
+          },
+          "group": "zh"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "莎士比亚",
+            "pinyin": "Shāshìbǐyà"
+          },
+          "group": "world"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "贝多芬",
+            "pinyin": "Bèiduōfēn"
+          },
+          "group": "world"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "爱因斯坦",
+            "pinyin": "Àiyīnsītǎn"
+          },
+          "group": "world"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "内马尔",
+            "pinyin": "Nèimǎ'ěr"
+          },
+          "group": "world"
+        }
+      ]
     },
     {
       "type": "multipleChoice",
@@ -452,6 +502,148 @@
       "meaning": "kung fu"
     },
     {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
+        "text": "What is 汉服 (hànfú)?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "text",
+            "text": "The traditional clothing of the Han people: flowing robes and wide sleeves"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "text",
+            "text": "A kind of tea"
+          }
+        },
+        {
+          "id": "o3",
+          "content": {
+            "kind": "text",
+            "text": "A kung fu move"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "speedRound",
+      "instruction": "Does the picture match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "大熊猫",
+            "pinyin": "dàxióngmāo"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🐼",
+            "label": "giant panda"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "麻将",
+            "pinyin": "májiàng"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🖌️",
+            "label": "calligraphy"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "书法",
+            "pinyin": "shūfǎ"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🖌️",
+            "label": "calligraphy"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "功夫",
+            "pinyin": "gōngfu"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🥋",
+            "label": "kung fu"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "太极",
+            "pinyin": "tàijí"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🀄",
+            "label": "mahjong"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "春节",
+            "pinyin": "Chūnjié"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🧧",
+            "label": "Spring Festival red envelope"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "李白",
+            "pinyin": "Lǐ Bái"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "📜",
+            "label": "poet"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "成龙",
+            "pinyin": "Chéng Lóng"
+          },
+          "bottom": {
+            "kind": "image",
+            "emoji": "🎻",
+            "label": "violinist"
+          },
+          "match": false
+        }
+      ]
+    },
+    {
       "type": "typePinyin",
       "instruction": "Type the pinyin",
       "prompt": {
@@ -497,6 +689,31 @@
       "instruction": "Choose the right answer",
       "prompt": {
         "kind": "text",
+        "text": "汉 hàn and 韩 hán sound close. Which one means Korea?"
+      },
+      "options": [
+        {
+          "id": "o1",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "韩"
+          }
+        },
+        {
+          "id": "o2",
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "汉"
+          }
+        }
+      ],
+      "answer": "o1"
+    },
+    {
+      "type": "multipleChoice",
+      "instruction": "Choose the right answer",
+      "prompt": {
+        "kind": "text",
         "text": "Which is the largest ethnic group?"
       },
       "options": [
@@ -519,95 +736,6 @@
           "content": {
             "kind": "text",
             "text": "The Mongols 蒙古族"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "汉 hàn and 韩 hán sound close. Which one means Korea?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "韩"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "汉"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "What is 汉服 (hànfú)?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "The traditional clothing of the Han people"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "A kind of tea"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "A kung fu move"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "Which describes Hanfu?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "Flowing robes, wide sleeves and a crossed collar"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "Short trousers and a T-shirt"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "One tight layer of leather"
           }
         }
       ],

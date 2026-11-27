@@ -131,38 +131,6 @@
     },
     {
       "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "山东 (Shandong) means…"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "East of the mountains"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "North of the river"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "Middle of the country"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
-      "type": "multipleChoice",
       "instruction": "What do you hear?",
       "prompt": {
         "kind": "audio",
@@ -202,6 +170,90 @@
       "layout": "grid"
     },
     {
+      "type": "sortGroups",
+      "instruction": "Which direction is in the name?",
+      "groups": [
+        {
+          "id": "n",
+          "label": "North 北",
+          "emoji": "⬆️"
+        },
+        {
+          "id": "s",
+          "label": "South 南",
+          "emoji": "⬇️"
+        },
+        {
+          "id": "e",
+          "label": "East 东",
+          "emoji": "➡️"
+        },
+        {
+          "id": "w",
+          "label": "West 西",
+          "emoji": "⬅️"
+        }
+      ],
+      "items": [
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "北京"
+          },
+          "group": "n"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "河北"
+          },
+          "group": "n"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "南京"
+          },
+          "group": "s"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "云南"
+          },
+          "group": "s"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "山东"
+          },
+          "group": "e"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "东京"
+          },
+          "group": "e"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "西安"
+          },
+          "group": "w"
+        },
+        {
+          "content": {
+            "kind": "hanzi",
+            "hanzi": "广西"
+          },
+          "group": "w"
+        }
+      ]
+    },
+    {
       "type": "tones",
       "instruction": "Choose the tone of each syllable",
       "word": "方向",
@@ -214,14 +266,6 @@
       "character": "北",
       "pinyin": "běi",
       "meaning": "north",
-      "guide": "full"
-    },
-    {
-      "type": "strokeDraw",
-      "instruction": "Trace the character",
-      "character": "东",
-      "pinyin": "dōng",
-      "meaning": "east",
       "guide": "full"
     },
     {
@@ -340,129 +384,211 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Complete the chat",
-      "prompt": {
-        "kind": "chat",
-        "lines": [
-          {
-            "speaker": "Driver",
-            "avatar": "🚕",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "您",
-                  "pinyin": "nín",
-                  "hint": "you (polite)"
-                },
-                {
-                  "hanzi": "好，",
-                  "pinyin": "hǎo",
-                  "hint": "good, well"
-                },
-                {
-                  "hanzi": "去",
-                  "pinyin": "qù",
-                  "hint": "to go"
-                },
-                {
-                  "hanzi": "哪儿？",
-                  "pinyin": "nǎr",
-                  "hint": "where"
-                }
-              ]
-            }
-          },
-          {
-            "speaker": "Passenger",
-            "avatar": "🧑",
-            "side": "right",
-            "blank": true
-          },
-          {
-            "speaker": "Driver",
-            "avatar": "🚕",
-            "content": {
-              "kind": "sentence",
-              "tokens": [
-                {
-                  "hanzi": "请",
-                  "pinyin": "qǐng",
-                  "hint": "please"
-                },
-                {
-                  "hanzi": "上车。",
-                  "pinyin": "shàng chē",
-                  "hint": "to get in (a car)"
-                }
-              ]
-            }
-          }
-        ]
+      "type": "strokeDraw",
+      "instruction": "Trace the character",
+      "character": "东",
+      "pinyin": "dōng",
+      "meaning": "east",
+      "guide": "full"
+    },
+    {
+      "type": "conversation",
+      "instruction": "Your turn to talk",
+      "partner": {
+        "name": "Driver",
+        "avatar": "🚕"
       },
-      "options": [
+      "steps": [
         {
-          "id": "o1",
+          "kind": "line",
           "content": {
             "kind": "sentence",
             "tokens": [
+              {
+                "hanzi": "您",
+                "pinyin": "nín",
+                "hint": "you (polite)"
+              },
+              {
+                "hanzi": "好，",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
               {
                 "hanzi": "去",
                 "pinyin": "qù",
                 "hint": "to go"
               },
               {
-                "hanzi": "故宫。",
+                "hanzi": "哪儿？",
+                "pinyin": "nǎr",
+                "hint": "where"
+              }
+            ]
+          },
+          "translation": "Hello, where to?"
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "去",
+                    "pinyin": "qù"
+                  },
+                  {
+                    "hanzi": "故宫。",
+                    "pinyin": "Gùgōng"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "我",
+                    "pinyin": "wǒ"
+                  },
+                  {
+                    "hanzi": "很",
+                    "pinyin": "hěn"
+                  },
+                  {
+                    "hanzi": "好。",
+                    "pinyin": "hǎo"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1",
+          "prompt": "You want to go to the Forbidden City"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "好。",
+                "pinyin": "hǎo",
+                "hint": "good, well"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "hint": "please"
+              },
+              {
+                "hanzi": "上车。",
+                "pinyin": "shàng chē",
+                "hint": "to get in (a car)"
+              }
+            ]
+          },
+          "translation": "OK. Please get in."
+        },
+        {
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢！",
+                    "pinyin": "xièxie"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  }
+                ]
+              }
+            }
+          ],
+          "answer": "o1"
+        },
+        {
+          "kind": "line",
+          "content": {
+            "kind": "sentence",
+            "tokens": [
+              {
+                "hanzi": "故宫",
                 "pinyin": "Gùgōng",
                 "hint": "the Forbidden City"
+              },
+              {
+                "hanzi": "到",
+                "pinyin": "dào",
+                "hint": "to arrive"
+              },
+              {
+                "hanzi": "了。",
+                "pinyin": "le",
+                "hint": "(change: now)"
               }
             ]
-          }
+          },
+          "translation": "Here we are: the Forbidden City."
         },
         {
-          "id": "o2",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "我",
-                "pinyin": "wǒ",
-                "hint": "I, me"
-              },
-              {
-                "hanzi": "不",
-                "pinyin": "bù",
-                "hint": "not"
-              },
-              {
-                "hanzi": "知道。",
-                "pinyin": "zhīdào",
-                "hint": "to know (a fact)"
+          "kind": "reply",
+          "options": [
+            {
+              "id": "o1",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "谢谢，",
+                    "pinyin": "xièxie"
+                  },
+                  {
+                    "hanzi": "再见！",
+                    "pinyin": "zàijiàn"
+                  }
+                ]
               }
-            ]
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "sentence",
-            "tokens": [
-              {
-                "hanzi": "谢谢，",
-                "pinyin": "xièxie",
-                "hint": "thank you"
-              },
-              {
-                "hanzi": "再见。",
-                "pinyin": "zàijiàn",
-                "hint": "goodbye"
+            },
+            {
+              "id": "o2",
+              "content": {
+                "kind": "sentence",
+                "tokens": [
+                  {
+                    "hanzi": "请",
+                    "pinyin": "qǐng"
+                  },
+                  {
+                    "hanzi": "上车。",
+                    "pinyin": "shàng chē"
+                  }
+                ]
               }
-            ]
-          }
+            }
+          ],
+          "answer": "o1"
         }
       ],
-      "answer": "o1"
+      "title": "Taking a taxi"
     },
     {
       "type": "wordBank",
@@ -554,6 +680,108 @@
       "answer": "o1"
     },
     {
+      "type": "speedRound",
+      "instruction": "Match or no match?",
+      "items": [
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "故宫",
+            "pinyin": "Gùgōng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the Forbidden City"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "紫禁城",
+            "pinyin": "Zǐjìnchéng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the Great Wall"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "长城",
+            "pinyin": "Chángchéng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "the Great Wall"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "北",
+            "pinyin": "běi"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "south"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "东",
+            "pinyin": "dōng"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "east"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "上车",
+            "pinyin": "shàng chē"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to get out (of a car)"
+          },
+          "match": false
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "下车",
+            "pinyin": "xià chē"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "to get out (of a car)"
+          },
+          "match": true
+        },
+        {
+          "top": {
+            "kind": "hanzi",
+            "hanzi": "西",
+            "pinyin": "xī"
+          },
+          "bottom": {
+            "kind": "text",
+            "text": "west"
+          },
+          "match": true
+        }
+      ]
+    },
+    {
       "type": "multipleChoice",
       "instruction": "Choose the right answer",
       "prompt": {
@@ -586,38 +814,6 @@
       "answer": "o1"
     },
     {
-      "type": "multipleChoice",
-      "instruction": "Choose the right answer",
-      "prompt": {
-        "kind": "text",
-        "text": "What is the Forbidden City today?"
-      },
-      "options": [
-        {
-          "id": "o1",
-          "content": {
-            "kind": "text",
-            "text": "The Palace Museum"
-          }
-        },
-        {
-          "id": "o2",
-          "content": {
-            "kind": "text",
-            "text": "A school"
-          }
-        },
-        {
-          "id": "o3",
-          "content": {
-            "kind": "text",
-            "text": "A train station"
-          }
-        }
-      ],
-      "answer": "o1"
-    },
-    {
       "type": "typePinyin",
       "instruction": "Type the pinyin",
       "prompt": {
@@ -625,20 +821,6 @@
         "hanzi": "故宫"
       },
       "answer": "Gùgōng"
-    },
-    {
-      "type": "wordBank",
-      "instruction": "Put the conversation in order",
-      "prompt": {
-        "kind": "text",
-        "text": "Taking a taxi to the Forbidden City"
-      },
-      "layout": "lines",
-      "answer": [
-        "您好，去哪儿？",
-        "去故宫。",
-        "请上车。"
-      ]
     }
   ]
 }

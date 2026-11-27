@@ -84,6 +84,12 @@ export function tapToSpeakEnabled(config: ExerciseConfig): boolean {
       return !config.pairs.some((p) => isAudio(p.left) || isAudio(p.right));
     case 'wordBank':
       return !isAudio(config.prompt) && !isPinyinPrompt(config.prompt);
+    case 'memoryCards':
+      return !config.pairs.some((p) => isAudio(p.left) || isAudio(p.right));
+    case 'speedRound':
+      return !config.items.some((i) => isAudio(i.top) || isAudio(i.bottom));
+    case 'sortGroups':
+      return !config.items.some((i) => isAudio(i.content));
     // Hearing the word would give its pinyin or its parts away.
     case 'typePinyin':
     case 'buildCharacter':
