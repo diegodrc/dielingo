@@ -38,6 +38,11 @@ export function ExerciseFrame({
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.key !== 'Enter' || event.target instanceof HTMLButtonElement) return;
+      // Checking focuses the Continue button right away. Without this, the same key
+      // press would then "click" it and skip the feedback.
+      event.preventDefault();
+      // A held-down key repeats; only the first press counts.
+      if (event.repeat) return;
       if (status !== 'idle') onContinue?.();
       else if (canCheck && !hideCheck) onCheck?.();
     };

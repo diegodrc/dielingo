@@ -36,6 +36,20 @@ describe('TypePinyin', () => {
     answer: 'nǐ hǎo',
   };
 
+  it('checks on Enter and keeps the feedback on screen', () => {
+    const onResult = vi.fn();
+    const onContinue = vi.fn();
+    render(<TypePinyin config={config} onResult={onResult} onContinue={onContinue} />);
+    const input = screen.getByRole('textbox');
+    fireEvent.change(input, { target: { value: 'ni3hao3' } });
+    // fireEvent returns false when the handler cancelled the key's default action,
+    // which stops the browser from also "clicking" the newly focused Continue button.
+    expect(fireEvent.keyDown(input, { key: 'Enter' })).toBe(false);
+    expect(onResult).toHaveBeenCalledWith({ correct: true });
+    expect(onContinue).not.toHaveBeenCalled();
+    expect(screen.getByRole('status')).toHaveTextContent('Correct!');
+  });
+
   it('accepts tone numbers and shows them as marks', () => {
     const onResult = vi.fn();
     render(<TypePinyin config={config} onResult={onResult} />);
