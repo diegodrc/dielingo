@@ -18,13 +18,15 @@ interface LessonsProps {
   folderId?: string;
   /** Opens the guide on how to have an AI assistant write a lesson. */
   onCreateWithAi: () => void;
+  /** Questions waiting in the review list. */
+  reviewCount?: number;
 }
 
 /**
  * The home page lists the folders and the lessons outside any folder; a folder
  * page lists its lessons. Both can take uploads, which land where you are.
  */
-export function Lessons({ library, folderId, onCreateWithAi }: LessonsProps) {
+export function Lessons({ library, folderId, onCreateWithAi, reviewCount = 0 }: LessonsProps) {
   const { lessons, folders, importFiles } = library;
   const input = useRef<HTMLInputElement>(null);
   const [results, setResults] = useState<ImportResult[]>([]);
@@ -96,6 +98,21 @@ export function Lessons({ library, folderId, onCreateWithAi }: LessonsProps) {
             {problems.length > 1 && ` (+${problems.length - 1} more)`}
           </p>
         ))}
+
+      {!folder && reviewCount > 0 && (
+        <a href="#/review" className={styles.reviewCard}>
+          <span className={styles.reviewIcon} aria-hidden="true">
+            🔁
+          </span>
+          <span className={styles.folderText}>
+            <strong>Review mistakes</strong>
+            <span className={styles.folderMeta}>
+              {reviewCount} {reviewCount === 1 ? 'question' : 'questions'} you got wrong, ready to practise again
+            </span>
+          </span>
+          <span className={styles.reviewGo}>Start</span>
+        </a>
+      )}
 
       {!folder && <FolderGrid library={library} />}
 

@@ -2,11 +2,13 @@ import { useEffect, useRef, useState } from 'react';
 import { cx } from './lib/cx';
 import { useSettings } from './lib/settings';
 import { useVoiceStatus } from './lib/speech';
+import { useMistakes } from './lib/mistakes';
 import { useLessonLibrary } from './lib/useLessonLibrary';
 import { useUpdateAvailable } from './lib/version';
 import { Gallery } from './pages/Gallery';
 import { LessonPlayer } from './pages/LessonPlayer';
 import { Lessons } from './pages/Lessons';
+import { Review } from './pages/Review';
 import { isFirstVisit, Tutorial } from './pages/Tutorial';
 import styles from './pages/pages.module.css';
 
@@ -25,6 +27,7 @@ export function App() {
   const { settings, update } = useSettings();
   const voice = useVoiceStatus();
   const library = useLessonLibrary();
+  const mistakes = useMistakes(library.lessons);
   // Step of the tutorial that is open, or null. It opens by itself on the first
   // visit, unless the visitor arrived straight into a lesson.
   const [tutorialStep, setTutorialStep] = useState<number | null>(() =>
@@ -32,13 +35,15 @@ export function App() {
   );
 
   // Routes: #/ (folders) · #/folder/<id> (its lessons) · #/lesson/<id> (play)
-  // · #/types[/<code>] (exercise catalogue)
+  // · #/review (mistakes from every lesson) · #/types[/<code>] (exercise catalogue)
   const routeId = (prefix: string) =>
     hash.startsWith(prefix) ? decodeURIComponent(hash.slice(prefix.length)) : undefined;
   const lessonId = routeId('#/lesson/');
   const folderId = routeId('#/folder/');
   const lesson = library.lessons.find((l) => l.id === lessonId);
-  const onLesson = lessonId !== undefined;
+  const onReview = hash === '#/review';
+  // Lessons and reviews: exercises play, and progress would be lost on reload.
+  const onLesson = lessonId !== undefined || onReview;
   const onTypes = hash.startsWith('#/types');
   const exampleCode = hash.startsWith('#/types/') ? hash.slice('#/types/'.length) : undefined;
 
@@ -108,11 +113,14 @@ export function App() {
       )}
 
       <main className={styles.main}>
-        {onLesson ? (
+        {onReview ? (
+          <Review mistakes={mistakes} />
+        ) : onLesson ? (
           <LessonPlayer
             lesson={lesson}
             backHref={lesson?.folder ? `#/folder/${lesson.folder}` : '#/'}
             onComplete={library.recordCompletion}
+            mistakes={mistakes}
           />
         ) : onTypes ? (
           <Gallery selectedCode={exampleCode} />
@@ -122,6 +130,7 @@ export function App() {
             library={library}
             folderId={folderId}
             onCreateWithAi={() => setTutorialStep(2)}
+            reviewCount={mistakes.items.length}
           />
         )}
       </main>

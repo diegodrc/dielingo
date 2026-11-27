@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { cx } from '../../lib/cx';
 import type { ExerciseConfig, ExerciseResult } from '../../lib/types';
 import { Exercise } from './Exercise';
@@ -16,6 +16,14 @@ export interface LessonResult {
 interface LessonProps {
   exercises: ExerciseConfig[];
   onComplete?: (result: LessonResult) => void;
+  /** Called after every graded answer, retries included. */
+  onAnswer?: (exercise: ExerciseConfig, result: ExerciseResult) => void;
+  /** Extra content under the summary's stats. */
+  summaryExtra?: (result: LessonResult) => ReactNode;
+  /** Heading of the summary screen. Default: "Lesson complete!". */
+  completeTitle?: string;
+  /** Replaces what "Practice again" does (by default it replays the same exercises). */
+  onRestart?: () => void;
   /** Adds a "Back to lessons" button to the summary screen. */
   onExit?: () => void;
 }
@@ -24,7 +32,15 @@ interface LessonProps {
  * Runs a list of exercises in order with a progress bar. Exercises answered
  * wrong come back at the end until they are answered right.
  */
-export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
+export function Lesson({
+  exercises,
+  onComplete,
+  onAnswer,
+  summaryExtra,
+  completeTitle = 'Lesson complete!',
+  onRestart,
+  onExit,
+}: LessonProps) {
   const [queue, setQueue] = useState(exercises);
   const [position, setPosition] = useState(0);
   const [completed, setCompleted] = useState(0);
@@ -50,6 +66,7 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
 
   const handleResult = (r: ExerciseResult) => {
     lastResult.current = r;
+    onAnswer?.(queue[position], r);
     if (!r.correct) {
       setWrongAnswers((n) => n + 1);
       setStreak(0);
@@ -105,7 +122,7 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
           <span className={styles.summaryEmoji} role="img" aria-label="Celebration">
             🎉
           </span>
-          <h2>Lesson complete!</h2>
+          <h2>{completeTitle}</h2>
           <div className={styles.stats}>
             <div className={styles.stat}>
               <b>{result.accuracy}%</b>
@@ -122,6 +139,7 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
               </div>
             )}
           </div>
+          {summaryExtra?.(result)}
           <div className={styles.summaryActions}>
             {onExit && (
               <button type="button" className={cx(styles.button, styles.primary)} onClick={onExit}>
@@ -131,7 +149,7 @@ export function Lesson({ exercises, onComplete, onExit }: LessonProps) {
             <button
               type="button"
               className={cx(styles.button, onExit ? styles.secondary : styles.primary)}
-              onClick={restart}
+              onClick={onRestart ?? restart}
             >
               Practice again
             </button>

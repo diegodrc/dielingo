@@ -179,4 +179,28 @@ describe('Lesson', () => {
     expect(screen.getByText('Lesson complete!')).toBeInTheDocument();
     expect(onComplete).toHaveBeenCalledWith({ total: 1, wrongAnswers: 1, accuracy: 50 });
   });
+
+  it('reports every answer and shows extra summary content', () => {
+    const onAnswer = vi.fn();
+    render(
+      <Lesson
+        exercises={[choice]}
+        onAnswer={onAnswer}
+        summaryExtra={(result) => <p>Missed {result.wrongAnswers}</p>}
+      />,
+    );
+
+    fireEvent.click(screen.getByRole('radio', { name: /dog/ }));
+    click('Check');
+    click('Continue');
+    fireEvent.click(screen.getByRole('radio', { name: /cat/ }));
+    click('Check');
+    click('Continue');
+
+    expect(onAnswer.mock.calls).toEqual([
+      [choice, { correct: false }],
+      [choice, { correct: true }],
+    ]);
+    expect(screen.getByText('Missed 1')).toBeInTheDocument();
+  });
 });

@@ -1,5 +1,6 @@
 import { Lesson } from '../components/shell/Lesson';
 import type { LessonEntry } from '../lib/lessons';
+import type { Mistakes } from '../lib/mistakes';
 import styles from './pages.module.css';
 
 interface LessonPlayerProps {
@@ -7,9 +8,10 @@ interface LessonPlayerProps {
   /** Where quitting or finishing the lesson goes: its folder, or the home page. */
   backHref: string;
   onComplete: (id: string, accuracy: number) => void;
+  mistakes: Mistakes;
 }
 
-export function LessonPlayer({ lesson, backHref, onComplete }: LessonPlayerProps) {
+export function LessonPlayer({ lesson, backHref, onComplete, mistakes }: LessonPlayerProps) {
   if (!lesson) {
     return (
       <div className={styles.notFound}>
@@ -33,6 +35,16 @@ export function LessonPlayer({ lesson, backHref, onComplete }: LessonPlayerProps
           key={lesson.id}
           exercises={lesson.exercises}
           onComplete={(result) => onComplete(lesson.id, result.accuracy)}
+          onAnswer={(config, result) => mistakes.record(lesson.id, config, result)}
+          summaryExtra={(result) =>
+            result.wrongAnswers > 0 &&
+            mistakes.items.length > 0 && (
+              <p className={styles.reviewSummary}>
+                The questions you missed are saved for later.{' '}
+                <a href="#/review">🔁 Review mistakes ({mistakes.items.length})</a>
+              </p>
+            )
+          }
           onExit={() => {
             window.location.hash = backHref;
           }}
